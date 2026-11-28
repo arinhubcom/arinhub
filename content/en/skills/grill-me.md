@@ -20,7 +20,7 @@ tags: ["skills", "grill-me", "antigravity", "beginners"]
 | 🎯 | What do I get? | Clear decisions, fewer wrong turns, and a plan you can defend. |
 | ⌨️ | How do I start it? | Type `/grill-me` followed by your idea. |
 | 🧑‍🍳 | Is it only for programmers? | No. It works for business ideas, writing, trips, and life decisions too. |
-| ⏱️ | How long does it take? | A few rounds of questions; a normal session has around four. |
+| ⏱️ | How long does it take? | A few rounds of questions. |
 | 🛑 | When does it stop? | When no open questions are left. |
 
 ## What "grilling" means
@@ -51,7 +51,7 @@ flowchart LR
 
 The skill was created by **Matt Pocock**, a developer and teacher at AI Hero. He publishes it, together with related skills, in his open [`mattpocock/skills`](https://github.com/mattpocock/skills) repository and explains it on [AI Hero](https://www.aihero.dev/skills-grill-me). Google built a version straight into its **Antigravity** app as the [`/grill-me` command](https://antigravity.google/docs/commands/grill-me/).
 
-The two versions share one idea but differ in the details:
+How the two versions differ:
 
 | | 🧪 Original (AI Hero, Matt Pocock) | 🚀 Google Antigravity |
 |---|---|---|
@@ -59,7 +59,7 @@ The two versions share one idea but differ in the details:
 | ❓ Question style | Asks in **rounds**: every question it can ask right now, at once | Asks **one question at a time** |
 | ⭐ Suggested answers | Not part of the skill | Each question lists choices, with the best one first and marked "(Recommended)" |
 | 🔍 Looks at your files | No; it works on any topic, no project needed | Yes; it reads your project first and only asks what the files can't answer |
-| 💾 Saves files | No; it is "stateless" and leaves nothing behind | Continues with your task after the interview |
+| 💾 After the interview | Nothing is saved; it is "stateless" and you leave with a clear idea | Continues with your task |
 | 🗺️ Planning | Keep "plan mode" off, so the AI keeps asking instead of rushing to a plan | Combine with `/plan` to get a written plan you approve first |
 | 🌍 Best for | Any idea: business, writing, life decisions, software | Tasks inside a project in Antigravity |
 
@@ -127,7 +127,7 @@ You know it's working when you disagree at least once, when you end up somewhere
 
 ## Three everyday examples
 
-The conversations below are shortened. Real sessions have more questions.
+The conversations below are shortened.
 
 ### Example 1: Starting a weekend cake business 🎂
 
