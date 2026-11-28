@@ -18,23 +18,27 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 
 - Write Markdown that follows GitHub's [basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
 - Use only syntax GitHub renders, so every page reads correctly on GitHub as well as on the site.
+- Link to another page with its absolute site path, for example `/en/skills/grill-me/`, never a relative `.md` path.
 
 ## Front matter
 
-- Use only the fields in the [Starlight frontmatter reference](https://starlight.astro.build/reference/frontmatter/), plus the custom fields listed below.
+- Use only the fields in the [Starlight frontmatter reference](https://starlight.astro.build/reference/frontmatter/), plus the custom field `tags`.
 - Give every page a `title`.
 - Write `description` as one or two plain sentences.
 - Add `sidebar.label` as a short form of the title: an emoji, the page type, a colon and a short name.
+- Take the page type from the page's folder in singular: `skills/` gives "Skill", `rules/` gives "Rule".
 - Set `sidebar.order` to a number unique within its folder; lower numbers appear higher.
-- Add the custom fields `tags` (a list of strings) and `date` to every page, in that order, right after `description`.
-- Write `date` unquoted as `YYYY-MM-DD`; YAML reads it as a date, not a string.
+- Add `tags` right after `description`, then `lastUpdated`, on every page.
+- Use only tag slugs listed in [`content/tags.yml`](tags.yml); add a new tag there first, with its slug and name.
+- Write each tag slug in lowercase, with hyphens between words.
+- Set `lastUpdated` to the date of the page's last content change, unquoted as `YYYY-MM-DD`.
 
 ```yaml
 ---
 title: "Grill me: let your AI interview you before it starts work"
 description: "The grill-me skill turns a loose idea into clear decisions."
 tags: ["skills", "antigravity", "matt", "interview"]
-date: 2026-11-28
+lastUpdated: 2026-11-28
 sidebar:
   label: "🔥 Skill: Grill me"
   order: 1

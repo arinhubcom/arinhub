@@ -2,7 +2,7 @@
 title: "Grill me: let your AI interview you before it starts work"
 description: "The grill-me skill turns a loose idea into clear decisions. This guide explains what it is, how to start it in Google Antigravity and other AI tools, and shows three everyday examples."
 tags: ["skills", "antigravity", "matt", "interview"]
-date: 2026-11-28
+lastUpdated: 2026-11-28
 sidebar:
   label: "🔥 Skill: Grill me"
   order: 1
@@ -28,6 +28,8 @@ You ask an AI for help. It answers fast, sounds sure of itself, and gets it wron
 
 | Word | Meaning |
 |---|---|
+| 🚀 Antigravity | Google's AI app for building software; it also comes as a CLI and as editor extensions. |
+| 🗺️ Plan mode | A setting in some AI tools where the AI writes a plan first instead of acting straight away. |
 | 🧩 Skill | A saved set of instructions that teaches an AI assistant one job, such as interviewing you. |
 | ⌨️ Slash command | A word that starts with `/`, such as `/grill-me`, that you type to start a skill or a built-in command. |
 | 💻 CLI | A program you use by typing commands in a text window, called a terminal, instead of clicking. |
@@ -69,7 +71,7 @@ The skill was created by **Matt Pocock**. He publishes it, together with related
 
 How the two versions differ:
 
-| | 🧪 Original (AI Hero, Matt Pocock) | 🚀 Google Antigravity |
+| | Original (AI Hero, Matt Pocock) | Google Antigravity |
 |---|---|---|
 | 📦 Setup | Install the skills package into your AI tool | Built in; nothing to install |
 | ❓ Question style | Asks in **rounds**: every question it can ask right now, at once | Asks **one question at a time** |
@@ -104,12 +106,12 @@ Why the questions come in a sensible order: the AI only asks what it can ask *no
 
 ## How to start it
 
-| Where | 🛠️ What to do |
+| Where | What to do |
 |---|---|
 | 🚀 Antigravity app | Type `/grill-me` and your task in the message box. Choose an answer, then **Submit** or **Skip**. Close the card (X) to stop. |
 | 💻 Antigravity CLI | Type `/grill-me` and your task. Pick with the arrow keys and Enter or a number, choose **Write-in…** for your own answer, press Esc to skip. |
 | 🗺️ Antigravity, with a plan | Type `/plan /grill-me` and your task. You get the interview first, then a plan to approve. |
-| 🤖 Claude Code | Install once: `claude plugin install mattpocock-skills@claude-plugins-official`. Then type `/grill-me` and your idea. |
+| 🤖 Claude Code | Install once: `claude plugin install mattpocock-skills@claude-plugins-official`. Then type `/mattpocock-skills:grill-me` and your idea; Claude Code puts the plugin's name in front of its skills. |
 | 🧰 Other AI tools | Install with `npx skills@latest add mattpocock/skills`. When it asks which skills to take, pick both `grill-me` and `grilling`, because `grill-me` hands the work to `grilling`. Then type `/grill-me`. |
 
 With the original installed, the helper skill `grilling` can also start by itself when you ask the AI to stress-test your thinking or use the word "grill".
@@ -176,7 +178,7 @@ them is my job, not yours.
 
 **Your answer:** "1 yes. 2 yes. 3 yes, here's my town."
 
-**Next round from the AI:** it reports the rules it found for your town and asks whether you'll meet them before the first paid order. Because Q1 is settled, it now asks whether customers pick up or you deliver, how many days ahead people must order, how you handle allergies, and how you find your first five customers. You answer that you'd like to deliver on your own street.
+**Next round from the AI:** it reports the rules it found for your town and asks whether you'll meet them before the first paid order. Because Q1 is settled, it now asks whether customers pick up or you deliver, how many days ahead people must order, how you handle allergies, and how you find your first five customers. You answer each one: orders 7 days ahead, nut-free only on request, and delivery on your own street.
 
 **Output:**
 
@@ -221,7 +223,7 @@ activity before you leave?
 
 **Your answer:** "1 yes, and our younger child (6) gets car-sick, the older one is 10. 2 yes. 3 yes, last year we argued every afternoon."
 
-**Next round from the AI:** because of the car-sickness, it asks whether you'll go by train. Because the children are 6 and 10, it asks whether a beach with shallow water suits you, and whether you want an apartment with a kitchen.
+**Next round from the AI:** because of the car-sickness, it asks whether you'll go by train. Because the children are 6 and 10, it asks whether a beach with shallow water suits you, and whether you want an apartment with a kitchen. You answer yes to all three.
 
 **Output:**
 
@@ -287,6 +289,6 @@ Did I get this right? Confirm, or tell me what to change.
 
 - Google Antigravity documentation: [`/grill-me` command](https://antigravity.google/docs/commands/grill-me/)
 - AI Hero: [`grill-me` skill](https://www.aihero.dev/skills-grill-me)
-- Matt Pocock: [`mattpocock/skills` on GitHub](https://github.com/mattpocock/skills), including [`skills/productivity/grill-me/SKILL.md`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md)
+- Matt Pocock: [`mattpocock/skills` on GitHub](https://github.com/mattpocock/skills), including [`grill-me/SKILL.md`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md) and the [`grilling/SKILL.md`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md) it hands the work to
 - Claude Code docs: [overview](https://code.claude.com/docs/en/overview), [`CLAUDE.md` memory](https://code.claude.com/docs/en/memory) and [plugins](https://code.claude.com/docs/en/plugins)
 - npm docs: [`npx`](https://docs.npmjs.com/cli/commands/npx)
