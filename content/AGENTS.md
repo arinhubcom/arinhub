@@ -26,15 +26,15 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 - Write `description` as one or two plain sentences.
 - Add `sidebar.label` as a short form of the title: an emoji, the page type, a colon and a short name.
 - Set `sidebar.order` to a number unique within its folder; lower numbers appear higher.
-- Add the custom fields `date` and `tags` (a list of strings) to every page.
+- Add the custom fields `tags` (a list of strings) and `date` to every page, in that order, right after `description`.
 - Write `date` unquoted as `YYYY-MM-DD`; YAML reads it as a date, not a string.
 
 ```yaml
 ---
 title: "Grill me: let your AI interview you before it starts work"
 description: "The grill-me skill turns a loose idea into clear decisions."
-date: 2026-11-28
 tags: ["skills", "antigravity", "matt", "interview"]
+date: 2026-11-28
 sidebar:
   label: "🔥 Skill: Grill me"
   order: 1
@@ -64,13 +64,6 @@ sidebar:
 - Show input and output in `text` code blocks, so readers can copy them.
 - End each example with one line that says how the reader gained from it.
 - Keep each example true to the tool's real behavior and format.
-
-## Site setup
-
-These rules are for the site that renders the pages, not for the pages themselves.
-
-- Make the site load pages only, for example with `pattern: "en/**/*.md"` in Astro's [`glob()` loader](https://docs.astro.build/en/reference/content-loader-reference/#glob-loader), so `AGENTS.md` is skipped.
-- Make the site declare `date` and `tags` in its `src/content.config.ts`, as Starlight's [schema guide](https://starlight.astro.build/reference/frontmatter/#customize-frontmatter-schema) shows.
 
 ## Before you commit
 
