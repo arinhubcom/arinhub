@@ -34,7 +34,7 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 - Give every page a `title`.
 - Write `description` as one or two plain sentences.
 - Add `sidebar.label` as a short form of the title: an emoji, the page type, a colon, and a short name.
-- Take the page type from the page's folder in singular: `skills/` gives "Skill," and `rules/` gives "Rule."
+- Take the page type from the page's folder in singular: `skills/` gives `Skill`, and `rules/` gives `Rule`.
 - Set `sidebar.order` to a number unique within its folder; lower numbers appear higher.
 - Add `tags` right after `description`, then `lastUpdated`, on every page.
 - Use only tag slugs listed in [`content/tags.yml`](tags.yml).

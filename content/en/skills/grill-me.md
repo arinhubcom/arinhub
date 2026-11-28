@@ -1,6 +1,6 @@
 ---
 title: "Grill me: let your AI interview you before it starts work"
-description: "The grill-me skill turns a loose idea into clear decisions. This guide explains what it is, how to start it in Google Antigravity and other AI tools, and shows three everyday examples."
+description: "The grill-me skill turns a loose idea into clear decisions. This guide explains what it is, how to start it in Claude Code, Antigravity, and other AI tools, and shows three everyday examples."
 tags: ["skills", "antigravity", "matt", "interview"]
 lastUpdated: 2026-11-28
 sidebar:
@@ -18,7 +18,7 @@ You ask an AI for help. It answers fast, sounds sure, and gets it wrong, because
 You type your idea after the command:
 
 ```text
-/grill-me I want to sell homemade cakes on weekends.
+/grill-me I want to sell homemade cakes on weekends to earn some extra money.
 ```
 
 The AI answers with questions like this one, each with its own suggestion:
@@ -29,7 +29,7 @@ by families nearby?
 ➡️ Yes: one order, one cake, nothing goes to waste.
 ```
 
-You reply "1 yes," or you push back. A few rounds later, you have a plan you chose yourself. Example 1 below shows the whole session.
+You reply `1 yes`, or you push back. A few rounds later, you have a plan you chose yourself. Example 1 below shows the whole session.
 
 ## In one minute
 
@@ -56,20 +56,11 @@ flowchart LR
     D --> B
 ```
 
-With `grill-me`, the order changes:
-
-```mermaid
-flowchart LR
-    A("You: a vague<br/>idea") --> B("AI asks<br/>sharp questions")
-    B --> C("You decide,<br/>one point at a time")
-    C --> O{"Anything<br/>still open?"}
-    O -- "yes" --> B
-    O -- "no" --> D("A clear idea<br/>you both share")
-```
+With `grill-me`, the order changes: the AI asks first, and you decide. [How a session works](#how-a-session-works) shows the steps.
 
 ## Where it comes from
 
-**Matt Pocock** created the skill. He publishes it with related skills in his open [`mattpocock/skills`](https://github.com/mattpocock/skills) repository on GitHub. He explains it on [AI Hero](https://www.aihero.dev/skills-grill-me).
+**Matt Pocock** created the skill. He publishes it with related skills in his open [`mattpocock/skills`](https://github.com/mattpocock/skills) repository, a shared folder of files on GitHub. He explains it on [AI Hero](https://www.aihero.dev/skills-grill-me).
 
 Google built its own version into Antigravity, its AI app for building software. This guide follows the original; [If you use Antigravity](#if-you-use-antigravity) lists what's different there.
 
@@ -94,12 +85,6 @@ flowchart TD
 
 Why this order works: the AI asks only what it can ask *now*. It won't ask about the shop sign before you've decided to open a shop.
 
-Prefer one question at a time? Add this line to your global `CLAUDE.md`, a file of standing instructions that Claude Code reads in every project:
-
-```text
-When grilling, ask one question at a time.
-```
-
 ## How to start it
 
 | Where | What to do |
@@ -110,7 +95,13 @@ When grilling, ask one question at a time.
 
 Claude Code is Anthropic's AI assistant. It puts a plugin's name in front of the plugin's skills, so the command is longer there. A plugin is an add-on that installs skills. `npx` is a command that downloads and runs a small helper program.
 
-`grill-me` hands its work to a second skill, `grilling`, so install both. Once installed, `grilling` can also start by itself. That happens when you ask the AI to stress-test your thinking or use the word "grill."
+Prefer one question at a time in Claude Code? The original's docs suggest adding this line to your global `CLAUDE.md`. That's a file of standing instructions Claude Code reads in every project:
+
+```text
+When grilling, ask one question at a time.
+```
+
+`grill-me` hands its work to a second skill, `grilling`, so install both. Once installed, `grilling` can also start by itself. That happens when you ask the AI to stress-test your thinking or use the word `grill`.
 
 ## When to use it, and when not
 
@@ -139,7 +130,7 @@ You know it's working when you disagree at least once and end up somewhere you d
 
 ## Three everyday examples
 
-These conversations are shortened. Each question is worded so "yes" accepts the suggestion after the ➡️ arrow. So you can reply by number, for example "1 yes, 2 no, here's why."
+These conversations are shortened. Each question is worded so "yes" accepts the suggestion after the ➡️ arrow. So you can reply by number, for example `1 yes, 2 no, here's why`.
 
 ### Example 1: starting a weekend cake business 🎂
 
@@ -169,7 +160,7 @@ them is my job, not yours.
 
 **Next round from the AI:** it reports the rules for your town and asks if you'll meet them before the first paid order. Now that Q1 is settled, it also asks about pick-up or delivery, how early people must order, allergies, and first customers.
 
-**Your answer:** orders 7 days ahead, nut-free only on request, and delivery on your own street. For first customers, a post in the neighborhood group and 3 trial cakes for friends.
+**Your answer:** orders 7 days ahead, pick-up or delivery on your own street, and allergens listed on the order form, with nut-free only on request. For first customers, a post in the neighborhood group and 3 trial cakes for friends.
 
 **Output:**
 
@@ -182,7 +173,7 @@ Your plan in short:
 - Before the first paid order: meet the local rules I found
   for selling homemade food.
 - First customers: a post in the neighborhood group and 3 trial
-  cakes for friends in exchange for photos and reviews.
+  cakes for friends.
 
 Did I get this right? Confirm, or tell me what to change.
 ```
@@ -280,18 +271,18 @@ Did I get this right? Confirm, or tell me what to change.
 
 ## If you use Antigravity
 
-Antigravity is Google's AI app for building software. It also comes as a command-line tool, a program you use by typing in a terminal, and as editor extensions. Its `/grill-me` command is built in, so there's nothing to install.
+Antigravity is Google's AI app for building software. It also comes as a command-line tool, which you use by typing in a terminal window. It also comes as editor extensions, add-ons for code editors. Its `/grill-me` command is built in, so there's nothing to install.
 
 | What | In Antigravity |
 |---|---|
 | ❓ Questions | One at a time, on a card with a few answer choices. |
-| ⭐ Suggestion | The best choice comes first, marked "(Recommended)." |
+| ⭐ Suggestion | The best choice comes first, marked **(Recommended)**. |
 | 🔍 Looking things up | It reads your project first and asks only what the files can't answer. |
 | 🛑 The end | No confirmation step; it goes straight on with your task. |
-| 🗺️ Planning | Type `/plan /grill-me` and your task to get a plan to approve first. |
+| 🗺️ Planning | Type `/plan /grill-me` and your task: first the interview, then a plan to approve. |
 | 🔐 Permissions | Your usual permissions apply, so it may ask before it runs anything. |
 
-In the app, choose an answer, then **Submit** or **Skip**; close the card (X) to stop. In the command-line tool, pick with the arrow keys and Enter, or type a number. Choose **Write-in…** for your own answer, or press Esc to skip. With no task, `/grill-me` looks around your project and asks what you want to work on.
+In the app, choose an answer or write your own, then **Submit** or **Skip**. Close the card (X) to stop. In the command-line tool, pick with the arrow keys and Enter, or type a number. Choose **Write-in…** for your own answer, or press Esc to skip. With no task, `/grill-me` looks around your project and asks what you want to work on.
 
 ## Words you'll meet
 
