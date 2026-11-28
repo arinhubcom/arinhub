@@ -8,7 +8,7 @@ sidebar:
   order: 1
 ---
 
-You ask an AI for help. It answers fast, sounds sure of itself, and gets it wrong. It didn't know what you meant, and it didn't ask. The `grill-me` skill reverses that: before the AI does anything, it interviews you, one sharp question after another, until your idea is clear enough to act on. This guide is for you if you've never heard of it.
+You ask an AI for help. It answers fast, sounds sure of itself, and gets it wrong. It didn't know what you meant, and it didn't ask. The `grill-me` skill, a saved set of instructions for your AI, reverses that: before the AI does anything, it interviews you, one sharp question after another, until your idea is clear enough to act on. This guide is for you if you've never heard of it.
 
 > **Have you ever had to explain the same thing to an AI three times?**
 > Or got a perfect answer to the wrong question? Grill me fixes that before it happens.
@@ -29,11 +29,14 @@ You ask an AI for help. It answers fast, sounds sure of itself, and gets it wron
 | Word | Meaning |
 |---|---|
 | 🧩 Skill | A saved set of instructions that teaches an AI assistant one job, such as interviewing you. |
-| ⌨️ Slash command | A word that starts with `/`, such as `/grill-me`, that you type to start a skill. |
-| 💻 CLI | A program you use by typing commands in a terminal window instead of clicking. |
+| ⌨️ Slash command | A word that starts with `/`, such as `/grill-me`, that you type to start a skill or a built-in command. |
+| 💻 CLI | A program you use by typing commands in a text window, called a terminal, instead of clicking. |
+| 🤖 Claude Code | Anthropic's AI assistant that you talk to in a terminal or an editor, and that can work on your files. |
+| 📁 Repository | A folder of files whose history is tracked, usually with Git and often shared on GitHub. |
+| 🧠 Model | The AI "brain" behind a tool; some models are stronger than others. |
 | 🔌 Plugin | An add-on that installs one or more skills into your AI tool. |
 | 📦 `npx` | A command that downloads and runs a small helper program, here the skills installer. |
-| 📄 `CLAUDE.md` | A text file of standing instructions that Claude Code reads in every conversation. |
+| 📄 `CLAUDE.md` | A text file of standing instructions that Claude Code reads when a session starts. Your global one, `~/.claude/CLAUDE.md`, applies in every project; a project's own one applies only there. |
 
 ## What "grilling" means
 
@@ -43,9 +46,9 @@ Normally the AI works like this:
 
 ```mermaid
 flowchart LR
-    A(["You: a vague<br/>request"]) --> B(["AI guesses<br/>what you mean"])
-    B --> C(["Fast answer,<br/>often off target"])
-    C --> D(["You explain<br/>again and again"])
+    A("You: a vague<br/>request") --> B("AI guesses<br/>what you mean")
+    B --> C("Fast answer,<br/>often off target")
+    C --> D("You explain<br/>again and again")
     D --> B
 ```
 
@@ -53,10 +56,11 @@ With `grill-me`, the order changes:
 
 ```mermaid
 flowchart LR
-    A(["You: a vague<br/>idea"]) --> B(["AI asks<br/>sharp questions"])
-    B --> C(["You decide,<br/>one point at a time"])
-    C --> B
-    C --> D(["A clear idea<br/>you both share"])
+    A("You: a vague<br/>idea") --> B("AI asks<br/>sharp questions")
+    B --> C("You decide,<br/>one point at a time")
+    C --> O{"Anything<br/>still open?"}
+    O -- "yes" --> B
+    O -- "no" --> D("A clear idea<br/>you both share")
 ```
 
 ## Where it comes from
@@ -85,14 +89,15 @@ How the two versions differ:
 
 ```mermaid
 flowchart TD
-    S(["You type<br/>/grill-me + your idea"]) --> E(["AI checks what<br/>it can find alone"])
-    E --> Q(["AI asks the questions<br/>it can ask right now"])
-    Q --> A(["You answer, push back<br/>or say I don't know"])
+    S("You type<br/>/grill-me + your idea") --> E("AI checks what<br/>it can find alone")
+    E --> Q("AI asks the questions<br/>it can ask right now")
+    Q --> A("You answer, push back<br/>or say I don't know")
     A --> O{"Any open<br/>questions left?"}
     O -- "yes" --> Q
-    O -- "no, original" --> C(["You confirm the AI<br/>understood you"])
-    C --> R(["You leave with<br/>a clear idea"])
-    O -- "no, Antigravity" --> T(["The AI goes on<br/>with the task"])
+    O -- "no" --> V{"Using the<br/>original skill?"}
+    V -- "yes" --> C("You confirm the AI<br/>understood you")
+    C --> R("You leave with<br/>a clear idea")
+    V -- "no" --> T("Antigravity: the AI<br/>goes on with the task")
 ```
 
 Why the questions come in a sensible order: the AI only asks what it can ask *now*. It won't ask "what color should the shop sign be?" before you've decided whether you're opening a shop at all.
@@ -283,3 +288,5 @@ Did I get this right? Confirm, or tell me what to change.
 - Google Antigravity documentation: [`/grill-me` command](https://antigravity.google/docs/commands/grill-me/)
 - AI Hero: [`grill-me` skill](https://www.aihero.dev/skills-grill-me)
 - Matt Pocock: [`mattpocock/skills` on GitHub](https://github.com/mattpocock/skills), including [`skills/productivity/grill-me/SKILL.md`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md)
+- Claude Code docs: [overview](https://code.claude.com/docs/en/overview), [`CLAUDE.md` memory](https://code.claude.com/docs/en/memory) and [plugins](https://code.claude.com/docs/en/plugins)
+- npm docs: [`npx`](https://docs.npmjs.com/cli/commands/npx)

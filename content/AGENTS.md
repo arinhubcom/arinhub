@@ -23,7 +23,7 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 - Set `sidebar.order` to a number unique within its folder; lower numbers appear higher.
 - Add the custom fields `date` and `tags` (a list of strings) to every page.
 - Write `date` unquoted as `YYYY-MM-DD`; YAML reads it as a date, not a string.
-- Declare each custom field in `docsSchema({ extend })` in the Starlight site's `src/content.config.ts`; Starlight otherwise drops it.
+- Know that the site rendering these pages must declare `date` and `tags` in `docsSchema({ extend })` in its `src/content.config.ts`; Starlight otherwise drops them.
 
 ```yaml
 ---
@@ -48,9 +48,9 @@ sidebar:
 
 ## Tables, diagrams and emoji
 
-- Use tables to compare options or answer short questions; start each row with one emoji.
+- Use tables to compare options, define terms or give short answers; start each body row, not the header, with one emoji.
 - Draw flows and processes as Mermaid `flowchart` diagrams, never `stateDiagram`.
-- Draw each step as a rounded node and each yes-or-no decision as a `{}` diamond.
+- Draw each step as a rounded `()` node; branch only from a `{}` diamond with two exits, yes and no.
 - Break every Mermaid label by hand with `<br/>`, about 30 characters per line.
 - Use Starlight asides (`:::note`, `:::tip`, `:::caution`, `:::danger`) for short warnings and tips.
 
