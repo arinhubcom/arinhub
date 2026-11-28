@@ -20,6 +20,14 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 - Use only syntax GitHub renders, so every page reads correctly on GitHub as well as on the site.
 - Link to another page with its absolute site path, for example `/en/skills/grill-me/`, never a relative `.md` path.
 
+## Files and images
+
+- Name each page file in lowercase with hyphens, such as `grill-me.md`; Starlight builds the page's URL from it.
+- Write pages as `.md`, never `.mdx`; GitHub does not render MDX components.
+- Store a page's images in an `images/` folder beside the page.
+- Link each image with a relative path, such as `![A chart of rounds](images/rounds.png)`; GitHub and Starlight both resolve it.
+- Give every image alt text that says what the image shows, not "image" or the file name.
+
 ## Front matter
 
 - Use only the fields in the [Starlight frontmatter reference](https://starlight.astro.build/reference/frontmatter/), plus the custom field `tags`.
@@ -64,7 +72,8 @@ sidebar:
 
 ## Examples
 
-- Give a guide three everyday examples for non-technical readers, each with its input, what happens and its output.
+- Give each guide three everyday examples for non-technical readers, each with its input, what happens and its output.
+- Treat every page in `skills/`, and any page that teaches how to use something, as a guide.
 - Show input and output in `text` code blocks, so readers can copy them.
 - End each example with one line that says how the reader gained from it.
 - Keep each example true to the tool's real behavior and format.
