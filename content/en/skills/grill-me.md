@@ -3,6 +3,9 @@ title: "Grill me: let your AI interview you before it starts work"
 description: "The grill-me skill turns a loose idea into clear decisions. Instead of guessing what you want, the AI asks you sharp questions until nothing is left unsaid. This guide explains what it is, how to start it in Google Antigravity and other AI tools, and three everyday examples."
 date: 2026-11-28
 tags: ["skills", "grill-me", "antigravity", "beginners"]
+sidebar:
+  label: "🔥 Skill: Grill me"
+  order: 1
 ---
 
 # Grill me: let your AI interview you before it starts work
