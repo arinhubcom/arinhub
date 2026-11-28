@@ -8,41 +8,43 @@ sidebar:
   order: 1
 ---
 
-You ask an AI for help. It answers fast, sounds sure of itself, and gets it wrong. It didn't know what you meant, and it didn't ask. The `grill-me` skill, a saved set of instructions for your AI, reverses that: before the AI does anything, it interviews you, one sharp question after another, until your idea is clear enough to act on. This guide is for you if you've never heard of it.
+You ask an AI for help. It answers fast, sounds sure, and gets it wrong, because it never asked what you meant. The `grill-me` skill, a saved set of instructions for your AI, flips that. Before the AI does anything, it interviews you until your idea is clear. This guide is for you if you've never heard of it.
 
-> **Have you ever had to explain the same thing to an AI three times?**
-> Or got a perfect answer to the wrong question? Grill me fixes that before it happens.
+> **Have you ever got a perfect answer to the wrong question?**
+> Grill me stops that before it starts.
+
+## A quick taste
+
+You type your idea after the command:
+
+```text
+/grill-me I want to sell homemade cakes on weekends.
+```
+
+The AI answers with questions like this one, each with its own suggestion:
+
+```text
+❓ Q1 - Customers: Should you bake mainly birthday cakes ordered
+by families nearby?
+➡️ Yes: one order, one cake, nothing goes to waste.
+```
+
+You reply "1 yes," or you push back. A few rounds later, you have a plan you chose yourself. Example 1 below shows the whole session.
 
 ## In one minute
 
 | | Question | Short answer |
 |---|---|---|
-| 🤔 | What is it? | A command that makes the AI ask *you* questions before it acts. |
+| 🤔 | What is it? | A skill that makes the AI ask *you* questions before it acts. |
 | 🎯 | What do I get? | Clear decisions, fewer wrong turns, and a plan you can defend. |
 | ⌨️ | How do I start it? | Type `/grill-me` followed by your idea. |
-| 🧑‍🍳 | Is it only for programmers? | No. It works for business ideas, writing, trips, and life decisions too. |
-| ⏱️ | How long does it take? | A few rounds of questions in the original; one question after another in Antigravity. |
-| 🛑 | When does it stop? | When no open questions are left. The original then asks you to confirm it understood you; Antigravity goes on with the task. |
-
-## Words you'll meet
-
-| Word | Meaning |
-|---|---|
-| 🚀 Antigravity | Google's AI app for building software; it also comes as a CLI and as editor extensions. |
-| 🗺️ Plan mode | A setting in some AI tools where the AI writes a plan first instead of acting straight away. |
-| 🧩 Skill | A saved set of instructions that teaches an AI assistant one job, such as interviewing you. |
-| ⌨️ Slash command | A word that starts with `/`, such as `/grill-me`, that you type to start a skill or a built-in command. |
-| 💻 CLI | A program you use by typing commands in a text window, called a terminal, instead of clicking. |
-| 🤖 Claude Code | Anthropic's AI assistant that you talk to in a terminal or an editor, and that can work on your files. |
-| 📁 Repository | A folder of files whose history is tracked, usually with Git and often shared on GitHub. |
-| 🧠 Model | The AI "brain" behind a tool; some models are stronger than others. |
-| 🔌 Plugin | An add-on that installs one or more skills into your AI tool. |
-| 📦 `npx` | A command that downloads and runs a small helper program, here the skills installer. |
-| 📄 `CLAUDE.md` | A text file of standing instructions that Claude Code reads when a session starts. Your global one, `~/.claude/CLAUDE.md`, applies in every project; a project's own one applies only there. |
+| 🧑‍🍳 | Is it only for programmers? | No. It works for business ideas, writing, trips, and life decisions. |
+| 🔁 | How does it ask? | In rounds: every question it can ask now, each with a suggested answer. |
+| 🛑 | When does it stop? | When nothing is open and you confirm it understood you. |
 
 ## What "grilling" means
 
-To "grill" someone is to ask them a lot of hard questions, like a reporter or a strict teacher. That sounds unpleasant, but here it works in your favor. Each question finds a decision you hadn't made yet, so the AI doesn't have to guess it for you.
+To "grill" someone is to ask them many hard questions, like a reporter would. Here that works for you. Each question finds a decision you hadn't made yet, so the AI doesn't have to guess it.
 
 Normally the AI works like this:
 
@@ -67,62 +69,48 @@ flowchart LR
 
 ## Where it comes from
 
-The skill was created by **Matt Pocock**. He publishes it, together with related skills, in his open [`mattpocock/skills`](https://github.com/mattpocock/skills) repository and explains it on [AI Hero](https://www.aihero.dev/skills-grill-me). Google built a version straight into its **Antigravity** app as the [`/grill-me` command](https://antigravity.google/docs/commands/grill-me/).
+**Matt Pocock** created the skill. He publishes it with related skills in his open [`mattpocock/skills`](https://github.com/mattpocock/skills) repository on GitHub. He explains it on [AI Hero](https://www.aihero.dev/skills-grill-me).
 
-How the two versions differ:
-
-| | Original (AI Hero, Matt Pocock) | Google Antigravity |
-|---|---|---|
-| 📦 Setup | Install the skills package into your AI tool | Built in; nothing to install |
-| ❓ Question style | Asks in **rounds**: every question it can ask right now, at once | Asks **one question at a time** |
-| ⭐ Suggested answers | Each question is numbered and ends with the AI's recommended answer | Each question lists choices, with the best one first and marked "(Recommended)" |
-| 🔍 Looks things up | Yes, when it can; finding facts is the AI's job, and no project is needed | Yes; it reads your project first and only asks what the files can't answer |
-| 💾 After the interview | Waits for you to confirm it understood you; nothing is saved (it is "stateless") | Continues with your task |
-| 🗺️ Planning | Keep "plan mode" off, so the AI keeps asking instead of rushing to a plan | Combine with `/plan` to get a written plan you approve first |
-| 🌍 Best for | Any idea: business, writing, life decisions, software | Tasks inside a project in Antigravity |
+Google built its own version into Antigravity, its AI app for building software. This guide follows the original; [If you use Antigravity](#if-you-use-antigravity) lists what's different there.
 
 ## How a session works
 
-1. **You start it.** You type the command. The original is built so the AI never starts it by itself.
-2. **The AI looks for answers it can find alone.** Facts are its job; decisions are yours. In Antigravity, it first reads your project. Your usual permissions still apply, so it may ask before it runs anything.
-3. **It asks questions.** In the original, it asks a round of everything it can ask now. In Antigravity, it asks one question with suggested answers.
-4. **You answer, push back, or say "I don't know".** Each answer shapes the next question.
-5. **It stops when nothing is open.** In the original, it asks you to confirm it understood you, and you walk away with a clear idea. In Antigravity, the AI continues with the task.
-
 ```mermaid
 flowchart TD
-    S("You type<br/>/grill-me + your idea") --> E("AI checks what<br/>it can find alone")
-    E --> Q("AI asks the questions<br/>it can ask right now")
+    S("You type<br/>/grill-me + your idea") --> E("AI looks up<br/>facts it can find")
+    E --> Q("AI asks a round<br/>of questions")
     Q --> A("You answer, push back<br/>or say I don't know")
     A --> O{"Any open<br/>questions left?"}
     O -- "yes" --> Q
-    O -- "no" --> V{"Using the<br/>original skill?"}
-    V -- "yes" --> C("You confirm the AI<br/>understood you")
+    O -- "no" --> C("You confirm the AI<br/>understood you")
     C --> R("You leave with<br/>a clear idea")
-    V -- "no" --> T("Antigravity: the AI<br/>goes on with the task")
 ```
 
-Why the questions come in a sensible order: the AI only asks what it can ask *now*. It won't ask "what color should the shop sign be?" before you've decided whether you're opening a shop at all.
+1. **You start it.** The AI never starts `grill-me` by itself.
+2. **It looks up facts.** Facts are the AI's job; decisions are yours.
+3. **It asks a round.** Every question it can ask now, numbered, each with a suggested answer.
+4. **You answer.** Agree, push back, or say "I don't know."
+5. **It checks with you.** When nothing is open, you confirm it understood you. Nothing is saved.
+
+Why this order works: the AI asks only what it can ask *now*. It won't ask about the shop sign before you've decided to open a shop.
+
+Prefer one question at a time? Add this line to your global `CLAUDE.md`, a file of standing instructions that Claude Code reads in every project:
+
+```text
+When grilling, ask one question at a time.
+```
 
 ## How to start it
 
 | Where | What to do |
 |---|---|
-| 🚀 Antigravity app | Type `/grill-me` and your task in the message box. Choose an answer, then **Submit** or **Skip**. Close the card (X) to stop. |
-| 💻 Antigravity CLI | Type `/grill-me` and your task. Pick with the arrow keys and Enter or a number, choose **Write-in…** for your own answer, press Esc to skip. |
-| 🗺️ Antigravity, with a plan | Type `/plan /grill-me` and your task. You get the interview first, then a plan to approve. |
-| 🤖 Claude Code | Install once: `claude plugin install mattpocock-skills@claude-plugins-official`. Then type `/mattpocock-skills:grill-me` and your idea; Claude Code puts the plugin's name in front of its skills. |
-| 🧰 Other AI tools | Install with `npx skills@latest add mattpocock/skills`. When it asks which skills to take, pick both `grill-me` and `grilling`, because `grill-me` hands the work to `grilling`. Then type `/grill-me`. |
+| 🤖 Claude Code | Install once: `claude plugin install mattpocock-skills@claude-plugins-official`. Then type `/mattpocock-skills:grill-me`. |
+| 🧰 Other AI tools | Run `npx skills@latest add mattpocock/skills`, pick `grill-me` and `grilling`, then type `/grill-me`. |
+| 🚀 Antigravity | Nothing to install; see [If you use Antigravity](#if-you-use-antigravity). |
 
-With the original installed, the helper skill `grilling` can also start by itself when you ask the AI to stress-test your thinking or use the word "grill".
+Claude Code is Anthropic's AI assistant. It puts a plugin's name in front of the plugin's skills, so the command is longer there. A plugin is an add-on that installs skills. `npx` is a command that downloads and runs a small helper program.
 
-If you type `/grill-me` with no task in Antigravity, the AI looks around your project and asks what you want to work on.
-
-Prefer one question at a time with the original? Its docs suggest adding this line to your *global* `CLAUDE.md` file, so it applies everywhere and not only in one project:
-
-```text
-When grilling, ask one question at a time.
-```
+`grill-me` hands its work to a second skill, `grilling`, so install both. Once installed, `grilling` can also start by itself. That happens when you ask the AI to stress-test your thinking or use the word "grill."
 
 ## When to use it, and when not
 
@@ -133,8 +121,8 @@ When grilling, ask one question at a time.
 | 🧱 A big or risky change you can't easily undo | ✅ Yes |
 | 🕳️ You want someone to find the holes in your plan | ✅ Yes |
 | 📋 You already know exactly what you want, in detail | ❌ No, just ask for it |
-| 🎨 "How should it look?" or "How should it feel?" | ❌ No, try a quick draft or sketch first, then come back |
-| 🏔️ A huge project with hundreds of decisions | ⚠️ Split it into smaller pieces first, then grill each piece |
+| 🎨 "How should it look?" or "How should it feel?" | ❌ No, make a quick sketch first, then come back |
+| 🏔️ A huge project with hundreds of decisions | ⚠️ Split it into smaller pieces, then grill each one |
 
 ## Tips for a good session
 
@@ -143,16 +131,17 @@ When grilling, ask one question at a time.
 | 🗣️ Push back | If you answer "agreed" to everything, the AI made the decisions, not you. |
 | 🤷 Say "I don't know" | It's a real answer, and better than a guess presented as a fact. |
 | 🆕 Start in a fresh conversation | Old messages can steer the questions the wrong way. |
-| 🧠 Use the best model you have | Good questions depend on the AI knowing how things usually go wrong. |
-| 🔢 Count rounds, not questions | With the original, forty questions in four rounds is a normal session. |
+| 🗺️ Keep plan mode off | In plan mode the AI rushes to write a plan instead of asking. |
+| 🧠 Use the best model you have | The model, the AI's "brain," decides how good the questions are. |
+| 🔢 Count rounds, not questions | Forty questions in four rounds is a normal session. |
 
-You know it's working when you disagree at least once, when you end up somewhere you didn't expect, and when you could explain each decision to someone who wasn't there.
+You know it's working when you disagree at least once and end up somewhere you didn't expect. At the end, you could explain each decision to someone who wasn't there.
 
 ## Three everyday examples
 
-The conversations below are shortened and use the original's round format: numbered questions, each with the AI's recommended answer after the ➡️ arrow. Each question is worded so "yes" accepts that answer, so you can reply by number, for example "1 yes, 2 no, here's why". Antigravity asks the same kind of questions, but shows each one alone on a card, with a few answer choices, the "(Recommended)" one first, and a field for your own answer.
+These conversations are shortened. Each question is worded so "yes" accepts the suggestion after the ➡️ arrow. So you can reply by number, for example "1 yes, 2 no, here's why."
 
-### Example 1: Starting a weekend cake business 🎂
+### Example 1: starting a weekend cake business 🎂
 
 **Input:**
 
@@ -178,7 +167,9 @@ them is my job, not yours.
 
 **Your answer:** "1 yes. 2 yes. 3 yes, here's my town."
 
-**Next round from the AI:** it reports the rules it found for your town and asks whether you'll meet them before the first paid order. Because Q1 is settled, it now asks whether customers pick up or you deliver, how many days ahead people must order, how you handle allergies, and how you find your first five customers. You answer each one: orders 7 days ahead, nut-free only on request, and delivery on your own street.
+**Next round from the AI:** it reports the rules for your town and asks if you'll meet them before the first paid order. Now that Q1 is settled, it also asks about pick-up or delivery, how early people must order, allergies, and first customers.
+
+**Your answer:** orders 7 days ahead, nut-free only on request, and delivery on your own street. For first customers, a post in the neighborhood group and 3 trial cakes for friends.
 
 **Output:**
 
@@ -196,9 +187,9 @@ Your plan in short:
 Did I get this right? Confirm, or tell me what to change.
 ```
 
-**How it helped:** You learned the local rules before you sold a single cake, and you set a weekly limit that protects your weekends.
+**How it helped:** you learned the local rules before you sold a single cake, and you set a weekly limit that protects your weekends.
 
-### Example 2: Planning a family trip 🧳
+### Example 2: planning a family trip 🧳
 
 **Input:**
 
@@ -223,7 +214,9 @@ activity before you leave?
 
 **Your answer:** "1 yes, and our younger child (6) gets car-sick, the older one is 10. 2 yes. 3 yes, last year we argued every afternoon."
 
-**Next round from the AI:** because of the car-sickness, it asks whether you'll go by train. Because the children are 6 and 10, it asks whether a beach with shallow water suits you, and whether you want an apartment with a kitchen. You answer yes to all three.
+**Next round from the AI:** because of the car-sickness, it asks whether you'll go by train. Because the children are 6 and 10, it asks about a shallow beach and an apartment with a kitchen.
+
+**Your answer:** yes to all three.
 
 **Output:**
 
@@ -239,9 +232,9 @@ Trip brief:
 Did I get this right? Confirm, or tell me what to change.
 ```
 
-**How it helped:** One question turned last year's afternoon arguments into a simple rule, before anyone started packing.
+**How it helped:** one question turned last year's afternoon arguments into a simple rule, before anyone started packing.
 
-### Example 3: Switching careers 💼
+### Example 3: switching careers 💼
 
 **Input:**
 
@@ -268,7 +261,7 @@ we'll look at day-time roles.
 
 **Your answer:** "1 yes, I've never seen the work up close. 2 yes, one year is my limit. 3 yes, my partner can cover the evenings."
 
-**Next round from the AI:** with a one-year limit, it asks whether part-time study while you keep working fits, and whether your experience managing people could lead to a ward or clinic role later.
+**Next round from the AI:** with a one-year limit, it asks whether part-time study fits while you keep working. It also asks whether your experience managing people could lead to a ward or clinic role later.
 
 **Output:**
 
@@ -283,12 +276,43 @@ Decision so far:
 Did I get this right? Confirm, or tell me what to change.
 ```
 
-**How it helped:** Instead of a big leap based on a feeling, you got three small, safe steps that will tell you if nursing really suits you.
+**How it helped:** instead of a big leap on a hunch, you got three small, safe steps that show if nursing suits you.
+
+## If you use Antigravity
+
+Antigravity is Google's AI app for building software. It also comes as a command-line tool, a program you use by typing in a terminal, and as editor extensions. Its `/grill-me` command is built in, so there's nothing to install.
+
+| What | In Antigravity |
+|---|---|
+| ❓ Questions | One at a time, on a card with a few answer choices. |
+| ⭐ Suggestion | The best choice comes first, marked "(Recommended)." |
+| 🔍 Looking things up | It reads your project first and asks only what the files can't answer. |
+| 🛑 The end | No confirmation step; it goes straight on with your task. |
+| 🗺️ Planning | Type `/plan /grill-me` and your task to get a plan to approve first. |
+| 🔐 Permissions | Your usual permissions apply, so it may ask before it runs anything. |
+
+In the app, choose an answer, then **Submit** or **Skip**; close the card (X) to stop. In the command-line tool, pick with the arrow keys and Enter, or type a number. Choose **Write-in…** for your own answer, or press Esc to skip. With no task, `/grill-me` looks around your project and asks what you want to work on.
+
+## Words you'll meet
+
+| Word | Meaning |
+|---|---|
+| 🚀 Antigravity | Google's AI app for building software, also as a command-line tool and editor extensions. |
+| 🤖 Claude Code | Anthropic's AI assistant for the terminal or an editor; it can work on your files. |
+| 📄 `CLAUDE.md` | Instructions Claude Code reads at start; the global `~/.claude/CLAUDE.md` covers every project. |
+| 💻 Command-line tool | A program you use by typing commands in a terminal instead of clicking. |
+| 🧠 Model | The AI "brain" behind a tool; some are stronger than others. |
+| 📦 `npx` | A command that downloads and runs a small helper program. |
+| 🗺️ Plan mode | A setting where the AI writes a plan first instead of acting. |
+| 🔌 Plugin | An add-on that installs one or more skills into your AI tool. |
+| 📁 Repository | A folder of files with a tracked history, usually shared on GitHub. |
+| 🧩 Skill | Saved instructions that teach an AI assistant one job, such as interviewing you. |
+| ⌨️ Slash command | A word starting with `/`, such as `/grill-me`, that starts a skill or command. |
 
 ## Sources
 
 - Google Antigravity documentation: [`/grill-me` command](https://antigravity.google/docs/commands/grill-me/)
 - AI Hero: [`grill-me` skill](https://www.aihero.dev/skills-grill-me)
 - Matt Pocock: [`mattpocock/skills` on GitHub](https://github.com/mattpocock/skills), including [`grill-me/SKILL.md`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md) and the [`grilling/SKILL.md`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md) it hands the work to
-- Claude Code docs: [overview](https://code.claude.com/docs/en/overview), [`CLAUDE.md` memory](https://code.claude.com/docs/en/memory) and [plugins](https://code.claude.com/docs/en/plugins)
+- Claude Code docs: [overview](https://code.claude.com/docs/en/overview), [`CLAUDE.md` memory](https://code.claude.com/docs/en/memory), [skills](https://code.claude.com/docs/en/skills), and [plugins](https://code.claude.com/docs/en/plugins)
 - npm docs: [`npx`](https://docs.npmjs.com/cli/commands/npx)
