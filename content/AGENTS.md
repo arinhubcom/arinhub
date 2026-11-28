@@ -30,7 +30,7 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 title: "Grill me: let your AI interview you before it starts work"
 description: "The grill-me skill turns a loose idea into clear decisions."
 date: 2026-11-28
-tags: ["skills", "antigravity", "Matt Pocock", "interview"]
+tags: ["skills", "antigravity", "matt", "interview"]
 sidebar:
   label: "🔥 Skill: Grill me"
   order: 1

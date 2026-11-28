@@ -2,7 +2,7 @@
 title: "Grill me: let your AI interview you before it starts work"
 description: "The grill-me skill turns a loose idea into clear decisions. This guide explains what it is, how to start it in Google Antigravity and other AI tools, and shows three everyday examples."
 date: 2026-11-28
-tags: ["skills", "antigravity", "Matt Pocock", "interview"]
+tags: ["skills", "antigravity", "matt", "interview"]
 sidebar:
   label: "🔥 Skill: Grill me"
   order: 1
