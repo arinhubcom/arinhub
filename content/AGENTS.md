@@ -40,7 +40,7 @@ sidebar:
 
 - Start the body with a paragraph, never a `#` heading; Starlight already renders `title` as the top heading.
 - Use `##` and `###` headings only; Starlight lists those two levels in the table of contents.
-- Open with a perex: a short bold-labelled paragraph that says what the page covers and why it matters.
+- Open with a perex: a short first paragraph that says what the page covers and why it matters; never label it.
 - Follow the perex with a hook: a short question or quote that names a problem the reader knows.
 - Put a quick summary table near the top for readers who only skim.
 - End with a `## Sources` list that links every source the page relies on.

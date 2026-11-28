@@ -8,7 +8,7 @@ sidebar:
   order: 1
 ---
 
-**Perex:** You ask an AI for help. It answers fast, sounds sure of itself, and gets it wrong. It didn't know what you meant, and it didn't ask. The `grill-me` skill reverses that: before the AI does anything, it interviews you, one sharp question after another, until your idea is clear enough to act on. This guide is for you if you've never heard of it.
+You ask an AI for help. It answers fast, sounds sure of itself, and gets it wrong. It didn't know what you meant, and it didn't ask. The `grill-me` skill reverses that: before the AI does anything, it interviews you, one sharp question after another, until your idea is clear enough to act on. This guide is for you if you've never heard of it.
 
 > **Have you ever had to explain the same thing to an AI three times?**
 > Or got a perfect answer to the wrong question? Grill me fixes that before it happens.
