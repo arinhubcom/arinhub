@@ -21,7 +21,7 @@ tags: ["skills", "grill-me", "antigravity", "beginners"]
 | ⌨️ | How do I start it? | Type `/grill-me` followed by your idea. |
 | 🧑‍🍳 | Is it only for programmers? | No. It works for business ideas, writing, trips, and life decisions too. |
 | ⏱️ | How long does it take? | A few rounds of questions in the original; one question after another in Antigravity. |
-| 🛑 | When does it stop? | When no open questions are left and you confirm the AI understood you. |
+| 🛑 | When does it stop? | When no open questions are left. The original then asks you to confirm it understood you; Antigravity goes on with the task. |
 
 ## What "grilling" means
 
@@ -44,7 +44,7 @@ flowchart LR
     A(["You: a vague<br/>idea"]) --> B(["AI asks<br/>sharp questions"])
     B --> C(["You decide,<br/>one point at a time"])
     C --> B
-    C --> D(["A clear idea<br/>you confirm"])
+    C --> D(["A clear idea<br/>you both share"])
 ```
 
 ## Where it comes from
@@ -78,8 +78,9 @@ flowchart TD
     Q --> A(["You answer, push back<br/>or say I don't know"])
     A --> O{"Any open<br/>questions left?"}
     O -- "yes" --> Q
-    O -- "no" --> C(["You confirm the AI<br/>understood you"])
-    C --> R(["A clear idea,<br/>or the AI starts the task"])
+    O -- "no, original" --> C(["You confirm the AI<br/>understood you"])
+    C --> R(["You leave with<br/>a clear idea"])
+    O -- "no, Antigravity" --> T(["The AI goes on<br/>with the task"])
 ```
 
 Why the questions come in a sensible order: the AI only asks what it can ask *now*. It won't ask "what color should the shop sign be?" before you've decided whether you're opening a shop at all.
@@ -93,6 +94,8 @@ Why the questions come in a sensible order: the AI only asks what it can ask *no
 | 🗺️ Antigravity, with a plan | Type `/plan /grill-me` and your task. You get the interview first, then a plan to approve. |
 | 🤖 Claude Code | Install once: `claude plugin install mattpocock-skills@claude-plugins-official`. Then type `/grill-me` and your idea. |
 | 🧰 Other AI tools | Install with `npx skills@latest add mattpocock/skills`. When it asks which skills to take, pick both `grill-me` and `grilling`, because `grill-me` hands the work to `grilling`. Then type `/grill-me`. |
+
+With the original installed, the helper skill `grilling` can also start by itself when you ask the AI to stress-test your thinking or use the word "grill".
 
 If you type `/grill-me` with no task in Antigravity, the AI looks around your project and asks what you want to work on.
 
@@ -128,7 +131,7 @@ You know it's working when you disagree at least once, when you end up somewhere
 
 ## Three everyday examples
 
-The conversations below are shortened and use the original's round format: numbered questions, each with the AI's recommended answer after the ➡️ arrow. You can answer by number, for example "1 yes, 2 no, here's why". In Antigravity you see the same kind of questions one at a time, with the recommended choice marked.
+The conversations below are shortened and use the original's round format: numbered questions, each with the AI's recommended answer after the ➡️ arrow. Each question is worded so "yes" accepts that answer, so you can reply by number, for example "1 yes, 2 no, here's why". Antigravity asks the same kind of questions, but shows each one alone on a card, with a few answer choices, the "(Recommended)" one first, and a field for your own answer.
 
 ### Example 1: Starting a weekend cake business 🎂
 
@@ -141,25 +144,22 @@ The conversations below are shortened and use the original's round format: numbe
 **First round from the AI:**
 
 ```text
-❓ Q1 - Customers: Who are you baking for: neighbors and friends,
-office lunches, or birthday orders?
-➡️ Birthday orders for families nearby: one order, one cake, no waste.
+❓ Q1 - Customers: Should you bake mainly birthday cakes ordered
+by families nearby?
+➡️ Yes: one order, one cake, nothing goes to waste.
 
-❓ Q2 - Capacity: Should you cap how many cakes you bake per weekend?
-➡️ Yes, start with at most 4, so baking stays fun.
+❓ Q2 - Capacity: Should you bake at most 4 cakes per weekend?
+➡️ Yes, so baking stays fun and your weekend stays yours.
 
-❓ Q3 - Hand-over: Should customers pick cakes up from you?
-➡️ Yes, pick-up only at first; delivery adds cost and risk.
-
-Fact I checked for you: many countries require you to register
-or take a food-safety course before you sell food made at home.
-I can't confirm the rules where you live, so I've added it as a
-task in the plan.
+❓ Q3 - Rules: Will you tell me your country and town, so I can
+look up the rules for selling food made at home?
+➡️ Yes; the rules differ from place to place, and checking
+them is my job, not yours.
 ```
 
-**Your answer:** "1 yes, 2 yes, 3 yes, but I'd like to deliver to my street."
+**Your answer:** "1 yes. 2 yes. 3 yes, here's my town."
 
-**Next round from the AI:** how many days ahead people must order, how you handle allergies, what happens when you're ill, and how you find your first five customers.
+**Next round from the AI:** it reports the rules it found for your town and asks whether you'll meet them before the first paid order. Because Q1 is settled, it now asks whether customers pick up or you deliver, how many days ahead people must order, how you handle allergies, and how you find your first five customers. You answer that you'd like to deliver on your own street.
 
 **Output:**
 
@@ -169,15 +169,15 @@ Your plan in short:
 - At most 4 cakes per weekend, ordered at least 7 days ahead.
 - Pick-up, or delivery on your own street only.
 - Each order form lists allergens; nut-free on request only.
-- Before the first paid order: check your local rules for
-  selling homemade food.
+- Before the first paid order: meet the local rules I found
+  for selling homemade food.
 - First customers: a post in the neighborhood group and 3 trial
   cakes for friends in exchange for photos and reviews.
 
 Did I get this right? Confirm, or tell me what to change.
 ```
 
-**How it helped:** You found the registration question before you sold a single cake, and you set a weekly limit that protects your weekends.
+**How it helped:** You learned the local rules before you sold a single cake, and you set a weekly limit that protects your weekends.
 
 ### Example 2: Planning a family trip 🧳
 
@@ -190,23 +190,21 @@ Did I get this right? Confirm, or tell me what to change.
 **First round from the AI:**
 
 ```text
-❓ Q1 - Travelers: How old are the children, and does anyone get
-car-sick?
-➡️ Tell me the ages; car-sickness decides how you travel.
+❓ Q1 - Travel time: Should the trip take at most about 4 hours
+door to door?
+➡️ Yes; shorter journeys are easier with children.
 
-❓ Q2 - Type of place: Should it be a beach holiday?
-➡️ Yes, a beach with shallow water suits most young families.
-
-❓ Q3 - Budget: Should you agree on a total budget before you book?
+❓ Q2 - Budget: Should you agree on a total budget before you book?
 ➡️ Yes, and keep 10% aside for surprises.
 
-❓ Q4 - Lessons: What ruined a past holiday that you want to avoid?
-➡️ Name one thing; it usually becomes the most useful rule.
+❓ Q3 - Afternoons: Should each family member pick one "must-do"
+activity before you leave?
+➡️ Yes; it stops daily arguments about what to do.
 ```
 
-**Your answer:** "Kids are 6 and 10, the younger one gets car-sick. 2 yes. 3 yes. 4: last year we argued every afternoon about what to do."
+**Your answer:** "1 yes, and our younger child (6) gets car-sick, the older one is 10. 2 yes. 3 yes, last year we argued every afternoon."
 
-**Next round from the AI:** now that car-sickness is known, it asks whether a train ride of up to four hours is fine, whether you want an apartment with a kitchen, and whether each person could pick one activity in advance.
+**Next round from the AI:** because of the car-sickness, it asks whether you'll go by train. Because the children are 6 and 10, it asks whether a beach with shallow water suits you, and whether you want an apartment with a kitchen.
 
 **Output:**
 
@@ -222,7 +220,7 @@ Trip brief:
 Did I get this right? Confirm, or tell me what to change.
 ```
 
-**How it helped:** The question about what ruined past trips turned last year's arguments into a simple rule, before anyone started packing.
+**How it helped:** One question turned last year's afternoon arguments into a simple rule, before anyone started packing.
 
 ### Example 3: Switching careers 💼
 
@@ -235,25 +233,23 @@ Did I get this right? Confirm, or tell me what to change.
 **First round from the AI:**
 
 ```text
-❓ Q1 - Motivation: Is the main reason that you want work that
-feels useful?
-➡️ Yes, if that's true; it changes which jobs fit you best.
+❓ Q1 - First-hand look: Should you spend a few days in a hospital
+or care home before you decide?
+➡️ Yes; seeing the work beats imagining it.
 
-❓ Q2 - First-hand look: Have you seen the work up close, in a
-hospital or care home?
-➡️ No? Then do that before you decide anything big.
+❓ Q2 - Money: Should you plan for at most one year on a lower
+income while you study?
+➡️ Yes; a limit you set now keeps the plan safe.
 
-❓ Q3 - Money: How long could you live on a lower income while
-you study?
-➡️ Give a number of months; it decides full-time or part-time study.
-
-Fact I checked for you: nursing usually includes night and weekend
-shifts. I've added a question about that to the next round.
+❓ Q3 - Shifts: Nursing often includes night and weekend shifts.
+Can your home life handle them?
+➡️ Yes, if someone at home can cover the evenings; if not,
+we'll look at day-time roles.
 ```
 
-**Your answer:** "1 yes. 2 no, never. 3 about one year, not three."
+**Your answer:** "1 yes, I've never seen the work up close. 2 yes, one year is my limit. 3 yes, my partner can cover the evenings."
 
-**Next round from the AI:** whether part-time study while working fits a one-year budget, how night shifts would fit your family life, and whether your experience managing people could lead to a ward or clinic role later.
+**Next round from the AI:** with a one-year limit, it asks whether part-time study while you keep working fits, and whether your experience managing people could lead to a ward or clinic role later.
 
 **Output:**
 
