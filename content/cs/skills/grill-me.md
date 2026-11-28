@@ -44,7 +44,7 @@ Odpovíte `1 ano`, nebo nesouhlasíte. Po pár kolech máte plán, který jste s
 
 ## Co znamená „grill“
 
-Anglické „grill“ znamená zasypat někoho těžkými otázkami, jako to dělá novinář. Tady to pracuje pro vás. Každá otázka najde rozhodnutí, které ještě nemáte, takže ho AI nemusí hádat.
+Anglické „grill“ znamená zasypat někoho těžkými otázkami, jako to dělá novinář. Tady se to obrací ve váš prospěch. Každá otázka najde rozhodnutí, které ještě nemáte, takže ho AI nemusí hádat.
 
 AI obvykle pracuje takhle:
 
@@ -62,7 +62,7 @@ S `grill-me` se pořadí obrátí: AI se nejdřív ptá a vy rozhodujete. Jednot
 
 Skill vytvořil **Matt Pocock**. Spolu s dalšími skilly ho zveřejňuje ve svém otevřeném repozitáři [`mattpocock/skills`](https://github.com/mattpocock/skills), tedy sdílené složce souborů na GitHubu. Vysvětluje ho na webu [AI Hero](https://www.aihero.dev/skills-grill-me).
 
-Google vestavěl vlastní verzi do Antigravity, své AI aplikace pro vývoj softwaru. Tento průvodce sleduje originál; čím se liší Antigravity, popisuje oddíl [Pokud používáte Antigravity](#pokud-používáte-antigravity).
+Google zabudoval vlastní verzi do Antigravity, své AI aplikace pro vývoj softwaru. Tento průvodce sleduje originál; čím se liší Antigravity, popisuje oddíl [Pokud používáte Antigravity](#pokud-používáte-antigravity).
 
 ## Jak sezení probíhá
 
@@ -83,7 +83,7 @@ flowchart TD
 4. **Odpovíte.** Souhlasíte, nesouhlasíte, nebo řeknete „nevím“.
 5. **AI si to s vámi ověří.** Když nic nezbývá, potvrdíte, že vám rozumí. Nic se neukládá.
 
-Proč tohle pořadí funguje: AI se ptá jen na to, na co se může zeptat *teď*. Nezeptá se na firemní štít dřív, než se rozhodnete obchod otevřít.
+Proč tohle pořadí funguje: AI se ptá jen na to, na co se může zeptat *teď*. Nezeptá se na ceduli nad obchodem dřív, než se rozhodnete obchod otevřít.
 
 ## Jak ho spustit
 
@@ -121,8 +121,8 @@ When grilling, ask one question at a time.
 |---|---|
 | 🗣️ Nesouhlaste | Když na všechno řeknete „souhlasím“, rozhodla AI, ne vy. |
 | 🤷 Řekněte „nevím“ | Je to skutečná odpověď a lepší než odhad vydávaný za fakt. |
-| 🆕 Začněte v nové konverzaci | Staré zprávy můžou otázky stočit špatným směrem. |
-| 🗺️ Vypněte plánovací režim | V plánovacím režimu AI spěchá napsat plán, místo aby se ptala. |
+| 🆕 Začněte v nové konverzaci | Staré zprávy mohou otázky stočit špatným směrem. |
+| 🗺️ Vypněte plánovací režim | V plánovacím režimu AI pospíchá s psaním plánu, místo aby se ptala. |
 | 🧠 Použijte nejlepší model, jaký máte | Model, „mozek“ AI, rozhoduje o tom, jak dobré budou otázky. |
 | 🔢 Počítejte kola, ne otázky | Čtyřicet otázek ve čtyřech kolech je běžné sezení. |
 
@@ -232,7 +232,7 @@ Sedí to? Potvrďte, nebo napište, co změnit.
 **Vstup:**
 
 ```text
-/grill-me Vedu obchod a přemýšlím o práci zdravotní sestry.
+/grill-me Pracuji jako vedoucí obchodu a přemýšlím o práci zdravotní sestry.
 ```
 
 **První kolo od AI:**
@@ -247,23 +247,24 @@ nižšího příjmu?
 ➡️ Ano; hranice stanovená teď drží plán v bezpečí.
 
 ❓ Q3 – Směny: Práce sestry často zahrnuje noční a víkendové
-směny. Zvládne to váš domov?
-➡️ Ano, pokud doma někdo pokryje večery; jinak se podíváme
+směny. Dá se to skloubit s vaším soukromým životem?
+➡️ Ano, pokud se doma někdo postará o večery; jinak se podíváme
 na denní pozice.
 ```
 
-**Vaše odpověď:** „1 ano, zblízka tu práci neznám. 2 ano, rok je moje hranice. 3 ano, večery pokryje partner.“
+**Vaše odpověď:** „1 ano, zblízka tu práci neznám. 2 ano, rok je moje hranice. 3 ano, o večery se postará partner.“
 
 **Další kolo od AI:** s hranicí jednoho roku se ptá, jestli půjde studium při zaměstnání. Ptá se také, jestli by vaše zkušenost s vedením lidí mohla později vést k vedoucí pozici na oddělení nebo na klinice.
 
 **Výstup:**
 
 ```text
-Zatímní rozhodnutí:
-- Na odchod z práce je brzy: práci zatím neznáte zblízka.
-- Krok 1: dva dny dobrovolnictví nebo stínování v domově pro seniory.
-- Krok 2: sepsat kurzy ošetřovatelství při zaměstnání v okolí,
-  s délkou a cenou.
+Dosavadní rozhodnutí:
+- S výpovědí ještě počkejte: sesterské povolání zatím neznáte zblízka.
+- Krok 1: dva dny dobrovolnické práce nebo praxe po boku sestry
+  v domově pro seniory.
+- Krok 2: vypsat si kurzy ošetřovatelství při zaměstnání ve vašem
+  okolí, s délkou a cenou.
 - Krok 3: promluvit si se dvěma sestrami o směnách a stresu.
 - Za 3 měsíce se rozhodnout znovu, podle skutečných faktů
   místo odhadů.
@@ -275,7 +276,7 @@ Sedí to? Potvrďte, nebo napište, co změnit.
 
 ## Pokud používáte Antigravity
 
-Antigravity je AI aplikace od Googlu pro vývoj softwaru. Existuje také jako nástroj příkazové řádky, který ovládáte psaním v okně terminálu. A také jako rozšíření editorů, tedy doplňky pro editory kódu. Příkaz `/grill-me` je v ní vestavěný, takže nic neinstalujete.
+Antigravity je AI aplikace od Googlu pro vývoj softwaru. Je dostupná také jako nástroj příkazové řádky, který ovládáte psaním v okně terminálu, a jako rozšíření pro editory kódu. Příkaz `/grill-me` je zabudovaný přímo v Antigravity, takže nic neinstalujete.
 
 | Co | V Antigravity |
 |---|---|
@@ -286,15 +287,16 @@ Antigravity je AI aplikace od Googlu pro vývoj softwaru. Existuje také jako n�
 | 🗺️ Plánování | Napište `/plan /grill-me` a úkol: nejdřív rozhovor, pak plán ke schválení. |
 | 🔐 Oprávnění | Platí vaše obvyklá oprávnění, takže se může zeptat, než něco spustí. |
 
-V aplikaci vyberte odpověď nebo napište vlastní a pak zvolte **Submit** nebo **Skip**. Kartu zavřete křížkem (X), když chcete skončit. V nástroji příkazové řádky vybírejte šipkami a klávesou Enter, nebo napište číslo. Vlastní odpověď napíšete přes **Write-in…**, klávesou Esc otázku přeskočíte. Bez zadaného úkolu se `/grill-me` rozhlédne po projektu a zeptá se, na čem chcete pracovat.
+V aplikaci vyberte odpověď nebo napište vlastní a pak zvolte **Submit** (odeslat) nebo **Skip** (přeskočit). Kartu zavřete křížkem (X), když chcete skončit. V nástroji příkazové řádky vybírejte šipkami a klávesou Enter, nebo napište číslo. Vlastní odpověď napíšete přes **Write-in…**, klávesou Esc otázku přeskočíte. Bez zadaného úkolu se `/grill-me` rozhlédne po projektu a zeptá se, na čem chcete pracovat.
 
 ## Slova, která potkáte
 
 | Slovo | Význam |
 |---|---|
-| 🚀 Antigravity | AI aplikace od Googlu pro vývoj softwaru, také jako nástroj příkazové řádky. |
+| 🚀 Antigravity | AI aplikace od Googlu pro vývoj softwaru, i jako nástroj příkazové řádky a rozšíření editorů. |
 | 🤖 Claude Code | AI asistent od Anthropicu pro terminál nebo editor; umí pracovat s vašimi soubory. |
 | 📄 `CLAUDE.md` | Pokyny, které Claude Code čte při startu; globální `~/.claude/CLAUDE.md` platí všude. |
+| ⌨️ Lomítkový příkaz | Slovo začínající `/`, třeba `/grill-me`, které spustí skill nebo příkaz. |
 | 🧠 Model | „Mozek“ AI nástroje; některé modely jsou silnější než jiné. |
 | 💻 Nástroj příkazové řádky | Program, který ovládáte psaním příkazů v terminálu místo klikání. |
 | 📦 `npx` | Příkaz, který stáhne a spustí malý pomocný program. |
@@ -302,7 +304,6 @@ V aplikaci vyberte odpověď nebo napište vlastní a pak zvolte **Submit** nebo
 | 🔌 Plugin | Doplněk, který do AI nástroje nainstaluje jeden nebo více skillů. |
 | 📁 Repozitář | Složka souborů se sledovanou historií, obvykle sdílená na GitHubu. |
 | 🧩 Skill | Uložené pokyny, které AI asistenta naučí jednu práci, třeba vás vyzpovídat. |
-| ⌨️ Lomítkový příkaz | Slovo začínající `/`, třeba `/grill-me`, které spustí skill nebo příkaz. |
 
 ## Zdroje
 
