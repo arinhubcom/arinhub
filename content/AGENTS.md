@@ -17,8 +17,8 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 ## Front matter
 
 - Use only the fields in the [Starlight frontmatter reference](https://starlight.astro.build/reference/frontmatter/), plus the custom fields listed below.
-- Give every page a `title`; Starlight requires it and renders it as the page's top heading.
-- Write `description` as one or two plain sentences; Starlight uses it for search engines and social previews.
+- Give every page a `title`.
+- Write `description` as one or two plain sentences.
 - Add `sidebar.label` as a short form of the title: an emoji, the page type, a colon and a short name.
 - Set `sidebar.order` to a number unique within its folder; lower numbers appear higher.
 - Add the custom fields `date` (`YYYY-MM-DD`) and `tags` (a list of strings) to every page.
@@ -50,7 +50,6 @@ sidebar:
 - Use tables to compare options or answer short questions; start each row or column header with one emoji.
 - Draw flows and processes as Mermaid `flowchart` diagrams with rounded nodes, never `stateDiagram`.
 - Break every Mermaid label by hand with `<br/>`, about 30 characters per line.
-- Render every changed Mermaid diagram before you commit, for example with `npx @mermaid-js/mermaid-cli`.
 - Use Starlight asides (`:::note`, `:::tip`, `:::caution`, `:::danger`) for short warnings and tips.
 
 ## Examples
@@ -63,4 +62,5 @@ sidebar:
 ## Before you commit
 
 - Check that the front matter parses as YAML.
-- Check every link and every factual claim against its source.
+- Check that every link resolves.
+- Render every changed Mermaid diagram, for example with `npx @mermaid-js/mermaid-cli`.
