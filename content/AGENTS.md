@@ -1,6 +1,6 @@
 # Content rules
 
-These rules apply to every page under `content/`. The pages are Markdown for an [Astro Starlight](https://starlight.astro.build/) site; English pages live in `content/en/`.
+These rules apply to every page under `content/`. The pages are Markdown for an [Astro Starlight](https://starlight.astro.build/) site; English pages live in `content/en/`, and Czech translations in `content/cs/`.
 
 ## Goal
 
@@ -91,6 +91,16 @@ sidebar:
 - Keep each page's Flesch reading ease at 70 or higher.
 - Keep each sentence to 25 words or fewer, and each table cell to 15 words or fewer.
 - Add a product name that Vale wrongly flags to `.vale/styles/config/vocabularies/Content/accept.txt`.
+
+## Translations
+
+- Put a Czech translation in `content/cs/` at the same path and filename as its English page.
+- Keep the structure, `tags`, `sidebar.order`, code, commands, and links; translate the prose and other front matter.
+- Set the translation's own `lastUpdated` when you change it.
+- Address Czech readers in the plural (vykání), which also avoids choosing a gender.
+- Write Czech with full diacritics and Czech quotation marks („…“).
+- Update in-page links to the translated headings, such as `#jak-sezení-probíhá`; anchors keep diacritics.
+- Know that Vale skips `content/cs/`; check Czech sentence and table-cell lengths yourself.
 
 ## Before you commit
 
