@@ -20,8 +20,8 @@ tags: ["skills", "grill-me", "antigravity", "beginners"]
 | 🎯 | What do I get? | Clear decisions, fewer wrong turns, and a plan you can defend. |
 | ⌨️ | How do I start it? | Type `/grill-me` followed by your idea. |
 | 🧑‍🍳 | Is it only for programmers? | No. It works for business ideas, writing, trips, and life decisions too. |
-| ⏱️ | How long does it take? | A few rounds of questions. |
-| 🛑 | When does it stop? | When no open questions are left. |
+| ⏱️ | How long does it take? | A few rounds of questions in the original; one question after another in Antigravity. |
+| 🛑 | When does it stop? | When no open questions are left and you confirm the AI understood you. |
 
 ## What "grilling" means
 
@@ -44,12 +44,12 @@ flowchart LR
     A(["You: a vague<br/>idea"]) --> B(["AI asks<br/>sharp questions"])
     B --> C(["You decide,<br/>one point at a time"])
     C --> B
-    C --> D(["A clear idea<br/>you can act on"])
+    C --> D(["A clear idea<br/>you confirm"])
 ```
 
 ## Where it comes from
 
-The skill was created by **Matt Pocock**, a developer and teacher at AI Hero. He publishes it, together with related skills, in his open [`mattpocock/skills`](https://github.com/mattpocock/skills) repository and explains it on [AI Hero](https://www.aihero.dev/skills-grill-me). Google built a version straight into its **Antigravity** app as the [`/grill-me` command](https://antigravity.google/docs/commands/grill-me/).
+The skill was created by **Matt Pocock**. He publishes it, together with related skills, in his open [`mattpocock/skills`](https://github.com/mattpocock/skills) repository and explains it on [AI Hero](https://www.aihero.dev/skills-grill-me). Google built a version straight into its **Antigravity** app as the [`/grill-me` command](https://antigravity.google/docs/commands/grill-me/).
 
 How the two versions differ:
 
@@ -57,19 +57,19 @@ How the two versions differ:
 |---|---|---|
 | 📦 Setup | Install the skills package into your AI tool | Built in; nothing to install |
 | ❓ Question style | Asks in **rounds**: every question it can ask right now, at once | Asks **one question at a time** |
-| ⭐ Suggested answers | Not part of the skill | Each question lists choices, with the best one first and marked "(Recommended)" |
-| 🔍 Looks at your files | No; it works on any topic, no project needed | Yes; it reads your project first and only asks what the files can't answer |
-| 💾 After the interview | Nothing is saved; it is "stateless" and you leave with a clear idea | Continues with your task |
+| ⭐ Suggested answers | Each question is numbered and ends with the AI's recommended answer | Each question lists choices, with the best one first and marked "(Recommended)" |
+| 🔍 Looks things up | Yes, when it can; finding facts is the AI's job, and no project is needed | Yes; it reads your project first and only asks what the files can't answer |
+| 💾 After the interview | Waits for you to confirm it understood you; nothing is saved (it is "stateless") | Continues with your task |
 | 🗺️ Planning | Keep "plan mode" off, so the AI keeps asking instead of rushing to a plan | Combine with `/plan` to get a written plan you approve first |
 | 🌍 Best for | Any idea: business, writing, life decisions, software | Tasks inside a project in Antigravity |
 
 ## How a session works
 
-1. **You start it.** The AI never starts `grill-me` by itself; you type the command.
-2. **The AI looks for answers it can find alone.** In Antigravity, it first reads your project. Your usual permissions still apply, so it may ask before it runs anything.
+1. **You start it.** You type the command. The original is built so the AI never starts it by itself.
+2. **The AI looks for answers it can find alone.** Facts are its job; decisions are yours. In Antigravity, it first reads your project. Your usual permissions still apply, so it may ask before it runs anything.
 3. **It asks questions.** In the original, it asks a round of everything it can ask now. In Antigravity, it asks one question with suggested answers.
 4. **You answer, push back, or say "I don't know".** Each answer shapes the next question.
-5. **It stops when nothing is open.** In the original, you walk away with a clear idea. In Antigravity, the AI continues with the task.
+5. **It stops when nothing is open.** In the original, it asks you to confirm it understood you, and you walk away with a clear idea. In Antigravity, the AI continues with the task.
 
 ```mermaid
 flowchart TD
@@ -78,7 +78,8 @@ flowchart TD
     Q --> A(["You answer, push back<br/>or say I don't know"])
     A --> O{"Any open<br/>questions left?"}
     O -- "yes" --> Q
-    O -- "no" --> R(["A clear idea,<br/>or the AI starts the task"])
+    O -- "no" --> C(["You confirm the AI<br/>understood you"])
+    C --> R(["A clear idea,<br/>or the AI starts the task"])
 ```
 
 Why the questions come in a sensible order: the AI only asks what it can ask *now*. It won't ask "what color should the shop sign be?" before you've decided whether you're opening a shop at all.
@@ -91,11 +92,11 @@ Why the questions come in a sensible order: the AI only asks what it can ask *no
 | 💻 Antigravity CLI | Type `/grill-me` and your task. Pick with the arrow keys and Enter or a number, choose **Write-in…** for your own answer, press Esc to skip. |
 | 🗺️ Antigravity, with a plan | Type `/plan /grill-me` and your task. You get the interview first, then a plan to approve. |
 | 🤖 Claude Code | Install once: `claude plugin install mattpocock-skills@claude-plugins-official`. Then type `/grill-me` and your idea. |
-| 🧰 Other AI tools | Install with `npx skills@latest add mattpocock/skills`, then type `/grill-me`. |
+| 🧰 Other AI tools | Install with `npx skills@latest add mattpocock/skills`. When it asks which skills to take, pick both `grill-me` and `grilling`, because `grill-me` hands the work to `grilling`. Then type `/grill-me`. |
 
 If you type `/grill-me` with no task in Antigravity, the AI looks around your project and asks what you want to work on.
 
-Prefer one question at a time in Claude Code? The original's docs suggest adding this line to your `CLAUDE.md` file:
+Prefer one question at a time with the original? Its docs suggest adding this line to your *global* `CLAUDE.md` file, so it applies everywhere and not only in one project:
 
 ```text
 When grilling, ask one question at a time.
@@ -121,13 +122,13 @@ When grilling, ask one question at a time.
 | 🤷 Say "I don't know" | It's a real answer, and better than a guess presented as a fact. |
 | 🆕 Start in a fresh conversation | Old messages can steer the questions the wrong way. |
 | 🧠 Use the best model you have | Good questions depend on the AI knowing how things usually go wrong. |
-| 🔢 Count rounds, not questions | Forty questions in four rounds is a normal session. |
+| 🔢 Count rounds, not questions | With the original, forty questions in four rounds is a normal session. |
 
 You know it's working when you disagree at least once, when you end up somewhere you didn't expect, and when you could explain each decision to someone who wasn't there.
 
 ## Three everyday examples
 
-The conversations below are shortened.
+The conversations below are shortened and use the original's round format: numbered questions, each with the AI's recommended answer after the ➡️ arrow. You can answer by number, for example "1 yes, 2 no, here's why". In Antigravity you see the same kind of questions one at a time, with the recommended choice marked.
 
 ### Example 1: Starting a weekend cake business 🎂
 
@@ -137,37 +138,46 @@ The conversations below are shortened.
 /grill-me I want to sell homemade cakes on weekends to earn some extra money.
 ```
 
-**What the AI asks (first round):**
+**First round from the AI:**
 
 ```text
-1. Who are you baking for: neighbors and friends, office lunches,
-   or birthday and wedding orders?
-2. Will you deliver, have people pick up, or sell at a local market?
-3. How many cakes can you bake on one weekend without losing sleep?
-4. How much should one cake earn you after you pay for ingredients?
-5. Does your country require a permit or food-safety course
-   for selling food made at home?
+❓ Q1 - Customers: Who are you baking for: neighbors and friends,
+office lunches, or birthday orders?
+➡️ Birthday orders for families nearby: one order, one cake, no waste.
+
+❓ Q2 - Capacity: Should you cap how many cakes you bake per weekend?
+➡️ Yes, start with at most 4, so baking stays fun.
+
+❓ Q3 - Hand-over: Should customers pick cakes up from you?
+➡️ Yes, pick-up only at first; delivery adds cost and risk.
+
+Fact I checked for you: many countries require you to register
+or take a food-safety course before you sell food made at home.
+I can't confirm the rules where you live, so I've added it as a
+task in the plan.
 ```
 
-**What you answer:** birthday cakes for families nearby, pick-up only, about four cakes a weekend. You don't know about permits.
+**Your answer:** "1 yes, 2 yes, 3 yes, but I'd like to deliver to my street."
 
-**What the AI asks next:** whether you take orders a week ahead or the same week, how you handle allergies, what happens when you're sick, and where you'll find your first five customers.
+**Next round from the AI:** how many days ahead people must order, how you handle allergies, what happens when you're ill, and how you find your first five customers.
 
 **Output:**
 
 ```text
 Your plan in short:
-- Custom birthday cakes for local families, pick-up only.
+- Custom birthday cakes for local families.
 - At most 4 cakes per weekend, ordered at least 7 days ahead.
-- Price set so each cake earns you a fixed amount after ingredients.
+- Pick-up, or delivery on your own street only.
 - Each order form lists allergens; nut-free on request only.
-- Open question: check local rules for selling home-made food
-  before you take the first paid order.
+- Before the first paid order: check your local rules for
+  selling homemade food.
 - First customers: a post in the neighborhood group and 3 trial
   cakes for friends in exchange for photos and reviews.
+
+Did I get this right? Confirm, or tell me what to change.
 ```
 
-**How it helped:** You found the permit question before you sold a single cake, and you set a weekly limit that protects your weekends.
+**How it helped:** You found the registration question before you sold a single cake, and you set a weekly limit that protects your weekends.
 
 ### Example 2: Planning a family trip 🧳
 
@@ -177,19 +187,26 @@ Your plan in short:
 /grill-me Plan a week-long summer holiday for our family of four.
 ```
 
-**What the AI asks (first round):**
+**First round from the AI:**
 
 ```text
-1. How old are the children, and do they get car-sick?
-2. Beach, mountains, a city, or a mix?
-3. Car, train, or plane, and how far are you willing to travel?
-4. What total budget would still feel comfortable?
-5. What ruined a past holiday that you want to avoid this time?
+❓ Q1 - Travelers: How old are the children, and does anyone get
+car-sick?
+➡️ Tell me the ages; car-sickness decides how you travel.
+
+❓ Q2 - Type of place: Should it be a beach holiday?
+➡️ Yes, a beach with shallow water suits most young families.
+
+❓ Q3 - Budget: Should you agree on a total budget before you book?
+➡️ Yes, and keep 10% aside for surprises.
+
+❓ Q4 - Lessons: What ruined a past holiday that you want to avoid?
+➡️ Name one thing; it usually becomes the most useful rule.
 ```
 
-**What you answer:** kids aged 6 and 10, the younger one gets car-sick, beach, a medium budget. Last year you spent every afternoon arguing about what to do.
+**Your answer:** "Kids are 6 and 10, the younger one gets car-sick. 2 yes. 3 yes. 4: last year we argued every afternoon about what to do."
 
-**What the AI asks next:** whether the travel can take at most four hours, whether you want a pool or a quiet beach, and whether each family member could choose one activity in advance.
+**Next round from the AI:** now that car-sickness is known, it asks whether a train ride of up to four hours is fine, whether you want an apartment with a kitchen, and whether each person could pick one activity in advance.
 
 **Output:**
 
@@ -197,10 +214,12 @@ Your plan in short:
 Trip brief:
 - Beach destination within about 4 hours by train (no long car rides).
 - Apartment with a kitchen, close to a shallow beach.
-- Total budget agreed before booking, with 10 % kept for surprises.
+- Total budget agreed before booking, with 10% kept for surprises.
 - Each family member picks one "must-do" activity before departure,
   so there's a plan for every afternoon.
 - Next step: compare three places that match these points.
+
+Did I get this right? Confirm, or tell me what to change.
 ```
 
 **How it helped:** The question about what ruined past trips turned last year's arguments into a simple rule, before anyone started packing.
@@ -213,20 +232,28 @@ Trip brief:
 /grill-me I'm a shop manager and I'm thinking about becoming a nurse.
 ```
 
-**What the AI asks (first round):**
+**First round from the AI:**
 
 ```text
-1. What draws you to nursing: helping people, job security,
-   or something else?
-2. Have you spent a day in a hospital or care home to see the work?
-3. How long can you live on a lower income while you study?
-4. Would you study full-time, part-time, or while still working?
-5. Night shifts and weekends are common. How would that fit your life?
+❓ Q1 - Motivation: Is the main reason that you want work that
+feels useful?
+➡️ Yes, if that's true; it changes which jobs fit you best.
+
+❓ Q2 - First-hand look: Have you seen the work up close, in a
+hospital or care home?
+➡️ No? Then do that before you decide anything big.
+
+❓ Q3 - Money: How long could you live on a lower income while
+you study?
+➡️ Give a number of months; it decides full-time or part-time study.
+
+Fact I checked for you: nursing usually includes night and weekend
+shifts. I've added a question about that to the next round.
 ```
 
-**What you answer:** you want work that feels useful, you've never seen the job up close, and you can afford one year on a lower income, not three.
+**Your answer:** "1 yes. 2 no, never. 3 about one year, not three."
 
-**What the AI asks next:** which nursing courses in your area take part-time students, whether your current skills in managing people could lead to a ward or clinic role, and who in your network works in health care.
+**Next round from the AI:** whether part-time study while working fits a one-year budget, how night shifts would fit your family life, and whether your experience managing people could lead to a ward or clinic role later.
 
 **Output:**
 
@@ -237,6 +264,8 @@ Decision so far:
 - Step 2: list part-time nursing courses near you, with length and cost.
 - Step 3: talk to two nurses about shifts and stress.
 - Decide again in 3 months, with real facts instead of guesses.
+
+Did I get this right? Confirm, or tell me what to change.
 ```
 
 **How it helped:** Instead of a big leap based on a feeling, you got three small, safe steps that will tell you if nursing really suits you.
