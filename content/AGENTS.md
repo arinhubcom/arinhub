@@ -2,10 +2,6 @@
 
 These rules apply to every page under `content/`. The pages are Markdown for an [Astro Starlight](https://starlight.astro.build/) site; English pages live in `content/en/`.
 
-## Site setup
-
-- Exclude `AGENTS.md` from the site's content loader; it is a rules file without front matter, not a page.
-
 ## Goal
 
 - Write each page so a reader who meets the topic for the first time understands it and can act on it.
@@ -32,7 +28,6 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 - Set `sidebar.order` to a number unique within its folder; lower numbers appear higher.
 - Add the custom fields `date` and `tags` (a list of strings) to every page.
 - Write `date` unquoted as `YYYY-MM-DD`; YAML reads it as a date, not a string.
-- Declare `date` and `tags` in the site's schema, through `docsSchema({ extend })` in its `src/content.config.ts`.
 
 ```yaml
 ---
@@ -69,6 +64,13 @@ sidebar:
 - Show input and output in `text` code blocks, so readers can copy them.
 - End each example with one line that says how the reader gained from it.
 - Keep each example true to the tool's real behavior and format.
+
+## Site setup
+
+These rules are for the site that renders the pages, not for the pages themselves.
+
+- Make the site load pages only, for example with `pattern: "en/**/*.md"` in Astro's [`glob()` loader](https://docs.astro.build/en/reference/content-loader-reference/#glob-loader), so `AGENTS.md` is skipped.
+- Make the site declare `date` and `tags` in its `src/content.config.ts`, as Starlight's [schema guide](https://starlight.astro.build/reference/frontmatter/#customize-frontmatter-schema) shows.
 
 ## Before you commit
 
