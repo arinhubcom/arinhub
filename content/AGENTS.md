@@ -21,8 +21,9 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 - Write `description` as one or two plain sentences.
 - Add `sidebar.label` as a short form of the title: an emoji, the page type, a colon and a short name.
 - Set `sidebar.order` to a number unique within its folder; lower numbers appear higher.
-- Add the custom fields `date` (`YYYY-MM-DD`) and `tags` (a list of strings) to every page.
-- Declare each custom field in `docsSchema({ extend })` in `src/content.config.ts`; Starlight otherwise ignores it.
+- Add the custom fields `date` and `tags` (a list of strings) to every page.
+- Write `date` unquoted as `YYYY-MM-DD`; YAML reads it as a date, not a string.
+- Declare each custom field in `docsSchema({ extend })` in the Starlight site's `src/content.config.ts`; Starlight otherwise drops it.
 
 ```yaml
 ---
@@ -39,7 +40,7 @@ sidebar:
 ## Page structure
 
 - Start the body with a paragraph, never a `#` heading; Starlight already renders `title` as the top heading.
-- Use `##` and `###` headings only; Starlight lists those two levels in the table of contents.
+- Use `##` and `###` headings only; Starlight's default table of contents lists those two levels.
 - Open with a perex: a short first paragraph that says what the page covers and why it matters; never label it.
 - Follow the perex with a hook: a short question or quote that names a problem the reader knows.
 - Put a quick summary table near the top for readers who only skim.
@@ -47,8 +48,9 @@ sidebar:
 
 ## Tables, diagrams and emoji
 
-- Use tables to compare options or answer short questions; start each row or column header with one emoji.
-- Draw flows and processes as Mermaid `flowchart` diagrams with rounded nodes, never `stateDiagram`.
+- Use tables to compare options or answer short questions; start each row with one emoji.
+- Draw flows and processes as Mermaid `flowchart` diagrams, never `stateDiagram`.
+- Draw each step as a rounded node and each yes-or-no decision as a `{}` diamond.
 - Break every Mermaid label by hand with `<br/>`, about 30 characters per line.
 - Use Starlight asides (`:::note`, `:::tip`, `:::caution`, `:::danger`) for short warnings and tips.
 

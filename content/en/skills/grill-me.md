@@ -1,6 +1,6 @@
 ---
 title: "Grill me: let your AI interview you before it starts work"
-description: "The grill-me skill turns a loose idea into clear decisions. Instead of guessing what you want, the AI asks you sharp questions until nothing is left unsaid. This guide explains what it is, how to start it in Google Antigravity and other AI tools, and three everyday examples."
+description: "The grill-me skill turns a loose idea into clear decisions. This guide explains what it is, how to start it in Google Antigravity and other AI tools, and shows three everyday examples."
 date: 2026-11-28
 tags: ["skills", "antigravity", "Matt Pocock", "interview"]
 sidebar:
@@ -23,6 +23,17 @@ You ask an AI for help. It answers fast, sounds sure of itself, and gets it wron
 | 🧑‍🍳 | Is it only for programmers? | No. It works for business ideas, writing, trips, and life decisions too. |
 | ⏱️ | How long does it take? | A few rounds of questions in the original; one question after another in Antigravity. |
 | 🛑 | When does it stop? | When no open questions are left. The original then asks you to confirm it understood you; Antigravity goes on with the task. |
+
+## Words you'll meet
+
+| Word | Meaning |
+|---|---|
+| 🧩 Skill | A saved set of instructions that teaches an AI assistant one job, such as interviewing you. |
+| ⌨️ Slash command | A word that starts with `/`, such as `/grill-me`, that you type to start a skill. |
+| 💻 CLI | A program you use by typing commands in a terminal window instead of clicking. |
+| 🔌 Plugin | An add-on that installs one or more skills into your AI tool. |
+| 📦 `npx` | A command that downloads and runs a small helper program, here the skills installer. |
+| 📄 `CLAUDE.md` | A text file of standing instructions that Claude Code reads in every conversation. |
 
 ## What "grilling" means
 
