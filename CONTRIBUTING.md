@@ -30,7 +30,7 @@ flowchart TD
     E -- yes --> G("Agent opens the pull request<br/>as ready for review")
     G --> H("The ruleset asks Copilot<br/>for one review")
     H --> I{"Does Copilot leave<br/>comments?"}
-    I -- yes --> J("Agent fixes each comment<br/>or says why it declines it")
+    I -- yes --> J("Agent fixes or declines<br/>each comment, replies,<br/>and resolves fixed threads")
     J --> K{"Did the push change more<br/>than Copilot suggested?"}
     K -- yes --> L("Agent asks Copilot<br/>for a new review")
     L --> I
@@ -45,7 +45,7 @@ flowchart TD
 4. You settle every open question before the pull request opens.
 5. The agent opens the pull request as ready for review.
 6. The `main` ruleset asks Copilot for one review.
-7. The agent fixes each Copilot comment, or says why it declines it.
+7. The agent replies to each Copilot comment: it fixes it or says why it declines it. It resolves the threads it fixed.
 8. The agent asks for a new review after any push beyond Copilot's own suggestions.
 9. You resolve the threads the agent declined.
 10. You merge the pull request into `main`.
@@ -71,7 +71,7 @@ Search the existing issues first. For a wrong or unclear page, name the page and
 
 ## Pull requests
 
-Keep each pull request to one change. Say what changed, why, and how it was checked. Settle every open question before the pull request opens, because Copilot reviews it only once.
+Keep each pull request to one change. Say what changed, why, and how it was checked. Settle every open question before the pull request opens, because the automatic Copilot review runs only once.
 
 ## Beyond code
 

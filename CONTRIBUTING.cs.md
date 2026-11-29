@@ -30,7 +30,7 @@ flowchart TD
     E -- ano --> G("Agent otevře pull request<br/>připravený k review")
     G --> H("Ruleset požádá Copilota<br/>o jedno review")
     H --> I{"Nechá Copilot<br/>komentáře?"}
-    I -- ano --> J("Agent opraví každý komentář,<br/>nebo zdůvodní odmítnutí")
+    I -- ano --> J("Agent komentář opraví<br/>nebo zdůvodní odmítnutí,<br/>odpoví a opravená<br/>vlákna uzavře")
     J --> K{"Změnil push víc,<br/>než Copilot navrhl?"}
     K -- ano --> L("Agent požádá Copilota<br/>o nové review")
     L --> I
@@ -45,7 +45,7 @@ flowchart TD
 4. Všechny otevřené otázky vyřešíte, než se pull request otevře.
 5. Agent otevře pull request připravený k review.
 6. Ruleset `main` požádá Copilota o jedno review.
-7. Agent opraví každý komentář od Copilota, nebo zdůvodní, proč ho odmítá.
+7. Agent odpoví na každý komentář od Copilota: opraví ho, nebo zdůvodní, proč ho odmítá. Opravená vlákna uzavře.
 8. Agent požádá o nové review po každém pushi, který jde nad rámec návrhů od Copilota.
 9. Uzavřete vlákna, která agent odmítl.
 10. Sloučíte pull request do `main`.
@@ -71,7 +71,7 @@ Nejdřív prohledejte existující issues. U chybné nebo nejasné stránky uve�
 
 ## Pull requesty
 
-Každý pull request ať obsahuje jen jednu změnu. Uveďte, co se změnilo, proč a jak se to ověřilo. Všechny otevřené otázky vyřešte před otevřením pull requestu, protože Copilot ho zkontroluje jen jednou.
+Každý pull request ať obsahuje jen jednu změnu. Uveďte, co se změnilo, proč a jak se to ověřilo. Všechny otevřené otázky vyřešte před otevřením pull requestu, protože automatické review od Copilota proběhne jen jednou.
 
 ## Nejen kód
 
