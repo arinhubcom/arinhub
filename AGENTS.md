@@ -21,6 +21,17 @@ The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull 
 - Keep secrets, email addresses, and local paths out of every file and the pull request text.
 - Write each commit message and the pull request title as a [Conventional Commit](https://www.conventionalcommits.org/), such as `docs: add the grill-me guide`.
 
+## Review before you open the pull request
+
+- Run each review below as a skill if your agent has it. If not, start a subagent with the same task and diff range.
+- Run `simplify` first and alone on the whole branch diff (`origin/main...HEAD`); keep the fixes it makes.
+- Check the diff against every rule in this file and in `content/AGENTS.md`.
+- Run `code-review` at medium effort on the whole branch diff, without automatic fixes, and fix each finding.
+- Run `security-review` as well when the change touches secrets, permissions, GitHub settings, or workflows.
+- Review only your fixes once more, from the reviewed commit to `HEAD`; run this re-review once per pull request.
+- Ask an advisor agent to decide a technical choice, a finding you want to defer, and each finding from the re-review.
+- List each review in the pull request: what it found and what you changed.
+
 ## Open the pull request
 
 - Settle every open question before you open the pull request. Opening it starts the one Copilot review the ruleset asks for.

@@ -64,6 +64,7 @@ Agent spustí tyto kontroly, než otevře pull request:
 - Stránky v `content/` splňují [`content/AGENTS.md`](content/AGENTS.md).
 - Vale projde na Markdown souborech v kořeni a v `content/`.
 - Každý nový fakt odkazuje na svůj oficiální zdroj.
+- `simplify`, code review a jedna kontrola oprav proběhnou podle [`AGENTS.md`](AGENTS.md).
 
 ## Hlášení problémů
 
