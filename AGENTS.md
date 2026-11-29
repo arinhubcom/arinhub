@@ -35,6 +35,9 @@ The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull 
 ## Open the pull request
 
 - Settle every open question before you open the pull request. Opening it starts the one Copilot review the ruleset asks for.
+- Ask an advisor agent to settle each open question before you ask the person.
+- Ask the person only what the advisor leaves open, with your agent's question tool, such as `AskUserQuestion` in Claude Code.
+- Put the open questions in your reply and stop if you have no question tool; never open the pull request.
 - Finish the change first, so few pushes come after that review.
 - Open the pull request as ready for review; the ruleset's automatic Copilot review skips drafts.
 - Fill in each section of the [pull request template](.github/pull_request_template.md), so it says what changed, why, and how you checked it; delete an optional section you leave empty.
