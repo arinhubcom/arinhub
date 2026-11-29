@@ -36,7 +36,7 @@ The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull 
 
 - Settle every open question before you open the pull request. Opening it starts the one Copilot review the ruleset asks for.
 - Finish the change first, so few pushes come after that review.
-- Open the pull request as ready for review; the ruleset's Copilot review skips drafts.
+- Open the pull request as ready for review; the ruleset's automatic Copilot review skips drafts.
 - Say in the pull request what changed, why, and how you checked it.
 - Update the pull request text after each later push, so it still matches the change.
 - Wait for the Copilot review the `main` ruleset asks for; do not request one yourself meanwhile.
