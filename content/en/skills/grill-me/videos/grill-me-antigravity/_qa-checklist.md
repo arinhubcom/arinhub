@@ -17,4 +17,4 @@ Part of the production prompt in [_prompt.md](_prompt.md).
 - Render `grill-me-short.mp4` via `hyperframes`, check with `ffprobe` that it is 1080×1920, 60 fps, and shorter than 120.0 s.
 - Check in the render that each tap ripple lands on the element it tapped, at the moment the tap changes it.
 - Extract 6 keyframes (one per scene) into `keyframes/` with `ffmpeg`, overlay Google's vertical safe zone PNG on each, and check that captions and readable UI text sit inside the safe box and mobile text is readable.
-- Check that `git status` lists no file from `demo_workspace/`, `demos/`, `keyframes/`, the audio, or the render.
+- Check that `git status` lists no new file except sources you mean to commit (the prompt parts, `make_workspace.py`, the `hyperframes` composition, `assets/fonts/`, `sfx/LICENSES.md`); add a root `.gitignore` rule for any other generated file it lists.
