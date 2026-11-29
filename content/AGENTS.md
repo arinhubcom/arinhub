@@ -31,8 +31,9 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 
 ## Video descriptions
 
-- Describe each video in one Markdown file directly under `videos/`, named after the video, such as `videos/grill-me-antigravity.md`; give it no folder.
+- Describe each video of a skill page in one Markdown file directly under its `videos/` folder, named after the video, such as `skills/grill-me/videos/grill-me-antigravity.md`; give it no folder.
 - Follow the description format of the `ahc-video-producer-skill` skill (private `arinhubcom/arinhub-content-skills` repository) for the `video` field and the body headings.
+- Know what that format holds: in `video`, the id, language, output filename, audience, goal, target length, narrator voice, spoken-to-written token map, the app shown, scenes, demos, and sample files; in the body, `## Facts`, `## Scenes`, `## Capture notes`, and `## Sources`.
 - Set `draft: true`, so Starlight leaves the page out of production builds.
 - Leave the look (colours, fonts, shapes) out of the description; the skill takes it from a `frame.md`.
 - Leave technical settings (size, frame rate, safe zones, captions, loudness) out too; the skill keeps them per platform in its `formats.yaml`.

@@ -39,8 +39,8 @@ video:
       prompt: "/grill-me udělej mi pořádek ve složce Doklady_2026 pro účetní"
       cards: 2
     - id: 2
-      folder: Stazene
-      prompt: "/grill-me ukliď složku Stazene a fotky z dovolené"
+      folder: Stažené
+      prompt: "/grill-me ukliď složku Stažené a fotky z dovolené"
       cards: 2
     - id: 3
       folder: Rekonstrukce_bytu
@@ -57,21 +57,21 @@ video:
       lines: ["RECHNUNG / FAKTURA 7731", "Example Hosting GmbH", "Webhosting, 1. čtvrtletí 2026", "Celkem: 59,00 EUR", "Zaplaceno kartou"]
     - path: Doklady_2026/faktura_internet.pdf
       lines: ["FAKTURA 55-0193", "Ukázkový Net a.s.", "Internet domů, leden 2026", "K úhradě: 599,00 Kč"]
-    - path: Stazene/dovolena_rozmazana_1.jpg
+    - path: Stažené/dovolena_rozmazana_1.jpg
       photo: sunset
       blur: 12
-    - path: Stazene/dovolena_rozmazana_2.jpg
+    - path: Stažené/dovolena_rozmazana_2.jpg
       photo: harbor
       blur: 14
-    - path: Stazene/dovolena_plaz.jpg
+    - path: Stažené/dovolena_plaz.jpg
       photo: beach
-    - path: Stazene/smlouva_sken.pdf
+    - path: Stažené/smlouva_sken.pdf
       scanned: true
       lines: ["SMLOUVA O ÚKLIDU", "Mezi: Jana Vzorová a Ukázkový Úklid s.r.o.", "Týdenní úklid kanceláře od 1. 3. 2026", "Cena: 2 900 Kč měsíčně"]
-    - path: Stazene/najemni_smlouva_sken.pdf
+    - path: Stažené/najemni_smlouva_sken.pdf
       scanned: true
       lines: ["NÁJEMNÍ SMLOUVA", "Nájemce: Jana Vzorová", "Byt 4B, Vzorová 12", "Měsíční nájem: 18 500 Kč", "Doba: 1. 4. 2026 až 31. 3. 2027"]
-    - path: Stazene/instalator_stary.dmg
+    - path: Stažené/instalator_stary.dmg
       bytes: 4096
     - path: Rekonstrukce_bytu/rozpocet_koupelna.xlsx
       rows:
@@ -143,7 +143,7 @@ Vzhled (barvy, písma, tvary) určuje frame, který skill použije, ne tato str�
 - **Subtitles:** Druhá ukázka: přeplněná složka Stažené a fotky z dovolené. Každý se bojí, že mu umělá inteligence smaže něco důležitého. /grill-me ale nic nedělá naslepo. Nejdřív se zeptá, co s rozmazanými fotkami a kam dát naskenované smlouvy. A doporučí nic nemazat, jen věci přesunout.
 - **Visuals:** Vodorovné přejetí na ukázku 2 v rámečku telefonu. Přibližte karty jednu po druhé, například:
   - Karta 1: *Co s rozmazanými fotkami a starým instalátorem?*: *1 (Recommended) Přesunout do složky K_kontrole, nic nemazat*, *2 Smazat*, *3 Other*.
-  - Karta 2: *Kam dát naskenované smlouvy?*: *1 (Recommended) Do nové složky Smlouvy*, *2 Nechat ve složce Stazene*, *3 Other*.
+  - Karta 2: *Kam dát naskenované smlouvy?*: *1 (Recommended) Do nové složky Smlouvy*, *2 Nechat ve složce Stažené*, *3 Other*.
 
   Na každé kartě zůstaňte tak dlouho, aby šla přečíst, pak ukažte ťuknutí na doporučenou odpověď a na **Submit**.
 
