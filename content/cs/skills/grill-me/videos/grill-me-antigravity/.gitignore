@@ -1,0 +1,8 @@
+# Files the production prompt (_prompt.md) generates; never commit them.
+demo_workspace/
+demos/
+keyframes/
+scene*.mp3
+scene*.srt
+scene*.vtt
+grill-me-short.mp4

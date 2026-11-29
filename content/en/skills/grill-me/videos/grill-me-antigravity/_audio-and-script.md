@@ -26,7 +26,16 @@ Part of the production prompt in [_prompt.md](_prompt.md).
 
 *(Rule: In every scene below, send `Voiceover` to `edge-tts` and render `Subtitles` on screen.)*
 
-Scene times below come from a test run with `edge-tts` 7.3.1, `en-US-AndrewNeural`, `+0%` (voiceover 84.0 s, plus 5 × 0.3 s pauses and the 2.5 s summary card = 88.0 s). At `+5%` the total drops below 85 s, under the target, so keep `+0%`. Re-measure; never hard-code them.
+Scene times below come from a test run of these draft scripts with `edge-tts` 7.3.1, `en-US-AndrewNeural`, `+0%` (voiceover 84.0 s, plus 5 × 0.3 s pauses and the 2.5 s summary card = 88.0 s). At `+5%` the total drops below 85 s, under the target, so keep `+0%`. Re-measure; never hard-code them.
+
+**Rewrite the demo scenes from the capture before TTS.** Scenes 3–5 are drafts: the real agent picks its own questions, wording, and recommendations. Before you generate any audio:
+
+- Rewrite `Voiceover` and `Subtitles` of scenes 3–5 so each claim matches the clip and its `demos/demoN.notes.md`: what the agent found, what it asked, what it recommended, and what it created.
+- Never claim a question, recommendation, or result that no kept frame shows. When a draft claim is wrong (for example, the agent recommends deleting the installer), change the sentence, never the clip.
+- Keep each rewritten scene within about ±15 % of its draft's word count, so the total stays within 85–105 s.
+- Keep the token map: `grill me` and `skills dot S H` in `Voiceover`, `/grill-me` and `skills.sh` in `Subtitles`, and no other difference between the two.
+- Update the typed prompt and the card examples in the scene's **Visuals** to what the clip shows.
+- Keep the draft scripts unchanged when the Fallback Rule applies.
 
 ### Scene 1: The Hook (~0.0 s – 10.3 s)
 
