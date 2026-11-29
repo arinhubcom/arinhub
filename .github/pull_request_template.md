@@ -1,9 +1,7 @@
 <!--
-Title: a Conventional Commit, for example `docs: add the grill-me guide`.
-The body says what changed, why, and how you checked it; never retell the diff line by line.
-Keep the body a one-pager; when a filled template is longer, split the pull request.
-Keep secrets, email addresses, and local paths out of the body (AGENTS.md).
-Update the body after each later push, so it still matches the change.
+Follow AGENTS.md for the title and the body.
+Never retell the diff line by line. Keep the body a one-pager; when a filled template is longer, split the pull request.
+Delete an optional section you leave empty.
 -->
 
 ## Summary
@@ -50,7 +48,7 @@ One bullet per review that AGENTS.md asks for, in its order: what it found and w
 ## Decisions
 
 <!--
-Optional; delete the section when empty. One `- **<question>:** <decision and reason>` bullet each:
+Optional. One `- **<question>:** <decision and reason>` bullet each:
 advisor verdicts, declined findings, alternatives rejected.
 -->
 
@@ -85,7 +83,7 @@ When all four are ticked and no `- [ ]` item is open, a person can merge.
 ## TODO
 
 <!--
-Work left on this pull request, one `- [ ] <outcome>` per item; delete the section when nothing is left.
+Optional. Work left on this pull request, one `- [ ] <outcome>` per item.
 -->
 
 ## GH
@@ -97,6 +95,5 @@ One bullet per issue: `- Closes #N`, `- Part of #N`, or `- No linked issue`.
 ## Open questions
 
 <!--
-Optional; always the last section; delete the section when empty.
-Settle each question before you open the pull request, as AGENTS.md says.
+Optional; always the last section.
 -->
