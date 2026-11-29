@@ -34,16 +34,27 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 
 - Name each page folder or file in lowercase with hyphens, such as `grill-me/`; Starlight builds the page's URL from it.
 - Put a page that has its own files in a folder, as `index.md`, such as `skills/grill-me/index.md`.
-- Keep files that are not pages, such as video prompts, in a named folder under `videos/`, such as `videos/grill-me-antigravity/`; start each name with `_`.
-- Know that Starlight skips files whose names start with `_`, and Vale skips them in `videos/`; link between them with relative paths.
 - Write pages as `.md`, never `.mdx`; GitHub does not render MDX components.
 - Store a page's images in an `images/` folder beside the page.
 - Link each image with a relative path, such as `![A chart of rounds](images/rounds.png)`; GitHub and Starlight both resolve it.
 - Give every image alt text that says what the image shows, not "image" or the filename.
 
+## Video descriptions
+
+- Describe each video of a skill page in one Markdown file directly under its `videos/` folder, named after the video, such as `skills/grill-me/videos/grill-me-antigravity.md`; give it no folder.
+- Follow the description format of the `ahc-video-producer-skill` skill (private `arinhubcom/arinhub-content-skills` repository) for the `video` field and the body headings.
+- Know what that format holds: in `video`, the id, language, output filename, audience, goal, target length, narrator voice, spoken-to-written token map, the app shown, scenes, demos, and sample files; in the body, `## Facts`, `## Scenes`, `## Capture notes`, and `## Sources`.
+- Set `draft: true`, so Starlight leaves the page out of production builds.
+- Leave the look (colours, fonts, shapes) out of the description; the skill takes it from a `frame.md`.
+- Leave technical settings (size, frame rate, safe zones, captions, loudness) out too; the skill keeps them per platform in its `formats.yaml`.
+- Skip `sidebar`.
+- Keep every heading and label the skill's description format names, such as `## Scenes` and `**Subtitles:**`, in English, also in Czech.
+- Write the narration (Voiceover and Subtitles) in the voice the description sets, such as tykání; the vykání rule covers the other prose.
+- Skip the page structure, examples, and readability rules below for it; Vale skips these pages too.
+
 ## Front matter
 
-- Use only the fields in the [Starlight frontmatter reference](https://starlight.astro.build/reference/frontmatter/), plus the custom field `tags`.
+- Use only the fields in the [Starlight frontmatter reference](https://starlight.astro.build/reference/frontmatter/), plus the custom fields `tags` and `video` (video descriptions only).
 - Give every page a `title`.
 - Write `description` as one or two plain sentences.
 - Add `sidebar.label` as a short form of the title: an emoji, the page type, a colon, and a short name.
