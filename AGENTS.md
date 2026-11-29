@@ -2,7 +2,7 @@
 
 These rules apply to every change here. People and AI agents follow them alike.
 
-The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull request with all threads resolved, and asks Copilot for a review.
+The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull request with all threads resolved, and asks Copilot for a review. [`GITHUB.md`](GITHUB.md) describes it.
 
 ## Changes go through pull requests
 
@@ -15,7 +15,7 @@ The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull 
 ## Before each commit and pull request
 
 - Follow [`content/AGENTS.md`](content/AGENTS.md) for every change under `content/`, including its checks before each commit.
-- Run Vale on a changed root `AGENTS.md` too: `mise x vale@3.29.0 -- vale sync` once, then `mise x vale@3.29.0 -- vale AGENTS.md`.
+- Run Vale on changed root Markdown files too: `mise x vale@3.29.0 -- vale sync` once, then `mise x vale@3.29.0 -- vale *.md`.
 - Check each new fact in its official source, and link that source.
 - Read your whole diff (`git diff origin/main...HEAD`) and fix what you find.
 - Keep secrets, email addresses, and local paths out of every file and the pull request text.
