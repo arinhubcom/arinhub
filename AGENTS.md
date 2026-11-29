@@ -22,10 +22,11 @@ The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull 
 
 ## Open the pull request
 
-- Open the pull request as ready for review; Copilot skips drafts unless "Review draft pull requests" is on.
+- Open the pull request as ready for review; the ruleset's Copilot review skips drafts unless "Review draft pull requests" is on.
 - Say in the pull request what changed, why, and how you checked it.
-- Check for Copilot a minute after you open the pull request: `gh pr view <number> --json reviewRequests,reviews`. Its login starts with `copilot-pull-request-reviewer`.
-- Request a Copilot review if Copilot is in neither list: `gh pr edit <number> --add-reviewer @copilot`.
+- Wait for the Copilot review the `main` ruleset asks for; `reviewRequests` can stay empty until it comes.
+- Check for it with `gh pr view <number> --json reviews`; its login starts with `copilot-pull-request-reviewer`.
+- Request a Copilot review only if none comes within 10 minutes: `gh pr edit <number> --add-reviewer @copilot`.
 
 ## Resolve the Copilot review
 
@@ -34,7 +35,7 @@ The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull 
 - Resolve each thread you fixed with `gh api graphql` and the `resolveReviewThread` mutation.
 - Leave a declined thread open; the person who merges resolves it or asks for a change.
 - Ask Copilot for a new review after each push that follows its review, unless the push only applies its own suggestions.
-- Hand the pull request to a person, with a comment, if no Copilot review comes within 30 minutes of the last request.
+- Hand the pull request to a person, with a comment, if no Copilot review comes within 30 minutes of the last request, yours or the ruleset's.
 
 ## Sources
 
