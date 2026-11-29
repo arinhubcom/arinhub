@@ -71,7 +71,7 @@ flowchart TD
 The agent runs these checks before it opens a pull request:
 
 - Pages under `content/` follow [`content/AGENTS.md`](content/AGENTS.md).
-- Vale passes on the root Markdown files and on `content/`.
+- Vale passes on the Markdown files in the root, in `.github/`, and in `content/`.
 - Each new fact links its official source.
 - `simplify`, a code review, and one review of the fixes run as [`AGENTS.md`](AGENTS.md) describes.
 
@@ -81,7 +81,7 @@ Search the existing issues first. For a wrong or unclear page, name the page and
 
 ## Pull requests
 
-Keep each pull request to one change. Say what changed, why, and how it was checked. Settle every open question before the pull request opens, because the automatic Copilot review runs only once.
+Keep each pull request to one change. Fill in the [pull request template](.github/pull_request_template.md): what changed, why, and how it was checked. Settle every open question before the pull request opens, because the automatic Copilot review runs only once.
 
 ## Beyond code
 
