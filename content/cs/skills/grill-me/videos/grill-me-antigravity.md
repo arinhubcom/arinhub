@@ -106,14 +106,14 @@ Ověřeno 29. 11. 2026. Video nikdy netvrdí víc, než tato fakta říkají.
   - Když nezbývá žádná otevřená otázka, agent pokračuje v úkolu podle odpovědí.
 - Pro jiné AI nástroje existuje stejný nápad jako volně dostupný (MIT) skill `grill-me` v [`mattpocock/skills`](https://github.com/mattpocock/skills), který se instaluje přes `skills.sh`: `npx skills add mattpocock/skills --skill grill-me grilling`. `--skill` bere seznam, takže tento jeden příkaz nainstaluje `grill-me` i skill `grilling`, který volá. Chová se jinak (číslované kolo otázek, na které se odpovídá psaním), takže ho v ukázkách z Antigravity nikdy neukazujte.
 - Antigravity Remote Control: zapněte ho v desktopové aplikaci (Settings > Application > Enable Remote Control) nebo spusťte `agy --remote-control` ve workspace. Pak otevřete `https://antigravity.google.com` přihlášeni stejným účtem Google ([dokumentace Antigravity k Remote Control](https://antigravity.google/docs/remote-control)).
-- Na arinhub.com je komunita arinhub a návod k `/grill-me` na `/cs/skills/grill-me/`, jak 29. 11. 2026 uvedl provozovatel webu. Neověřeno: arinhub.com se 29. 11. 2026 nepřekládala na adresu; před zveřejněním videa ověřte, že se návod otevře.
+- Na arinhub.com je komunita arinhub a návod k `/grill-me` na `/cs/skills/grill-me/`, jak 29. 11. 2026 uvedl provozovatel webu. Neověřeno: arinhub.com se 29. 11. 2026 nedala otevřít; před zveřejněním videa ověřte, že se návod otevře.
 - Neověřeno: jestli webová aplikace Remote Control v telefonu ukazuje kartu otázky `/grill-me` stejně jako desktopová aplikace. Zkontrolujte to v prvním záběru; pokud se liší, ukažte, co telefon opravdu ukazuje.
 
 ## Scenes
 
 Vzhled (barvy, písma, tvary) určuje frame, který skill použije, ne tato stránka. Vypravěč mluví v první osobě a diváku tyká.
 
-Časy scén pocházejí ze zkušebního běhu těchto konceptů s `edge-tts` 7.3.1, nástrojem pro převod textu na řeč, hlasem `cs-CZ-AntoninNeural` a rychlostí `+5%`: namluvený text 90,0 s, plus 5 × 0,3 s pauzy a 2,5 s závěrečné karty, celkem 94,0 s. Scény 3 až 5 jsou koncepty: přepište je podle nahraných klipů dřív, než vytvoříte hlas, s plnou diakritikou a stejným tykáním.
+Časy scén pocházejí ze zkušebního běhu těchto konceptů 29. 11. 2026 s `edge-tts` 7.4.1, nástrojem pro převod textu na řeč, hlasem `cs-CZ-AntoninNeural` a rychlostí `+5%`: namluvený text 95,5 s, s pauzami a závěrečnou kartou skillu celkem 99,5 s. Scény 3 až 5 jsou koncepty: přepište je podle nahraných klipů dřív, než vytvoříte hlas, s plnou diakritikou a stejným tykáním.
 
 ### Scene 1: Háček
 
@@ -135,7 +135,7 @@ Vzhled (barvy, písma, tvary) určuje frame, který skill použije, ne tato str�
   - Karta 1: *Jak mám doklady pojmenovat?*: *1 (Recommended) RRRR-MM-DD_Dodavatel*, *2 Ponechat původní názvy*, *3 Other*.
   - Karta 2: *Mám vytvořit souhrnnou tabulku a fakturu v EUR v ní označit?*: *1 (Recommended) Ano, tabulka s přepočtem na CZK*, *2 Ne*, *3 Other*.
 
-  Na každé kartě zůstaňte 1,5 s, pak ukažte ťuknutí na doporučenou odpověď a na **Submit**.
+  Na každé kartě zůstaňte tak dlouho, aby šla přečíst, pak ukažte ťuknutí na doporučenou odpověď a na **Submit**.
 
 ### Scene 4: Ukázka 2, bezpečný úklid stažených souborů a fotek
 
@@ -145,7 +145,7 @@ Vzhled (barvy, písma, tvary) určuje frame, který skill použije, ne tato str�
   - Karta 1: *Co s rozmazanými fotkami a starým instalátorem?*: *1 (Recommended) Přesunout do složky K_kontrole, nic nemazat*, *2 Smazat*, *3 Other*.
   - Karta 2: *Kam dát naskenované smlouvy?*: *1 (Recommended) Do nové složky Smlouvy*, *2 Nechat ve složce Stazene*, *3 Other*.
 
-  Na každé kartě zůstaňte 1,5 s, pak ukažte ťuknutí na doporučenou odpověď a na **Submit**.
+  Na každé kartě zůstaňte tak dlouho, aby šla přečíst, pak ukažte ťuknutí na doporučenou odpověď a na **Submit**.
 
 ### Scene 5: Ukázka 3, přehled z podkladů k rekonstrukci
 
@@ -157,7 +157,7 @@ Vzhled (barvy, písma, tvary) určuje frame, který skill použije, ne tato str�
 
 - **Voiceover:** Přestaň vymýšlet dokonalé zadání a nech se nejdřív vygrilovat. Příkaz gril mí najdeš přímo v Antigravity, nebo si ho zdarma stáhneš přes skils tečka es há. A pak se přidej k naší komunitě na arinhab tečka kom, kde na tebe čeká celý návod ke gril mí.
 - **Subtitles:** Přestaň vymýšlet dokonalé zadání a nech se nejdřív vygrilovat. Příkaz /grill-me najdeš přímo v Antigravity, nebo si ho zdarma stáhneš přes skills.sh. A pak se přidej k naší komunitě na arinhub.com, kde na tebe čeká celý návod ke /grill-me.
-- **Visuals:** Tři obrazovky telefonů odjedou dozadu a do středu přiletí závěrečná karta, která zůstane i po skončení hlasu. Příkaz rozdělte na dva řádky před `--skill`, aby se jeho nejdelší řádek (32 znaků) vešel do bezpečné zóny:
+- **Visuals:** Tři obrazovky telefonů odjedou dozadu a do středu přiletí závěrečná karta, která zůstane i po skončení hlasu. Příkaz rozdělte na dva řádky před `--skill`, aby se každý řádek vešel do bezpečné zóny:
   - `/grill-me`
   - Přímo v Antigravity
   - Pro jiné AI nástroje přes `skills.sh`:
@@ -181,4 +181,3 @@ Vzhled (barvy, písma, tvary) určuje frame, který skill použije, ne tato str�
 - [Antigravity: příkaz /grill-me](https://antigravity.google/docs/commands/grill-me/)
 - [Antigravity: Remote Control](https://antigravity.google/docs/remote-control)
 - [mattpocock/skills na GitHubu](https://github.com/mattpocock/skills)
-- [Nápověda Google Ads: bezpečná zóna vertikálního videa na YouTube](https://support.google.com/google-ads/answer/13547298)

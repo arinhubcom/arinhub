@@ -113,7 +113,7 @@ Checked on 2026-11-29. Never let the video claim more than these facts say.
 
 The look (colours, fonts, shapes) comes from the frame the skill uses, not from this page.
 
-Scene times come from a test run of these draft scripts with `edge-tts` 7.3.1, the text-to-speech tool, `en-US-AndrewNeural`, `+0%`: voiceover 84.0 s, plus 5 × 0.3 s pauses and the 2.5 s summary card, 88.0 s in all. At `+5%` the total drops below 85 s, so keep `+0%`. Scenes 3 to 5 are drafts: rewrite them from the recorded clips before you generate the voice.
+Scene times come from a test run of these draft scripts on 2026-11-29 with `edge-tts` 7.4.1, the text-to-speech tool, `en-US-AndrewNeural`, `+0%`: voiceover 89.1 s, 93.1 s in all with the skill's pauses and summary card. Scenes 3 to 5 are drafts: rewrite them from the recorded clips before you generate the voice.
 
 ### Scene 1: The hook
 
@@ -135,7 +135,7 @@ Scene times come from a test run of these draft scripts with `edge-tts` 7.3.1, t
   - Card 1: *How should I name the files?*: *1 (Recommended) YYYY-MM-DD_Supplier*, *2 Keep the original names*, *3 Other*.
   - Card 2: *Should I build a summary table and flag the euro invoice in it?*: *1 (Recommended) Yes, with amounts converted to USD*, *2 No*, *3 Other*.
 
-  Hold 1.5 s on each card, then show the tap on the recommended answer and on **Submit**.
+  Hold on each card long enough to read it, then show the tap on the recommended answer and on **Submit**.
 
 ### Scene 4: Demo 2, safe cleanup of downloads and photos
 
@@ -145,7 +145,7 @@ Scene times come from a test run of these draft scripts with `edge-tts` 7.3.1, t
   - Card 1: *What should I do with the blurry photos and the old installer?*: *1 (Recommended) Move them to a To_Review folder, delete nothing*, *2 Delete them*, *3 Other*.
   - Card 2: *Where should I put the scanned contracts?*: *1 (Recommended) Into a new Contracts folder*, *2 Leave them in Downloads*, *3 Other*.
 
-  Hold 1.5 s on each card, then show the tap on the recommended answer and on **Submit**.
+  Hold on each card long enough to read it, then show the tap on the recommended answer and on **Submit**.
 
 ### Scene 5: Demo 3, an overview from renovation notes
 
@@ -157,7 +157,7 @@ Scene times come from a test run of these draft scripts with `edge-tts` 7.3.1, t
 
 - **Voiceover:** Stop trying to write the perfect request, and let it grill you first. Find grill me right inside Antigravity, or get it free from skills dot S H. Then join our community at arinhub dot com, where the full grill me guide is waiting for you.
 - **Subtitles:** Stop trying to write the perfect request, and let it grill you first. Find /grill-me right inside Antigravity, or get it free from skills.sh. Then join our community at arinhub.com, where the full /grill-me guide is waiting for you.
-- **Visuals:** The three phone screens pull back as a summary card animates into the center and holds after the voice ends. Split the command into two lines before `--skill`, so its longest line (32 characters) fits the safe box:
+- **Visuals:** The three phone screens pull back as a summary card animates into the center and holds after the voice ends. Split the command into two lines before `--skill`, so each line fits the safe box:
   - `/grill-me`
   - Built into Antigravity
   - For other AI tools, via `skills.sh`:
@@ -181,4 +181,3 @@ Scene times come from a test run of these draft scripts with `edge-tts` 7.3.1, t
 - [Antigravity: the /grill-me command](https://antigravity.google/docs/commands/grill-me/)
 - [Antigravity: Remote Control](https://antigravity.google/docs/remote-control)
 - [mattpocock/skills on GitHub](https://github.com/mattpocock/skills)
-- [Google Ads Help: YouTube vertical video safe zone](https://support.google.com/google-ads/answer/13547298)
