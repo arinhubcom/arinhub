@@ -19,7 +19,6 @@ The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull 
 - Check each new fact in its official source, and link that source.
 - Read your whole diff (`git diff origin/main...HEAD`) and fix what you find.
 - Keep secrets, email addresses, and local paths out of every file and the pull request text.
-- Commit under a Git identity whose email is linked to a GitHub account, so the ruleset needs no extra approval.
 - Write each commit message and the pull request title as a [Conventional Commit](https://www.conventionalcommits.org/), such as `docs: add the grill-me guide`.
 
 ## Review before you open the pull request
