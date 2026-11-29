@@ -28,14 +28,6 @@ video:
     voice_lufs: -14
     sfx_lufs: -28
   sfx: ["whoosh", "tap"]
-  style:
-    background: "#090A0F"
-    accent: "#F97316"
-    secondary: "#38BDF8"
-    recommended: "#22C55E"
-    text: "#F8FAFC"
-    font_body: Inter
-    font_mono: JetBrains Mono
   safe_box: { x: 48, y: 289, width: 840, height: 958 }
   readable_box: { x: 48, y: 289, width: 840, height: 732 }
   captions:
@@ -149,7 +141,7 @@ Ověřeno 29. 11. 2026. Video nikdy netvrdí víc, než tato fakta říkají.
 
 ## Scenes
 
-Vzhled: elegantní, přívětivý tmavý režim s teplou, jemnou září kolem `/grill-me`. Vypravěč mluví v první osobě a diváku tyká.
+Vzhled (barvy, písma, tvary) určuje frame, který skill použije, ne tato stránka. Vypravěč mluví v první osobě a diváku tyká.
 
 Časy scén pocházejí ze zkušebního běhu těchto konceptů s `edge-tts` 7.3.1, nástrojem pro převod textu na řeč, hlasem `cs-CZ-AntoninNeural` a rychlostí `+5%`: namluvený text 90,0 s, plus 5 × 0,3 s pauzy a 2,5 s závěrečné karty, celkem 94,0 s. Scény 3 až 5 jsou koncepty: přepište je podle nahraných klipů dřív, než vytvoříte hlas, s plnou diakritikou a stejným tykáním.
 
@@ -157,13 +149,13 @@ Vzhled: elegantní, přívětivý tmavý režim s teplou, jemnou září kolem `
 
 - **Voiceover:** Většina lidí neumí umělé inteligenci přesně popsat, co chce. A pak se diví, že udělala něco úplně jiného. Příkaz gril mí to otáčí: nejdřív totiž on vyzpovídá tebe.
 - **Subtitles:** Většina lidí neumí umělé inteligenci přesně popsat, co chce. A pak se diví, že udělala něco úplně jiného. Příkaz /grill-me to otáčí: nejdřív totiž on vyzpovídá tebe.
-- **Visuals:** Chaoticky poletující ikony PDF, fotek a účtenek se po „špatném promptu“ rozházejí, pak se přetočí zpět a srovnají se, když `/grill-me` rozsvítí střed obrazovky teplou oranžovou září.
+- **Visuals:** Chaoticky poletující ikony PDF, fotek a účtenek se po „špatném promptu“ rozházejí, pak se přetočí zpět a srovnají se, když `/grill-me` rozsvítí střed obrazovky.
 
 ### Scene 2: Jak /grill-me funguje a kde ho najdeš
 
 - **Voiceover:** Místo složitého zadání napíšeš jen krátkou větu. Gril mí si prohlédne tvoje soubory, najde nejasnosti a klade ti otázky, vždy s doporučenou odpovědí. Najdeš ho přímo v Antigravity, pro jiné nástroje si ho zdarma stáhneš přes skils tečka es há.
 - **Subtitles:** Místo složitého zadání napíšeš jen krátkou větu. /grill-me si prohlédne tvoje soubory, najde nejasnosti a klade ti otázky, vždy s doporučenou odpovědí. Najdeš ho přímo v Antigravity, pro jiné nástroje si ho zdarma stáhneš přes skills.sh.
-- **Visuals:** Čistý animovaný diagram: neuspořádaná složka (`Moje_Soubory`), pak lupa `/grill-me`, která najde chybějící údaje, pak jedna karta otázky s doporučenou odpovědí na prvním místě, zeleným zvýrazněním a stejnou značkou `(Recommended)` jako v ukázkách, pak ťuknutí na ni. Pak vyskočí dva odznaky: **Antigravity** („vestavěný“) a **`skills.sh`** („pro jiné AI nástroje“).
+- **Visuals:** Čistý animovaný diagram: neuspořádaná složka (`Moje_Soubory`), pak lupa `/grill-me`, která najde chybějící údaje, pak jedna karta otázky s doporučenou odpovědí na prvním místě, zvýrazněnou a se stejnou značkou `(Recommended)` jako v ukázkách, pak ťuknutí na ni. Pak vyskočí dva odznaky: **Antigravity** („vestavěný“) a **`skills.sh`** („pro jiné AI nástroje“).
 
 ### Scene 3: Ukázka 1, účtenky a faktury
 
@@ -195,7 +187,7 @@ Vzhled: elegantní, přívětivý tmavý režim s teplou, jemnou září kolem `
 
 - **Voiceover:** Přestaň vymýšlet dokonalé zadání a nech se nejdřív vygrilovat. Příkaz gril mí najdeš přímo v Antigravity, nebo si ho zdarma stáhneš přes skils tečka es há.
 - **Subtitles:** Přestaň vymýšlet dokonalé zadání a nech se nejdřív vygrilovat. Příkaz /grill-me najdeš přímo v Antigravity, nebo si ho zdarma stáhneš přes skills.sh.
-- **Visuals:** Tři obrazovky telefonů odjedou dozadu a do středu přiletí výrazná, kontrastní závěrečná karta, která zůstane i po skončení hlasu. Příkaz rozdělte na dva řádky před `--skill`, aby se jeho nejdelší řádek (32 znaků) vešel do bezpečné zóny při velikosti JetBrains Mono nejvýš `38px`:
+- **Visuals:** Tři obrazovky telefonů odjedou dozadu a do středu přiletí závěrečná karta, která zůstane i po skončení hlasu. Příkaz rozdělte na dva řádky před `--skill`, aby se jeho nejdelší řádek (32 znaků) vešel do bezpečné zóny:
   - `/grill-me`
   - Přímo v Antigravity
   - Pro jiné AI nástroje přes `skills.sh`:
@@ -209,7 +201,7 @@ Vzhled: elegantní, přívětivý tmavý režim s teplou, jemnou září kolem `
 - Přihlaste se ke Googlu ručně v prohlížeči, který skill spustí; Google může zablokovat přihlášení v prohlížeči spuštěném automatizací.
 - Před prvním záběrem vyberte instanci workspace v přepínači instancí webové aplikace.
 - Použijte záložní řešení, když se nemá kdo přihlásit, Google přihlášení zablokuje, není dostupná žádná relace Remote Control na workspace, nebo zobrazení telefonu neukazuje kartu `/grill-me`, na kterou jde ťuknout.
-- Vzhled záložního řešení: obecná hlavička s nápisem „Antigravity“, bez převzatých log a grafiky; karta odpovídá kartě aplikace z faktů výše.
+- Záložní maketa: obecná hlavička s nápisem „Antigravity“, bez převzatých log a grafiky; karta odpovídá kartě aplikace z faktů výše.
 - České a anglické video sdílí ladicí port prohlížeče, proto je nahrávejte jedno po druhém, nikdy souběžně.
 
 ## Sources

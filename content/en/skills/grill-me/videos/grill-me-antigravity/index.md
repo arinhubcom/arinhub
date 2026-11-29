@@ -28,14 +28,6 @@ video:
     voice_lufs: -14
     sfx_lufs: -28
   sfx: ["whoosh", "tap"]
-  style:
-    background: "#090A0F"
-    accent: "#F97316"
-    secondary: "#38BDF8"
-    recommended: "#22C55E"
-    text: "#F8FAFC"
-    font_body: Inter
-    font_mono: JetBrains Mono
   safe_box: { x: 48, y: 289, width: 840, height: 958 }
   readable_box: { x: 48, y: 289, width: 840, height: 732 }
   captions:
@@ -149,7 +141,7 @@ Checked on 2026-11-29. Never let the video claim more than these facts say.
 
 ## Scenes
 
-The look is a sleek, approachable dark mode with a warm, subtle glow around `/grill-me`.
+The look (colours, fonts, shapes) comes from the frame the skill uses, not from this page.
 
 Scene times come from a test run of these draft scripts with `edge-tts` 7.3.1, the text-to-speech tool, `en-US-AndrewNeural`, `+0%`: voiceover 84.0 s, plus 5 × 0.3 s pauses and the 2.5 s summary card, 88.0 s in all. At `+5%` the total drops below 85 s, so keep `+0%`. Scenes 3 to 5 are drafts: rewrite them from the recorded clips before you generate the voice.
 
@@ -157,13 +149,13 @@ Scene times come from a test run of these draft scripts with `edge-tts` 7.3.1, t
 
 - **Voiceover:** Most people can't tell an AI exactly what they want. Then they're surprised when it does something completely different. The grill me command flips that around: first, it interviews you.
 - **Subtitles:** Most people can't tell an AI exactly what they want. Then they're surprised when it does something completely different. The /grill-me command flips that around: first, it interviews you.
-- **Visuals:** Chaotic floating icons of PDFs, photos, and receipts get messed up by a "bad prompt", then rewind and snap into order as `/grill-me` lights up the center of the screen with a warm orange glow.
+- **Visuals:** Chaotic floating icons of PDFs, photos, and receipts get messed up by a "bad prompt", then rewind and snap into order as `/grill-me` lights up the center of the screen.
 
 ### Scene 2: How /grill-me works and where to get it
 
 - **Voiceover:** Instead of writing a long, perfect request, you type one short sentence. Grill me looks through your files, finds what's unclear, and asks you questions, always with a recommended answer. It's built right into Antigravity, and other AI tools can get it free from skills dot S H.
 - **Subtitles:** Instead of writing a long, perfect request, you type one short sentence. /grill-me looks through your files, finds what's unclear, and asks you questions, always with a recommended answer. It's built right into Antigravity, and other AI tools can get it free from skills.sh.
-- **Visuals:** A clean animated diagram: a messy folder (`My_Files`), then a `/grill-me` magnifying glass that spots missing details, then one question card with the recommended answer first, a green highlight, and the same `(Recommended)` marker the demo cards show, then a tap on it. Two badges pop in: **Antigravity** ("built in") and **`skills.sh`** ("for other AI tools").
+- **Visuals:** A clean animated diagram: a messy folder (`My_Files`), then a `/grill-me` magnifying glass that spots missing details, then one question card with the recommended answer first, highlighted, with the same `(Recommended)` marker the demo cards show, then a tap on it. Two badges pop in: **Antigravity** ("built in") and **`skills.sh`** ("for other AI tools").
 
 ### Scene 3: Demo 1, receipts and invoices
 
@@ -195,7 +187,7 @@ Scene times come from a test run of these draft scripts with `edge-tts` 7.3.1, t
 
 - **Voiceover:** Stop trying to write the perfect request, and let it grill you first. Find grill me right inside Antigravity, or get it free from skills dot S H.
 - **Subtitles:** Stop trying to write the perfect request, and let it grill you first. Find /grill-me right inside Antigravity, or get it free from skills.sh.
-- **Visuals:** The three phone screens pull back as a bold, high-contrast summary card animates into the center and holds after the voice ends. Split the command into two lines before `--skill`, so its longest line (32 characters) fits the safe box at a JetBrains Mono size of at most `38px`:
+- **Visuals:** The three phone screens pull back as a summary card animates into the center and holds after the voice ends. Split the command into two lines before `--skill`, so its longest line (32 characters) fits the safe box:
   - `/grill-me`
   - Built into Antigravity
   - For other AI tools, via `skills.sh`:
@@ -209,7 +201,7 @@ Scene times come from a test run of these draft scripts with `edge-tts` 7.3.1, t
 - Sign in to Google by hand in the browser the skill starts; Google may block a sign-in in a browser that automation launched.
 - Pick the workspace instance in the web app's instance switcher before the first take.
 - Use the fallback when no person can sign in, Google blocks the sign-in, no Remote Control session on the workspace is reachable, or the phone view shows no `/grill-me` card that a tap can answer.
-- Fallback look: a generic header labelled "Antigravity", with no copied logos or artwork; the card follows the App card in the facts above.
+- Fallback mock-up: a generic header labelled "Antigravity", with no copied logos or artwork; the card follows the App card in the facts above.
 - Record the Czech and English videos one after another, never at the same time; they share the browser's debugging port.
 
 ## Sources
