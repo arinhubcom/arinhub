@@ -92,7 +92,7 @@ video:
       lines: ["FLOORING CONTRACT", "Example Floors Ltd.", "Oak flooring, 46 m2, living room and hall", "Start date: 2026-05-04", "Fixed price: USD 3,980.00"]
 ---
 
-The `ahc-video-producer-skill` skill reads this page and builds the whole YouTube Short: it records three demos, writes the voice, and renders the file. Scripts read the front matter, the settings block between the `---` lines at the top; the body holds the facts, scenes, and capture notes. The Czech version is described in `content/cs/skills/grill-me/videos/grill-me-antigravity/index.md`.
+The `ahc-video-producer-skill` skill reads this page and builds the whole YouTube Short: it records three demos, writes the voice, and renders the file. Scripts read the front matter, the settings block between the `---` lines at the top; the body holds the facts, scenes, and capture notes. The Czech version is described in `content/cs/skills/grill-me/videos/grill-me-antigravity.md`.
 
 ## Facts
 

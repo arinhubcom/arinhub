@@ -3,12 +3,5 @@
 !.vale/styles/config/
 .vale/styles/config/grammars/
 
-# Files the ahc-video-producer-skill skill generates from a video description (videos/*/index.md); never commit them.
-/content/*/skills/*/videos/*/demo_workspace/
-/content/*/skills/*/videos/*/demos/
-/content/*/skills/*/videos/*/keyframes/
-/content/*/skills/*/videos/*/build/
-/content/*/skills/*/videos/*/*.mp4
-/content/*/skills/*/videos/*/hyperframes/media/*
-!/content/*/skills/*/videos/*/hyperframes/media/LICENSES.md
-/content/*/skills/*/videos/*/hyperframes/renders/
+# Videos the ahc-video-producer-skill skill renders next to a description (videos/*.md); never commit them.
+/content/*/skills/*/videos/*.mp4

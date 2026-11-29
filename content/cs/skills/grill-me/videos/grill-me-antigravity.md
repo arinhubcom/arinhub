@@ -92,7 +92,7 @@ video:
       lines: ["SMLOUVA O DÍLO: PODLAHY", "Ukázkové Podlahy s.r.o.", "Dubová podlaha, 46 m2, obývací pokoj a chodba", "Začátek prací: 4. 5. 2026", "Pevná cena: 95 000 Kč"]
 ---
 
-Skill `ahc-video-producer-skill` čte tuto stránku a vytvoří podle ní celý YouTube Short v češtině: nahraje tři ukázky, namluví text a video vyrenderuje. Skripty čtou front matter, tedy blok nastavení mezi řádky `---` nahoře; tělo obsahuje fakta, scény a poznámky k nahrávání. Nadpisy a popisky, které skill čte (`## Facts`, `### Scene N:`, `**Voiceover:**` a další), zůstávají anglicky. Anglická verze je v `content/en/skills/grill-me/videos/grill-me-antigravity/index.md`.
+Skill `ahc-video-producer-skill` čte tuto stránku a vytvoří podle ní celý YouTube Short v češtině: nahraje tři ukázky, namluví text a video vyrenderuje. Skripty čtou front matter, tedy blok nastavení mezi řádky `---` nahoře; tělo obsahuje fakta, scény a poznámky k nahrávání. Nadpisy a popisky, které skill čte (`## Facts`, `### Scene N:`, `**Voiceover:**` a další), zůstávají anglicky. Anglická verze je v `content/en/skills/grill-me/videos/grill-me-antigravity.md`.
 
 ## Facts
 
