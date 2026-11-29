@@ -52,7 +52,7 @@ Use the Fallback Rule (step 4) when steps 1–2 are done and any of these stops 
    agent-browser --cdp 9222 record stop
    ```
    - Use `tap`, never `click`: `tap` sends touch events, as a phone does. Leave out `--cursor`: its overlay draws a mouse pointer and ignores touch input.
-   - Before each tap, add one line `{"t": <seconds since record start>, "x": <CSS px>, "y": <CSS px>}` to `demos/demoN.taps.jsonl` (JSON Lines), with the centre of the element's box from `boundingbox @ref`.
+   - Before each tap, add one line `{"t": <seconds since record start>, "x": <CSS px>, "y": <CSS px>}` to `demos/demoN.taps.jsonl` (JSON Lines), with the centre of the element's box from `get box @ref`.
    - Draw the tap ripples from that file: map each `t` through the same cuts and speed changes as its clip. Put each ripple inside the element that shows the clip, so it pans and zooms with the clip, at `x·3 − crop_x`, `y·3 − crop_y` in the clip's own pixels; `crop_x`, `crop_y` is the top-left corner of any `ffmpeg` crop, in source pixels (0 without a crop).
    - After each take, write `demos/demoN.notes.md`: each card's question, its answers, the one marked `(Recommended)`, and the agent's final message. Section 4 rewrites the script from these notes.
    - Check that `record stop` does not report `"capture": "screenshots"`; if it does, the real device scale does not match the emulated one and the clip is not true 60 fps.
