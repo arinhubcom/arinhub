@@ -14,3 +14,4 @@
 /content/*/skills/*/videos/*/*.srt
 /content/*/skills/*/videos/*/*.vtt
 /content/*/skills/*/videos/*/*.png
+.vale/styles/config/grammars/
