@@ -34,15 +34,14 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 ## Video descriptions
 
 - Describe each video in one `index.md` in its folder under `videos/`, such as `videos/grill-me-antigravity/index.md`.
-- Write it as input for the `ahc-video-producer-skill` skill in the private `arinhubcom/arinhub-content-skills` repository.
-- Follow that skill's description format for the `video` front matter field and the body headings.
+- Follow the description format of the `ahc-video-producer-skill` skill (private `arinhubcom/arinhub-content-skills` repository) for the `video` field and the body headings.
 - Set `draft: true`, so Starlight leaves the page out of production builds.
-- Give it `title`, `description`, `tags`, and `lastUpdated`; skip `sidebar`.
+- Skip `sidebar`.
 - Skip the page structure, examples, and readability rules below for it; Vale skips these pages too.
 
 ## Front matter
 
-- Use only the fields in the [Starlight frontmatter reference](https://starlight.astro.build/reference/frontmatter/), plus the custom field `tags`, and `video` on a video description.
+- Use only the fields in the [Starlight frontmatter reference](https://starlight.astro.build/reference/frontmatter/), plus the custom fields `tags` and `video` (video descriptions only).
 - Give every page a `title`.
 - Write `description` as one or two plain sentences.
 - Add `sidebar.label` as a short form of the title: an emoji, the page type, a colon, and a short name.

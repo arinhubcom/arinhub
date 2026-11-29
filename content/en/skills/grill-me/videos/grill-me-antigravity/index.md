@@ -131,27 +131,27 @@ video:
       lines: ["FLOORING CONTRACT", "Example Floors Ltd.", "Oak flooring, 46 m2, living room and hall", "Start date: 2026-05-04", "Fixed price: USD 3,980.00"]
 ---
 
-This page describes one YouTube Short in English. The `ahc-video-producer-skill` skill reads it and builds the whole video: it records three demos, writes the voice, and renders the file. The front matter holds every value a script needs; the body holds the facts, the six scenes, and the notes for the recording. The Czech version of this video is described in `content/cs/skills/grill-me/videos/grill-me-antigravity/`.
+The `ahc-video-producer-skill` skill reads this page and builds the whole YouTube Short: it records three demos, writes the voice, and renders the file. Scripts read the front matter, the settings block between the `---` lines at the top; the body holds the facts, scenes, and capture notes. The Czech version is described in `content/cs/skills/grill-me/videos/grill-me-antigravity/`.
 
 ## Facts
 
-These facts were checked on 2026-11-29. Never let the video claim more than they say.
+Checked on 2026-11-29. Never let the video claim more than these facts say.
 
-- Antigravity has a built-in `/grill-me` command ([docs](https://antigravity.google/docs/commands/grill-me/)) in the Antigravity App, CLI, IDE, and IDE extensions.
+- Antigravity has a built-in `/grill-me` command ([Antigravity /grill-me docs](https://antigravity.google/docs/commands/grill-me/)) in the Antigravity App, CLI, IDE, and IDE extensions.
   - It explores the files first and asks only what the files cannot answer.
   - It asks one question at a time; each answer shapes the next question.
   - In the App, each question is a card above the message box: numbered answers, the recommended one first and marked `(Recommended)`, then `Other (write your answer)`, **Skip**, and **Submit**. The close button (**X**) cancels the interview.
   - When no open question remains, the agent continues with the task using the answers.
-- For other AI tools, the same idea ships as the free (MIT) `grill-me` skill in [`mattpocock/skills`](https://github.com/mattpocock/skills), installed through `skills.sh`: `npx skills add mattpocock/skills --skill grill-me grilling`. Its `grill-me` only calls `grilling`, and `--skill` takes a list of names, so this one command installs both. It behaves differently (a numbered round of questions, answered by typing), so never show it in the Antigravity demos.
-- Antigravity Remote Control: turn it on in the desktop app (Settings > Application > Enable Remote Control) or run `agy --remote-control` in the workspace. Then open `https://antigravity.google.com` signed in with the same Google Account ([docs](https://antigravity.google/docs/remote-control)).
-- Not verified: whether the Remote Control web app on a phone shows the `/grill-me` question card exactly as the desktop App does. Check it in the first take; if it differs, show what the phone really shows. If it shows no card that a tap can answer, use the fallback.
-- Safe zone: Google's [vertical safe zone overlay](https://services.google.com/fh/files/misc/youtubesafezoneoverlay_vertical_final.png), linked from [Google Ads Help](https://support.google.com/google-ads/answer/13547298). Measured on the 1080×1920 file, the safe box is `x 48–887`, `y 289–1246`. YouTube publishes no separate pixel table for organic Shorts, so this stricter box is the rule.
+- For other AI tools, the same idea ships as the free (MIT) `grill-me` skill in [`mattpocock/skills`](https://github.com/mattpocock/skills), installed through `skills.sh`: `npx skills add mattpocock/skills --skill grill-me grilling`. `--skill` takes a list, so this one command installs `grill-me` and the `grilling` skill it calls. It behaves differently (a numbered round of questions, answered by typing), so never show it in the Antigravity demos.
+- Antigravity Remote Control: turn it on in the desktop app (Settings > Application > Enable Remote Control) or run `agy --remote-control` in the workspace. Then open `https://antigravity.google.com` signed in with the same Google Account ([Antigravity Remote Control docs](https://antigravity.google/docs/remote-control)).
+- Not verified: whether the Remote Control web app on a phone shows the `/grill-me` question card exactly as the desktop App does. Check it in the first take; if it differs, show what the phone really shows.
+- Safe zone: Google's [vertical safe zone overlay](https://services.google.com/fh/files/misc/youtubesafezoneoverlay_vertical_final.png), linked from [Google Ads Help](https://support.google.com/google-ads/answer/13547298). Measured on the 1080×1920 file, it gives `safe_box` above. YouTube publishes no separate pixel table for organic Shorts, so this stricter box is the rule.
 
 ## Scenes
 
 The look is a sleek, approachable dark mode with a warm, subtle glow around `/grill-me`.
 
-Scene times come from a test run of these draft scripts with `edge-tts` 7.3.1, `en-US-AndrewNeural`, `+0%`: voiceover 84.0 s, plus 5 × 0.3 s pauses and the 2.5 s summary card, 88.0 s in all. At `+5%` the total drops below 85 s, so keep `+0%`. Scenes 3 to 5 are drafts: rewrite them from the recorded clips before you generate the voice.
+Scene times come from a test run of these draft scripts with `edge-tts` 7.3.1, the text-to-speech tool, `en-US-AndrewNeural`, `+0%`: voiceover 84.0 s, plus 5 × 0.3 s pauses and the 2.5 s summary card, 88.0 s in all. At `+5%` the total drops below 85 s, so keep `+0%`. Scenes 3 to 5 are drafts: rewrite them from the recorded clips before you generate the voice.
 
 ### Scene 1: The hook
 
