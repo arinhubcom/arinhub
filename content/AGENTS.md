@@ -36,6 +36,7 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 - Follow the description format of the `ahc-video-producer-skill` skill (private `arinhubcom/arinhub-content-skills` repository) for the `video` field and the body headings.
 - Set `draft: true`, so Starlight leaves the page out of production builds.
 - Leave the look (colours, fonts, shapes) out of the description; the skill takes it from a `frame.md`.
+- Leave technical settings (size, frame rate, safe zones, captions, loudness) out too; the skill keeps them per platform in its `formats.yaml`.
 - Skip `sidebar`.
 - Keep every heading and label the skill's description format names, such as `## Scenes` and `**Subtitles:**`, in English, also in Czech.
 - Write the narration (Voiceover and Subtitles) in the voice the description sets, such as tykání; the vykání rule covers the other prose.

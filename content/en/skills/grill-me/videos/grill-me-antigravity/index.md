@@ -11,50 +11,19 @@ video:
   output: grill-me-short-en.mp4
   audience: "Everyday computer users (freelancers, families, office workers) who manage folders of documents, receipts, PDFs, and photos. Use zero developer jargon."
   goal: "Introduce the /grill-me command. Keep 100% of the story on /grill-me: say it is built into Antigravity and that other AI tools get it free through skills.sh. Never explain Remote Control."
-  format:
-    width: 1080
-    height: 1920
-    fps: 60
   duration:
     min: 85
     max: 105
-    cap: 120
   voice:
-    engine: edge-tts
     name: en-US-AndrewNeural
     rate: "+0%"
-    scene_pause: 0.3
-  loudness:
-    voice_lufs: -14
-    sfx_lufs: -28
-  sfx: ["whoosh", "tap"]
-  safe_box: { x: 48, y: 289, width: 840, height: 958 }
-  readable_box: { x: 48, y: 289, width: 840, height: 732 }
-  captions:
-    box: { x: 68, y: 1040, width: 800, height: 186 }
-    max_lines: 2
-    min_font_px: 56
-    words_min: 3
-    words_max: 6
   token_map:
     - { spoken: "grill me", written: "/grill-me" }
     - { spoken: "skills dot S H", written: "skills.sh" }
-  summary_card:
-    hold: 2.5
-    hold_min: 1.5
-    hold_max: 5
   capture:
-    tool: agent-browser
-    min_version: 0.45.0
     app: Antigravity
     app_min_version: 2.26.0
     app_url: https://antigravity.google.com
-    device: iPhone 14
-    viewport: { width: 390, height: 844 }
-    scale: 3
-    fps: 60
-    card_hold: { min: 1.2, max: 1.5 }
-    max_speedup: 2
     fallback: html-mock
   scenes:
     - { id: 1, kind: motion }
@@ -137,7 +106,6 @@ Checked on 2026-11-29. Never let the video claim more than these facts say.
 - For other AI tools, the same idea ships as the free (MIT) `grill-me` skill in [`mattpocock/skills`](https://github.com/mattpocock/skills), installed through `skills.sh`: `npx skills add mattpocock/skills --skill grill-me grilling`. `--skill` takes a list, so this one command installs `grill-me` and the `grilling` skill it calls. It behaves differently (a numbered round of questions, answered by typing), so never show it in the Antigravity demos.
 - Antigravity Remote Control: turn it on in the desktop app (Settings > Application > Enable Remote Control) or run `agy --remote-control` in the workspace. Then open `https://antigravity.google.com` signed in with the same Google Account ([Antigravity Remote Control docs](https://antigravity.google/docs/remote-control)).
 - Not verified: whether the Remote Control web app on a phone shows the `/grill-me` question card exactly as the desktop App does. Check it in the first take; if it differs, show what the phone really shows.
-- Safe zone: Google's [vertical safe zone overlay](https://services.google.com/fh/files/misc/youtubesafezoneoverlay_vertical_final.png), linked from [Google Ads Help](https://support.google.com/google-ads/answer/13547298). Measured on the 1080×1920 file, it gives `safe_box` above. YouTube publishes no separate pixel table for organic Shorts, so this stricter box is the rule.
 
 ## Scenes
 

@@ -11,50 +11,19 @@ video:
   output: grill-me-short-cs.mp4
   audience: "Běžní uživatelé počítače (živnostníci, rodiny, kancelářští pracovníci), kteří spravují složky s doklady, účtenkami, PDF a fotkami. Žádný vývojářský žargon."
   goal: "Představit příkaz /grill-me. Celý příběh se drží /grill-me: řekne, že je vestavěný v Antigravity a že jiné AI nástroje ho dostanou zdarma přes skills.sh. Nikdy nevysvětlovat Remote Control."
-  format:
-    width: 1080
-    height: 1920
-    fps: 60
   duration:
     min: 85
     max: 105
-    cap: 120
   voice:
-    engine: edge-tts
     name: cs-CZ-AntoninNeural
     rate: "+5%"
-    scene_pause: 0.3
-  loudness:
-    voice_lufs: -14
-    sfx_lufs: -28
-  sfx: ["whoosh", "tap"]
-  safe_box: { x: 48, y: 289, width: 840, height: 958 }
-  readable_box: { x: 48, y: 289, width: 840, height: 732 }
-  captions:
-    box: { x: 68, y: 1040, width: 800, height: 186 }
-    max_lines: 2
-    min_font_px: 56
-    words_min: 3
-    words_max: 6
   token_map:
     - { spoken: "gril mí", written: "/grill-me" }
     - { spoken: "skils tečka es há", written: "skills.sh" }
-  summary_card:
-    hold: 2.5
-    hold_min: 1.5
-    hold_max: 5
   capture:
-    tool: agent-browser
-    min_version: 0.45.0
     app: Antigravity
     app_min_version: 2.26.0
     app_url: https://antigravity.google.com
-    device: iPhone 14
-    viewport: { width: 390, height: 844 }
-    scale: 3
-    fps: 60
-    card_hold: { min: 1.2, max: 1.5 }
-    max_speedup: 2
     fallback: html-mock
   scenes:
     - { id: 1, kind: motion }
@@ -137,7 +106,6 @@ Ověřeno 29. 11. 2026. Video nikdy netvrdí víc, než tato fakta říkají.
 - Pro jiné AI nástroje existuje stejný nápad jako volně dostupný (MIT) skill `grill-me` v [`mattpocock/skills`](https://github.com/mattpocock/skills), který se instaluje přes `skills.sh`: `npx skills add mattpocock/skills --skill grill-me grilling`. `--skill` bere seznam, takže tento jeden příkaz nainstaluje `grill-me` i skill `grilling`, který volá. Chová se jinak (číslované kolo otázek, na které se odpovídá psaním), takže ho v ukázkách z Antigravity nikdy neukazujte.
 - Antigravity Remote Control: zapněte ho v desktopové aplikaci (Settings > Application > Enable Remote Control) nebo spusťte `agy --remote-control` ve workspace. Pak otevřete `https://antigravity.google.com` přihlášeni stejným účtem Google ([dokumentace Antigravity k Remote Control](https://antigravity.google/docs/remote-control)).
 - Neověřeno: jestli webová aplikace Remote Control v telefonu ukazuje kartu otázky `/grill-me` stejně jako desktopová aplikace. Zkontrolujte to v prvním záběru; pokud se liší, ukažte, co telefon opravdu ukazuje.
-- Bezpečná zóna: [vertikální překryv bezpečné zóny](https://services.google.com/fh/files/misc/youtubesafezoneoverlay_vertical_final.png) od Googlu, odkazovaný z [nápovědy Google Ads](https://support.google.com/google-ads/answer/13547298). Změřený na souboru 1080×1920 dává `safe_box` výše. YouTube pro běžné Shorts nezveřejňuje vlastní tabulku v pixelech, proto platí tento přísnější rámeček.
 
 ## Scenes
 
