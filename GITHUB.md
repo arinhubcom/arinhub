@@ -16,7 +16,7 @@ A repository ruleset named `main` (ID `28331950`) guards the default branch. It 
 | `required_review_thread_resolution` | `true` | A pull request merges only when every review thread is resolved |
 | `copilot_code_review` | On | Copilot is asked to review each new pull request |
 | `review_on_push` | `false` | Copilot does not review later pushes on its own |
-| `review_draft_pull_requests` | `false` | Copilot skips draft pull requests |
+| `review_draft_pull_requests` | `false` | The automatic review skips draft pull requests |
 
 GitHub also added `require_extra_approval_for_unattributed_changes: true` to the `pull_request` rule on its own. Its effect on this repository is not yet checked.
 
