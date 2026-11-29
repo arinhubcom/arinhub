@@ -24,8 +24,7 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 
 - Name each page folder or file in lowercase with hyphens, such as `grill-me/`; Starlight builds the page's URL from it.
 - Put a page that has its own files in a folder, as `index.md`, such as `skills/grill-me/index.md`.
-- Keep files that are not pages in a named folder under `videos/`, such as `videos/grill-me-antigravity/`; start each name with `_`.
-- Know that Starlight skips files whose names start with `_`, and Vale skips them in `videos/`; link between them with relative paths.
+- Keep each video in a named folder under `videos/`, such as `videos/grill-me-antigravity/`; the video description rules below apply there.
 - Write pages as `.md`, never `.mdx`; GitHub does not render MDX components.
 - Store a page's images in an `images/` folder beside the page.
 - Link each image with a relative path, such as `![A chart of rounds](images/rounds.png)`; GitHub and Starlight both resolve it.
@@ -37,7 +36,8 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 - Follow the description format of the `ahc-video-producer-skill` skill (private `arinhubcom/arinhub-content-skills` repository) for the `video` field and the body headings.
 - Set `draft: true`, so Starlight leaves the page out of production builds.
 - Skip `sidebar`.
-- Keep the headings and labels the skill reads (`## Facts`, `### Scene N:`, `**Voiceover:**`) in English, also in Czech.
+- Keep every heading and label the skill's description format names, such as `## Scenes` and `**Subtitles:**`, in English, also in Czech.
+- Write the narration (Voiceover and Subtitles) in the voice the description sets, such as tykání; the vykání rule covers the other prose.
 - Skip the page structure, examples, and readability rules below for it; Vale skips these pages too.
 
 ## Front matter

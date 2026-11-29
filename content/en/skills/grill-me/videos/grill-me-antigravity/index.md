@@ -210,6 +210,7 @@ Scene times come from a test run of these draft scripts with `edge-tts` 7.3.1, t
 - Pick the workspace instance in the web app's instance switcher before the first take.
 - Use the fallback when no person can sign in, Google blocks the sign-in, no Remote Control session on the workspace is reachable, or the phone view shows no `/grill-me` card that a tap can answer.
 - Fallback look: a generic header labelled "Antigravity", with no copied logos or artwork; the card follows the App card in the facts above.
+- Record the Czech and English videos one after another, never at the same time; they share the browser's debugging port.
 
 ## Sources
 
