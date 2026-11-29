@@ -10,7 +10,7 @@ video:
   language: en
   output: grill-me-short-en.mp4
   audience: "Everyday computer users (freelancers, families, office workers) who manage folders of documents, receipts, PDFs, and photos. Use zero developer jargon."
-  goal: "Introduce the /grill-me command. Keep 100% of the story on /grill-me: say it is built into Antigravity and that other AI tools get it free through skills.sh. Never explain Remote Control."
+  goal: "Introduce the /grill-me command. Keep 100% of the story on /grill-me: say it is built into Antigravity and that other AI tools get it free through skills.sh. Never explain Remote Control. End with a call to join the arinhub community at arinhub.com, where the /grill-me guide is."
   duration:
     min: 85
     max: 105
@@ -20,6 +20,7 @@ video:
   token_map:
     - { spoken: "grill me", written: "/grill-me" }
     - { spoken: "skills dot S H", written: "skills.sh" }
+    - { spoken: "arinhub dot com", written: "arinhub.com" }
   capture:
     app: Antigravity
     app_min_version: 2.26.0
@@ -105,6 +106,7 @@ Checked on 2026-11-29. Never let the video claim more than these facts say.
   - When no open question remains, the agent continues with the task using the answers.
 - For other AI tools, the same idea ships as the free (MIT) `grill-me` skill in [`mattpocock/skills`](https://github.com/mattpocock/skills), installed through `skills.sh`: `npx skills add mattpocock/skills --skill grill-me grilling`. `--skill` takes a list, so this one command installs `grill-me` and the `grilling` skill it calls. It behaves differently (a numbered round of questions, answered by typing), so never show it in the Antigravity demos.
 - Antigravity Remote Control: turn it on in the desktop app (Settings > Application > Enable Remote Control) or run `agy --remote-control` in the workspace. Then open `https://antigravity.google.com` signed in with the same Google Account ([Antigravity Remote Control docs](https://antigravity.google/docs/remote-control)).
+- arinhub.com hosts the arinhub community and the `/grill-me` guide at `/en/skills/grill-me/`, as the site owner stated on 2026-11-29. Not verified: arinhub.com did not resolve on 2026-11-29; check that the guide opens before you publish the video.
 - Not verified: whether the Remote Control web app on a phone shows the `/grill-me` question card exactly as the desktop App does. Check it in the first take; if it differs, show what the phone really shows.
 
 ## Scenes
@@ -153,14 +155,16 @@ Scene times come from a test run of these draft scripts with `edge-tts` 7.3.1, t
 
 ### Scene 6: Outro and call to action
 
-- **Voiceover:** Stop trying to write the perfect request, and let it grill you first. Find grill me right inside Antigravity, or get it free from skills dot S H.
-- **Subtitles:** Stop trying to write the perfect request, and let it grill you first. Find /grill-me right inside Antigravity, or get it free from skills.sh.
+- **Voiceover:** Stop trying to write the perfect request, and let it grill you first. Find grill me right inside Antigravity, or get it free from skills dot S H. Then join our community at arinhub dot com, where the full grill me guide is waiting for you.
+- **Subtitles:** Stop trying to write the perfect request, and let it grill you first. Find /grill-me right inside Antigravity, or get it free from skills.sh. Then join our community at arinhub.com, where the full /grill-me guide is waiting for you.
 - **Visuals:** The three phone screens pull back as a summary card animates into the center and holds after the voice ends. Split the command into two lines before `--skill`, so its longest line (32 characters) fits the safe box:
   - `/grill-me`
   - Built into Antigravity
   - For other AI tools, via `skills.sh`:
   - `npx skills add mattpocock/skills`
     `--skill grill-me grilling`
+  - Call to action, the most prominent line: Join the community at `arinhub.com`
+  - The guide: `arinhub.com/en/skills/grill-me`
 
 ## Capture notes
 

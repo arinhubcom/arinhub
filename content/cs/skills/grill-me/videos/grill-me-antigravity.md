@@ -10,7 +10,7 @@ video:
   language: cs
   output: grill-me-short-cs.mp4
   audience: "Běžní uživatelé počítače (živnostníci, rodiny, kancelářští pracovníci), kteří spravují složky s doklady, účtenkami, PDF a fotkami. Žádný vývojářský žargon."
-  goal: "Představit příkaz /grill-me. Celý příběh se drží /grill-me: řekne, že je vestavěný v Antigravity a že jiné AI nástroje ho dostanou zdarma přes skills.sh. Nikdy nevysvětlovat Remote Control."
+  goal: "Představit příkaz /grill-me. Celý příběh se drží /grill-me: řekne, že je vestavěný v Antigravity a že jiné AI nástroje ho dostanou zdarma přes skills.sh. Nikdy nevysvětlovat Remote Control. Na konci vyzvat k připojení ke komunitě arinhub na arinhub.com, kde je návod k /grill-me."
   duration:
     min: 85
     max: 105
@@ -20,6 +20,7 @@ video:
   token_map:
     - { spoken: "gril mí", written: "/grill-me" }
     - { spoken: "skils tečka es há", written: "skills.sh" }
+    - { spoken: "arinhab tečka kom", written: "arinhub.com" }
   capture:
     app: Antigravity
     app_min_version: 2.26.0
@@ -105,6 +106,7 @@ Ověřeno 29. 11. 2026. Video nikdy netvrdí víc, než tato fakta říkají.
   - Když nezbývá žádná otevřená otázka, agent pokračuje v úkolu podle odpovědí.
 - Pro jiné AI nástroje existuje stejný nápad jako volně dostupný (MIT) skill `grill-me` v [`mattpocock/skills`](https://github.com/mattpocock/skills), který se instaluje přes `skills.sh`: `npx skills add mattpocock/skills --skill grill-me grilling`. `--skill` bere seznam, takže tento jeden příkaz nainstaluje `grill-me` i skill `grilling`, který volá. Chová se jinak (číslované kolo otázek, na které se odpovídá psaním), takže ho v ukázkách z Antigravity nikdy neukazujte.
 - Antigravity Remote Control: zapněte ho v desktopové aplikaci (Settings > Application > Enable Remote Control) nebo spusťte `agy --remote-control` ve workspace. Pak otevřete `https://antigravity.google.com` přihlášeni stejným účtem Google ([dokumentace Antigravity k Remote Control](https://antigravity.google/docs/remote-control)).
+- Na arinhub.com je komunita arinhub a návod k `/grill-me` na `/cs/skills/grill-me/`, jak 29. 11. 2026 uvedl provozovatel webu. Neověřeno: arinhub.com se 29. 11. 2026 nepřekládala na adresu; před zveřejněním videa ověřte, že se návod otevře.
 - Neověřeno: jestli webová aplikace Remote Control v telefonu ukazuje kartu otázky `/grill-me` stejně jako desktopová aplikace. Zkontrolujte to v prvním záběru; pokud se liší, ukažte, co telefon opravdu ukazuje.
 
 ## Scenes
@@ -153,14 +155,16 @@ Vzhled (barvy, písma, tvary) určuje frame, který skill použije, ne tato str�
 
 ### Scene 6: Závěr a výzva k akci
 
-- **Voiceover:** Přestaň vymýšlet dokonalé zadání a nech se nejdřív vygrilovat. Příkaz gril mí najdeš přímo v Antigravity, nebo si ho zdarma stáhneš přes skils tečka es há.
-- **Subtitles:** Přestaň vymýšlet dokonalé zadání a nech se nejdřív vygrilovat. Příkaz /grill-me najdeš přímo v Antigravity, nebo si ho zdarma stáhneš přes skills.sh.
+- **Voiceover:** Přestaň vymýšlet dokonalé zadání a nech se nejdřív vygrilovat. Příkaz gril mí najdeš přímo v Antigravity, nebo si ho zdarma stáhneš přes skils tečka es há. A pak se přidej k naší komunitě na arinhab tečka kom, kde na tebe čeká celý návod ke gril mí.
+- **Subtitles:** Přestaň vymýšlet dokonalé zadání a nech se nejdřív vygrilovat. Příkaz /grill-me najdeš přímo v Antigravity, nebo si ho zdarma stáhneš přes skills.sh. A pak se přidej k naší komunitě na arinhub.com, kde na tebe čeká celý návod ke /grill-me.
 - **Visuals:** Tři obrazovky telefonů odjedou dozadu a do středu přiletí závěrečná karta, která zůstane i po skončení hlasu. Příkaz rozdělte na dva řádky před `--skill`, aby se jeho nejdelší řádek (32 znaků) vešel do bezpečné zóny:
   - `/grill-me`
   - Přímo v Antigravity
   - Pro jiné AI nástroje přes `skills.sh`:
   - `npx skills add mattpocock/skills`
     `--skill grill-me grilling`
+  - Výzva k akci, nejvýraznější řádek: Přidej se ke komunitě na `arinhub.com`
+  - Návod: `arinhub.com/cs/skills/grill-me`
 
 ## Capture notes
 
