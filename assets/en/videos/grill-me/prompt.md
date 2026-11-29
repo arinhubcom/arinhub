@@ -1,4 +1,4 @@
-# TASK: Create a 85–105 s YouTube Short about the `/grill-me` command using `hyperframes`, `edge-tts`, and `agent-browser`
+# TASK: Create an 85–105 s YouTube Short about the `/grill-me` command using `hyperframes`, `edge-tts`, and `agent-browser`
 
 You are a Senior Motion Designer and AI Automation Engineer. Your goal is to capture, assemble, and render a dynamic vertical video (YouTube Short, target 85–105 seconds, hard cap `< 120.0 s`) in English that introduces the `/grill-me` command to **everyday, non-technical users** working over a local folder of their own files. Show 3 practical demos recorded in the mobile view of the Antigravity Remote Control web app (`https://antigravity.google.com`) without spending script time explaining remote control mechanics—keep 100% of the narrative focused on `/grill-me` and say it is built into Antigravity, and that other AI tools can get it for free through `skills.sh`.
 

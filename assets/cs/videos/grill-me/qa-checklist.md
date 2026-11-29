@@ -4,7 +4,7 @@ Part of the production prompt in [prompt.md](prompt.md).
 
 ## 5. EXECUTION & QA CHECKLIST
 
-- Confirm `agent-browser --version` ≥ 0.45, Antigravity ≥ 2.26.0, `edge-tts` 7.x, and `ffmpeg` with `libx264`.
+- Confirm `agent-browser --version` ≥ 0.45.0 (compared per number: 0.6.0 is older and fails), Antigravity ≥ 2.26.0, `edge-tts` 7.x, and `ffmpeg` with `libx264`.
 - Generate `sceneX.mp3` + word-level `sceneX.srt` from `Voiceover` (`+5%`), measure durations with `ffprobe`, and compute scene frame ranges so the total lands between 85 s and 105 s (hard cap `< 120.0 s`).
 - Create `demo_workspace/` with files that hold the facts each demo shows; capture `demos/demo1.mp4`–`demo3.mp4` at viewport `390x844` with real device scale 3 (or use the HTML/CSS fallback).
 - Check in the first capture that the phone shows the `/grill-me` question card; if it differs from the desktop App card, match the visuals and the fallback to what the phone shows.

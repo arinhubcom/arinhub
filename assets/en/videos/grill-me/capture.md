@@ -4,7 +4,7 @@ Part of the production prompt in [prompt.md](prompt.md).
 
 ## 2. DUMMY WORKSPACE & MOBILE DEMO CAPTURE (`agent-browser`)
 
-Use `agent-browser` 0.45 or newer (`agent-browser --version`; 0.6 records WebM only and has no `--fps` or `--cursor`). Read `agent-browser skills get core` first. Record `60 fps` H.264 clips `demos/demo1.mp4`, `demos/demo2.mp4`, `demos/demo3.mp4` of the Antigravity Remote Control web app running `/grill-me` on the dummy workspace. Use the Fallback Rule only when steps 1–2 are done and step 3 cannot be finished: no person is there to sign in, Google blocks the sign-in, or no signed-in Remote Control session is reachable. Generate the voiceover (section 3 in [audio-and-script.md](audio-and-script.md)) before trimming the clips, because each clip is fitted to its scene's measured length.
+Use `agent-browser` 0.45.0 or newer (`agent-browser --version`; versions compare per number, so 0.6.0 is older than 0.45.0: it records WebM only and has no `--fps` or `--cursor`, so stop on it). Read `agent-browser skills get core` first. Record `60 fps` H.264 clips `demos/demo1.mp4`, `demos/demo2.mp4`, `demos/demo3.mp4` of the Antigravity Remote Control web app running `/grill-me` on the dummy workspace. Use the Fallback Rule only when steps 1–2 are done and step 3 cannot be finished: no person is there to sign in, Google blocks the sign-in, or no signed-in Remote Control session is reachable. Generate the voiceover (section 3 in [audio-and-script.md](audio-and-script.md)) before trimming the clips, because each clip is fitted to its scene's measured length.
 
 ### Step-by-Step Capture Workflow:
 
