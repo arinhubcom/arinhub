@@ -23,7 +23,9 @@ The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull 
 
 ## Open the pull request
 
-- Open the pull request as ready for review; the ruleset's Copilot review skips drafts unless "Review draft pull requests" is on.
+- Settle every open question before you open the pull request. Opening it starts the one Copilot review the ruleset asks for.
+- Finish the change first, so few pushes come after that review.
+- Open the pull request as ready for review; the ruleset's Copilot review skips drafts.
 - Say in the pull request what changed, why, and how you checked it.
 - Wait for the Copilot review the `main` ruleset asks for; do not request one yourself meanwhile.
 - Check for it with `gh pr view <number> --json reviews`; its login starts with `copilot-pull-request-reviewer`.
