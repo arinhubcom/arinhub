@@ -36,7 +36,7 @@ Scene times below come from a test run of these draft scripts with `edge-tts` 7.
 - Keep the token map of section 3 as the only difference between `Voiceover` and `Subtitles`.
 - Write the rewritten Czech text with full diacritics, and keep the draft's voice: the narrator speaks in the first person and addresses the viewer informally (tykání).
 - Update the typed prompt and the card examples in the scene's **Visuals** to what the clip shows.
-- Keep the draft scripts unchanged when the Fallback Rule applies.
+- Keep the draft scripts unchanged when the Fallback Rule applies; if the total then falls outside 85–105 s, set the summary card hold anywhere from 1.5 s to 5 s to fit, and stop and report the measured scene durations if that is not enough.
 
 ### Scene 1: The Hook (~0.0 s – 11.7 s)
 

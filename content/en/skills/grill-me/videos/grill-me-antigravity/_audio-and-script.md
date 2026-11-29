@@ -35,7 +35,7 @@ Scene times below come from a test run of these draft scripts with `edge-tts` 7.
 - Keep scenes 3–5 close to their draft length. After TTS, measure the total again; when it falls outside 85–105 s, rewrite scenes 3–5 longer or shorter, with facts from the clips only.
 - Keep the token map of section 3 as the only difference between `Voiceover` and `Subtitles`.
 - Update the typed prompt and the card examples in the scene's **Visuals** to what the clip shows.
-- Keep the draft scripts unchanged when the Fallback Rule applies.
+- Keep the draft scripts unchanged when the Fallback Rule applies; if the total then falls outside 85–105 s, set the summary card hold anywhere from 1.5 s to 5 s to fit, and stop and report the measured scene durations if that is not enough.
 
 ### Scene 1: The Hook (~0.0 s – 10.3 s)
 

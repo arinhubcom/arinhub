@@ -19,7 +19,7 @@ flowchart TD
     A("Zkontrolujte verze:<br/>agent-browser,<br/>Antigravity, edge-tts,<br/>ffmpeg") --> B("Vytvořte<br/>demo_workspace/<br/>skriptem<br/>make_workspace.py")
     B --> C("Otevřete ji<br/>v Antigravity a zapněte<br/>Remote Control")
     C --> D("Spusťte Chrome,<br/>přihlaste se ručně,<br/>set device iPhone 14")
-    D --> E{"Jste přihlášeni a první<br/>pokus ukazuje kartu,<br/>na kterou jde<br/>ťuknout?"}
+    D --> E{"Jste přihlášeni,<br/>session je dostupná<br/>a první pokus ukazuje<br/>kartu, na kterou<br/>jde ťuknout?"}
     E -- ano --> F("Nahrajte ukázky<br/>1 až 3 přes tap;<br/>před každým pokusem<br/>obnovte workspace")
     E -- ne --> G("Fallback: postavte<br/>HTML/CSS chat<br/>telefonu; scénáře<br/>nechte beze změny")
     F --> H("Přepište Voiceover<br/>a Subtitles scén<br/>3 až 5 podle nahrávek")
@@ -35,7 +35,7 @@ flowchart TD
 2. Ukázkové složky vytvořte skriptem, nikdy z vlastních souborů.
 3. Otevřete ukázkové složky v Antigravity a zapněte Remote Control.
 4. Otevřete Chrome v emulovaném zobrazení iPhonu 14 a přihlaste se ke Googlu.
-5. Zvolte cestu: nahrajte skutečnou aplikaci, nebo postavte napodobený chat telefonu, když přihlášení selže nebo na kartu nejde ťuknout.
+5. Zvolte cestu: nahrajte skutečnou aplikaci, nebo postavte napodobený chat telefonu, když přihlášení selže, session Remote Control není dostupná nebo se neukáže karta, na kterou jde ťuknout.
 6. Nahrajte každou ukázku ťuknutími, pokaždé s čerstvými ukázkovými soubory.
 7. Přepište scény s ukázkami, aby hlas říkal jen to, co nahrávky ukazují.
 8. Převeďte scénář na řeč a časování titulků po slovech.
