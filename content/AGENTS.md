@@ -16,10 +16,13 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 
 ## Research
 
-- Fetch the latest version of each skill, tool, and doc a guide covers, for a new guide and for each update; never write from memory.
-- Read each project's recent discussions, issues, and release notes for tips and known problems.
-- Mark each tip from a discussion or issue as a community tip; where it disagrees with the official docs, follow the docs.
-- Give each source in `## Sources` the version, tag, or commit you used, and the date you checked it.
+- Fetch the latest version of each skill, tool, and doc a guide covers; do it for each new guide and each fact change.
+- Never write a guide from memory; where the latest version differs from the page, update the page.
+- Read each project's discussions, issues, and release notes from the last 90 days for tips and known problems, where it has them.
+- Start each tip from a discussion or issue with "Community tip:" and link its thread; never use an alert for it.
+- Follow the official docs over a community tip, unless an issue or release note confirms the docs are wrong; then link both.
+- In a new or updated guide, give each source in `## Sources` its version, tag, or commit, and the date you checked it.
+- Give only the date for a source that has no version.
 
 ## Markdown
 
@@ -76,7 +79,7 @@ sidebar:
 - Follow one main version when a topic has several; put the other versions' differences in one section.
 - Show a process once: a diagram, then one short line per step.
 - Put a glossary, if any, just before `## Sources`; still explain each term where it first appears.
-- End with a `## Sources` list that links every source the page relies on.
+- End with a `## Sources` list that links every source the page relies on, as "Research" describes.
 
 ## Tables, diagrams, and emoji
 
