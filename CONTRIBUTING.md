@@ -6,6 +6,8 @@ Repository: [arinhubcom/arinhub](https://github.com/arinhubcom/arinhub).
 
 Target branch: `main`.
 
+Czech version: [`CONTRIBUTING.cs.md`](CONTRIBUTING.cs.md).
+
 ## You need an AI agent
 
 You can't bring a change into `main` without an AI coding agent, such as Claude Code.
