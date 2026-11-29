@@ -1,10 +1,10 @@
 # Dummy workspace and demo capture
 
-Part of the production prompt in [prompt.md](prompt.md).
+Part of the production prompt in [_prompt.md](_prompt.md).
 
 ## 2. DUMMY WORKSPACE & MOBILE DEMO CAPTURE (`agent-browser`)
 
-Use `agent-browser` 0.45.0 or newer (`agent-browser --version`; each dot-separated part compares as an integer, so 0.6.0 is older than 0.45.0; 0.6.0 records WebM only and has no `--fps` or `--cursor`). On an older version run `npm i -g agent-browser@latest` and check again. Read `agent-browser skills get core` first. Record `60 fps` H.264 clips `demos/demo1.mp4`, `demos/demo2.mp4`, `demos/demo3.mp4` of the Antigravity Remote Control web app running `/grill-me` on the dummy workspace. Use the Fallback Rule only when steps 1–2 are done and step 3 cannot be finished: no person is there to sign in, Google blocks the sign-in, or no signed-in Remote Control session is reachable. Generate the voiceover (section 3 in [audio-and-script.md](audio-and-script.md)) before trimming the clips, because each clip is fitted to its scene's measured length.
+Use `agent-browser` 0.45.0 or newer (`agent-browser --version`; each dot-separated part compares as an integer, so 0.6.0 is older than 0.45.0; 0.6.0 records WebM only and has no `--fps` or `--cursor`). On an older version run `npm i -g agent-browser@latest` and check again. Read `agent-browser skills get core` first. Record `60 fps` H.264 clips `demos/demo1.mp4`, `demos/demo2.mp4`, `demos/demo3.mp4` of the Antigravity Remote Control web app running `/grill-me` on the dummy workspace. Use the Fallback Rule only when steps 1–2 are done and step 3 cannot be finished: no person is there to sign in, Google blocks the sign-in, or no signed-in Remote Control session is reachable. Generate the voiceover (section 3 in [_audio-and-script.md](_audio-and-script.md)) before trimming the clips, because each clip is fitted to its scene's measured length.
 
 ### Step-by-Step Capture Workflow:
 
@@ -23,7 +23,7 @@ Use `agent-browser` 0.45.0 or newer (`agent-browser --version`; each dot-separat
      - `rozpocet_koupelna.xlsx`: bathroom budget with no reserve row.
      - `terminy_remeslnici.txt`: tradespeople list with the dates missing for two of them.
      - `smlouva_podlahy.pdf`: flooring contract with a fixed date and price.
-2. **Prepare Antigravity:** Use Antigravity 2.26.0 or newer, open `demo_workspace/` as the workspace, and turn on Remote Control (section 0 in [facts-and-specs.md](facts-and-specs.md)). Do not install the `skills.sh` skill there; the built-in command is the one to show.
+2. **Prepare Antigravity:** Use Antigravity 2.26.0 or newer, open `demo_workspace/` as the workspace, and turn on Remote Control (section 0 in [_facts-and-specs.md](_facts-and-specs.md)). Do not install the `skills.sh` skill there; the built-in command is the one to show.
 3. **Open a Sharp, Signed-In Browser:** A 390×844 capture at scale 1 is too soft for a 1080×1920 frame, `--auto-connect` cannot add launch flags to a running Chrome, and Google may block sign-in in a browser that automation launched. Start your own Chrome with a real device scale, a debugging port, and a profile outside the repository; sign in to Google there by hand; then attach `agent-browser` to it and pass `--cdp 9222` on every command. The Czech and English prompts share this port and profile, so run their captures one after another, never in parallel:
    ```bash
    # google-chrome is the Linux name; on macOS run "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", on Windows chrome.exe, with the same flags.

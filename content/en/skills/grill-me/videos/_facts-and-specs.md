@@ -1,6 +1,6 @@
 # Facts and video specs
 
-Part of the production prompt in [prompt.md](prompt.md).
+Part of the production prompt in [_prompt.md](_prompt.md).
 
 ## 0. FACTS THIS PROMPT RELIES ON (verified 2026-11-29)
 

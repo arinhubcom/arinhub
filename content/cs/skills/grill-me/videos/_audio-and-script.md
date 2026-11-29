@@ -1,6 +1,6 @@
 # Audio, subtitles and script
 
-Part of the production prompt in [prompt.md](prompt.md).
+Part of the production prompt in [_prompt.md](_prompt.md).
 
 ## 3. DUAL-TEXT AUDIO & SUBTITLE SYNC (`edge-tts`)
 
