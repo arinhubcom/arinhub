@@ -8,7 +8,7 @@ video:
   schema: 1
   id: grill-me-antigravity
   language: en
-  output: grill-me-short.mp4
+  output: grill-me-short-en.mp4
   audience: "Everyday computer users (freelancers, families, office workers) who manage folders of documents, receipts, PDFs, and photos. Use zero developer jargon."
   goal: "Introduce the /grill-me command. Keep 100% of the story on /grill-me: say it is built into Antigravity and that other AI tools get it free through skills.sh. Never explain Remote Control."
   format:

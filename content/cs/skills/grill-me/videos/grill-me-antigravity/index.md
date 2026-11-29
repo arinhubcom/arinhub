@@ -8,7 +8,7 @@ video:
   schema: 1
   id: grill-me-antigravity
   language: cs
-  output: grill-me-short.mp4
+  output: grill-me-short-cs.mp4
   audience: "Běžní uživatelé počítače (živnostníci, rodiny, kancelářští pracovníci), kteří spravují složky s doklady, účtenkami, PDF a fotkami. Žádný vývojářský žargon."
   goal: "Představit příkaz /grill-me. Celý příběh se drží /grill-me: řekne, že je vestavěný v Antigravity a že jiné AI nástroje ho dostanou zdarma přes skills.sh. Nikdy nevysvětlovat Remote Control."
   format:
