@@ -25,7 +25,7 @@ flowchart TD
     C --> D{"Do the checks pass?"}
     D -- no --> C
     D -- yes --> E{"Are all open<br/>questions settled?"}
-    E -- no --> F("You decide the<br/>open questions")
+    E -- no --> F("An advisor agent settles them;<br/>you decide what it<br/>leaves open")
     F --> C
     E -- yes --> P("Agent runs simplify and<br/>checks the rules")
     P --> Q("Agent runs code review,<br/>plus security review<br/>if needed, and fixes")
@@ -48,7 +48,7 @@ flowchart TD
 1. You describe the change to the agent.
 2. The agent makes a branch from the latest `origin/main`.
 3. The agent makes the change and runs the checks until they pass.
-4. You settle every open question before the pull request opens.
+4. An advisor agent settles each open question; you decide only what it leaves open, before the pull request opens.
 5. The agent runs `simplify` and checks the diff against the rules.
 6. The agent runs a code review, plus a security review when needed, and fixes each finding.
 7. The agent reviews its fixes once. An advisor agent decides each finding of that re-review.

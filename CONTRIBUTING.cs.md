@@ -25,7 +25,7 @@ flowchart TD
     C --> D{"Projdou kontroly?"}
     D -- ne --> C
     D -- ano --> E{"Jsou všechny otevřené<br/>otázky vyřešené?"}
-    E -- ne --> F("Rozhodnete<br/>otevřené otázky")
+    E -- ne --> F("Advisor agent je vyřeší,<br/>zbytek rozhodnete vy")
     F --> C
     E -- ano --> P("Agent spustí simplify<br/>a kontrolu pravidel")
     P --> Q("Agent spustí code review,<br/>podle potřeby i security<br/>review, a opraví nálezy")
@@ -48,7 +48,7 @@ flowchart TD
 1. Popíšete změnu agentovi.
 2. Agent vytvoří větev z aktuálního `origin/main`.
 3. Agent provede změnu a spouští kontroly, dokud neprojdou.
-4. Všechny otevřené otázky vyřešíte, než se pull request otevře.
+4. Otevřené otázky nejdřív vyřeší advisor agent; vy rozhodnete jen to, co nechá otevřené, než se pull request otevře.
 5. Agent spustí `simplify` a zkontroluje diff proti pravidlům.
 6. Agent spustí code review, podle potřeby i security review, a opraví každý nález.
 7. Agent jednou zkontroluje své opravy. Každý nález z této kontroly rozhodne advisor agent.

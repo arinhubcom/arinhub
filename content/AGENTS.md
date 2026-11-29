@@ -14,6 +14,16 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 - Keep facts true: check each claim in its official source and link that source.
 - Leave out a claim you cannot check, or mark it as unverified.
 
+## Research
+
+- Fetch the latest version of each skill, tool, and doc a guide covers; do it for each new guide and each fact change.
+- Never write a guide from memory; where the latest version differs from the page, update the page.
+- Read each project's discussions, issues, and release notes from the last 90 days for tips and known problems, where it has them.
+- Start each tip from a discussion or issue with "Community tip:" and link its thread; never use an alert for it.
+- Follow the official docs over a community tip, unless a release note, merged fix, or maintainer reply shows the docs are wrong; then link both.
+- Give each source in `## Sources` its version, tag, or commit, and the date you checked it; do this for each new guide and fact change.
+- Give only the date for a source that has no version.
+
 ## Markdown
 
 - Write Markdown that follows GitHub's [basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
@@ -59,6 +69,7 @@ sidebar:
 
 ## Page structure
 
+- Model each new guide's structure and depth on the [grill-me guide](en/skills/grill-me/index.md).
 - Start the body with a paragraph, never a `#` heading; Starlight already renders `title` as the top heading.
 - Use `##` and `###` headings only; Starlight's default table of contents lists those two levels.
 - Open with a perex: a short first paragraph that says what the page covers and why it matters; never label it.
@@ -68,7 +79,7 @@ sidebar:
 - Follow one main version when a topic has several; put the other versions' differences in one section.
 - Show a process once: a diagram, then one short line per step.
 - Put a glossary, if any, just before `## Sources`; still explain each term where it first appears.
-- End with a `## Sources` list that links every source the page relies on.
+- End with a `## Sources` list that links every source the page relies on, as "Research" describes.
 
 ## Tables, diagrams, and emoji
 
