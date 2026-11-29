@@ -14,4 +14,10 @@
 /content/*/skills/*/videos/*/*.srt
 /content/*/skills/*/videos/*/*.vtt
 /content/*/skills/*/videos/*/*.png
+
+# Files the ahc-video-producer-skill skill generates from a video description (videos/*/index.md).
+/content/*/skills/*/videos/*/build/
+/content/*/skills/*/videos/*/hyperframes/media/*
+!/content/*/skills/*/videos/*/hyperframes/media/LICENSES.md
+/content/*/skills/*/videos/*/hyperframes/renders/
 .vale/styles/config/grammars/

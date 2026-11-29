@@ -26,6 +26,15 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 - Put a page that has its own files in a folder, as `index.md`, such as `skills/grill-me/index.md`.
 - Keep files that are not pages, such as video prompts, in a named folder under `videos/`, such as `videos/grill-me-antigravity/`; start each name with `_`.
 - Know that Starlight skips files whose names start with `_`, and Vale skips them in `videos/`; link between them with relative paths.
+
+## Video descriptions
+
+- Describe each video in one `index.md` in its folder under `videos/`, such as `videos/grill-me-antigravity/index.md`.
+- Write it as input for the `ahc-video-producer-skill` skill in the private `arinhubcom/arinhub-content-skills` repository.
+- Follow that skill's description format for the `video` front matter field and the body headings.
+- Set `draft: true`, so Starlight leaves the page out of production builds.
+- Give it `title`, `description`, `tags`, and `lastUpdated`; skip `sidebar`.
+- Skip the page structure, examples, and readability rules below for it; Vale skips these pages too.
 - Write pages as `.md`, never `.mdx`; GitHub does not render MDX components.
 - Store a page's images in an `images/` folder beside the page.
 - Link each image with a relative path, such as `![A chart of rounds](images/rounds.png)`; GitHub and Starlight both resolve it.
@@ -33,7 +42,7 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 
 ## Front matter
 
-- Use only the fields in the [Starlight frontmatter reference](https://starlight.astro.build/reference/frontmatter/), plus the custom field `tags`.
+- Use only the fields in the [Starlight frontmatter reference](https://starlight.astro.build/reference/frontmatter/), plus the custom field `tags`, and `video` on a video description.
 - Give every page a `title`.
 - Write `description` as one or two plain sentences.
 - Add `sidebar.label` as a short form of the title: an emoji, the page type, a colon, and a short name.
