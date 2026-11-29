@@ -65,6 +65,7 @@ sidebar:
 
 ## Page structure
 
+- Model each new guide on the [grill-me guide](en/skills/grill-me/index.md): follow its structure and depth, not its content.
 - Start the body with a paragraph, never a `#` heading; Starlight already renders `title` as the top heading.
 - Use `##` and `###` headings only; Starlight's default table of contents lists those two levels.
 - Open with a perex: a short first paragraph that says what the page covers and why it matters; never label it.
