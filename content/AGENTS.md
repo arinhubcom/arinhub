@@ -24,7 +24,7 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 
 - Name each page folder or file in lowercase with hyphens, such as `grill-me/`; Starlight builds the page's URL from it.
 - Put a page that has its own files in a folder, as `index.md`, such as `skills/grill-me/index.md`.
-- Keep files that are not pages, such as video prompts, in a `videos/` folder beside `index.md`; start each name with `_`.
+- Keep files that are not pages, such as video prompts, in a named folder under `videos/`, such as `videos/grill-me-antigravity/`; start each name with `_`.
 - Know that Starlight skips files whose names start with `_`, and Vale skips them in `videos/`; link between them with relative paths.
 - Write pages as `.md`, never `.mdx`; GitHub does not render MDX components.
 - Store a page's images in an `images/` folder beside the page.
