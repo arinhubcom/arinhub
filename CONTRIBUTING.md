@@ -71,7 +71,7 @@ flowchart TD
 The agent runs these checks before it opens a pull request:
 
 - Pages under `content/` follow [`content/AGENTS.md`](content/AGENTS.md).
-- Vale passes on the root Markdown files and on `content/`.
+- Vale passes on the Markdown files in the root, in `.github/`, and in `content/`.
 - Each new fact links its official source.
 - `simplify`, a code review, and one review of the fixes run as [`AGENTS.md`](AGENTS.md) describes.
 

@@ -69,17 +69,18 @@ Use only these labels, in this order. Drop the empty ones:
 <!--
 Merge gates. Tick an item only with its evidence. Tick a gate that does not apply as `not applicable: <reason>`.
 With no linked issue, gates 1 and 3 do not apply.
-When all four are ticked, the person who merges acts on each declined thread. Then they merge.
 -->
 
 - [ ] Issue checklist fully met
-  - Check: each linked issue's `## Checklist`. It passes when each item is ticked or moved to an issue.
+  - Check: each linked issue's `## Checklist`. It passes when each item is ticked or moved to a follow-up issue.
 - [ ] Copilot review resolved
-  - Check: the Copilot threads. It passes when each has a reply and fixed ones are resolved. It does not apply when no review came.
+  - Check: the Copilot threads. It passes when Copilot posted its latest review, each thread has a reply, and fixed threads are resolved. After a handover with no review, the person decides.
 - [ ] Test scenario walked by local agent, all pass
   - Check: each linked issue's Test scenario. It does not apply when the issue has none.
 - [ ] Human review approved or not needed
-  - Check: the human reviews. It passes when each thread has a reply, or nobody reviewed it.
+  - Check: the human reviews. It passes when no reviewer still requests changes and each thread has a reply.
+
+Once all four are ticked, the person who merges acts on each declined thread. Then they merge.
 
 ## GH
 
