@@ -20,8 +20,8 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 - Never write a guide from memory; where the latest version differs from the page, update the page.
 - Read each project's discussions, issues, and release notes from the last 90 days for tips and known problems, where it has them.
 - Start each tip from a discussion or issue with "Community tip:" and link its thread; never use an alert for it.
-- Follow the official docs over a community tip, unless an issue or release note confirms the docs are wrong; then link both.
-- In a new or updated guide, give each source in `## Sources` its version, tag, or commit, and the date you checked it.
+- Follow the official docs over a community tip, unless a release note, merged fix, or maintainer reply shows the docs are wrong; then link both.
+- Give each source in `## Sources` its version, tag, or commit, and the date you checked it; do this for each new guide and fact change.
 - Give only the date for a source that has no version.
 
 ## Markdown

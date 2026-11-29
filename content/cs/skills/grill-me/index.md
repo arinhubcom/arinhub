@@ -307,8 +307,8 @@ V aplikaci vyberte odpověď nebo napište vlastní a pak zvolte **Submit** (ode
 
 ## Zdroje
 
-- Dokumentace Google Antigravity: [příkaz `/grill-me`](https://antigravity.google/docs/commands/grill-me/)
-- AI Hero: [skill `grill-me`](https://www.aihero.dev/skills-grill-me)
-- Matt Pocock: [`mattpocock/skills` na GitHubu](https://github.com/mattpocock/skills), včetně [`grill-me/SKILL.md`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md) a [`grilling/SKILL.md`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md), kterému předává práci
-- Dokumentace Claude Code: [přehled](https://code.claude.com/docs/en/overview), [paměť `CLAUDE.md`](https://code.claude.com/docs/en/memory), [skilly](https://code.claude.com/docs/en/skills) a [pluginy](https://code.claude.com/docs/en/plugins)
-- Dokumentace npm: [`npx`](https://docs.npmjs.com/cli/commands/npx)
+- Dokumentace Google Antigravity: [příkaz `/grill-me`](https://antigravity.google/docs/commands/grill-me/), ověřeno 2026-11-28
+- AI Hero: [skill `grill-me`](https://www.aihero.dev/skills-grill-me), ověřeno 2026-11-28
+- Matt Pocock: [`mattpocock/skills` na GitHubu](https://github.com/mattpocock/skills), včetně [`grill-me/SKILL.md`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md) v commitu `fcf0071` a [`grilling/SKILL.md`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md) v commitu `7739eae`, kterému předává práci; ověřeno 2026-11-28
+- Dokumentace Claude Code: [přehled](https://code.claude.com/docs/en/overview), [paměť `CLAUDE.md`](https://code.claude.com/docs/en/memory), [skilly](https://code.claude.com/docs/en/skills) a [pluginy](https://code.claude.com/docs/en/plugins), ověřeno 2026-11-28
+- Dokumentace npm: [`npx`](https://docs.npmjs.com/cli/commands/npx), ověřeno 2026-11-28
