@@ -27,7 +27,13 @@ flowchart TD
     D -- ano --> E{"Jsou všechny otevřené<br/>otázky vyřešené?"}
     E -- ne --> F("Rozhodnete<br/>otevřené otázky")
     F --> C
-    E -- ano --> G("Agent otevře pull request<br/>připravený k review")
+    E -- ano --> P("Agent spustí simplify<br/>a kontrolu pravidel")
+    P --> Q("Agent spustí code review,<br/>podle potřeby i security<br/>review, a opraví nálezy")
+    Q --> R("Agent jednou zkontroluje<br/>své opravy")
+    R --> S{"Najde druhá kontrola<br/>něco?"}
+    S -- ano --> T("Advisor agent rozhodne,<br/>agent to provede")
+    T --> G("Agent otevře pull request<br/>připravený k review")
+    S -- ne --> G
     G --> H("Ruleset požádá Copilota<br/>o jedno review")
     H --> I{"Nechá Copilot<br/>komentáře?"}
     I -- ano --> J("Agent komentář opraví<br/>nebo zdůvodní odmítnutí,<br/>odpoví a opravená<br/>vlákna uzavře")
@@ -43,12 +49,15 @@ flowchart TD
 2. Agent vytvoří větev z aktuálního `origin/main`.
 3. Agent provede změnu a spouští kontroly, dokud neprojdou.
 4. Všechny otevřené otázky vyřešíte, než se pull request otevře.
-5. Agent otevře pull request připravený k review.
-6. Ruleset `main` požádá Copilota o jedno review.
-7. Agent odpoví na každý komentář od Copilota: opraví ho, nebo zdůvodní, proč ho odmítá. Opravená vlákna uzavře.
-8. Agent požádá o nové review po každém pushi, který jde nad rámec návrhů od Copilota.
-9. Uzavřete vlákna, která agent odmítl.
-10. Sloučíte pull request do `main`.
+5. Agent spustí `simplify` a zkontroluje diff proti pravidlům.
+6. Agent spustí code review, podle potřeby i security review, a opraví každý nález.
+7. Agent jednou zkontroluje své opravy. Každý nález z této kontroly rozhodne advisor agent.
+8. Agent otevře pull request připravený k review.
+9. Ruleset `main` požádá Copilota o jedno review.
+10. Agent odpoví na každý komentář od Copilota: opraví ho, nebo zdůvodní, proč ho odmítá. Opravená vlákna uzavře.
+11. Agent požádá o nové review po každém pushi, který jde nad rámec návrhů od Copilota.
+12. Uzavřete vlákna, která agent odmítl.
+13. Sloučíte pull request do `main`.
 
 ## Nastavení prostředí
 

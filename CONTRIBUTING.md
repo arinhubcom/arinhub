@@ -27,7 +27,13 @@ flowchart TD
     D -- yes --> E{"Are all open<br/>questions settled?"}
     E -- no --> F("You decide the<br/>open questions")
     F --> C
-    E -- yes --> G("Agent opens the pull request<br/>as ready for review")
+    E -- yes --> P("Agent runs simplify and<br/>checks the rules")
+    P --> Q("Agent runs code review,<br/>plus security review<br/>if needed, and fixes")
+    Q --> R("Agent reviews<br/>its fixes once")
+    R --> S{"Does the re-review<br/>find anything?"}
+    S -- yes --> T("An advisor agent decides;<br/>the agent applies it")
+    T --> G("Agent opens the pull request<br/>as ready for review")
+    S -- no --> G
     G --> H("The ruleset asks Copilot<br/>for one review")
     H --> I{"Does Copilot leave<br/>comments?"}
     I -- yes --> J("Agent fixes or declines<br/>each comment, replies,<br/>and resolves fixed threads")
@@ -43,12 +49,15 @@ flowchart TD
 2. The agent makes a branch from the latest `origin/main`.
 3. The agent makes the change and runs the checks until they pass.
 4. You settle every open question before the pull request opens.
-5. The agent opens the pull request as ready for review.
-6. The `main` ruleset asks Copilot for one review.
-7. The agent replies to each Copilot comment: it fixes it or says why it declines it. It resolves the threads it fixed.
-8. The agent asks for a new review after any push beyond Copilot's own suggestions.
-9. You resolve the threads the agent declined.
-10. You merge the pull request into `main`.
+5. The agent runs `simplify` and checks the diff against the rules.
+6. The agent runs a code review, plus a security review when needed, and fixes each finding.
+7. The agent reviews its fixes once. An advisor agent decides each finding of that re-review.
+8. The agent opens the pull request as ready for review.
+9. The `main` ruleset asks Copilot for one review.
+10. The agent replies to each Copilot comment: it fixes it or says why it declines it. It resolves the threads it fixed.
+11. The agent asks for a new review after any push beyond Copilot's own suggestions.
+12. You resolve the threads the agent declined.
+13. You merge the pull request into `main`.
 
 ## Development setup
 
