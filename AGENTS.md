@@ -10,6 +10,7 @@ The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull 
 - Keep each pull request to one change.
 - Leave the merge to a person; an AI agent never merges into `main`.
 - Merge only after the latest Copilot review is done, as "Resolve the Copilot review" defines it.
+- Let the person decide alone when a pull request was handed over because no Copilot review came.
 
 ## Before each commit and pull request
 
