@@ -18,7 +18,7 @@ A repository ruleset named `main` (ID `28331950`) guards the default branch. It 
 | `review_on_push` | `false` | Copilot does not review later pushes on its own |
 | `review_draft_pull_requests` | `false` | The automatic review skips draft pull requests |
 
-GitHub also turned on `require_extra_approval_for_unattributed_changes`, which is on by default and in public preview. When Copilot opens a pull request that isn't attributed to a person, the ruleset needs one more approval than configured. Here that means one approval from a person with write access, such as the maintainer.
+GitHub also turned on `require_extra_approval_for_unattributed_changes`, which is on by default and in public preview. When Copilot opens a pull request that isn't attributed to a person, the ruleset needs one more approval than configured. The setting has no effect when a ruleset needs zero approvals, so it changes nothing here.
 
 To see or change the ruleset:
 
