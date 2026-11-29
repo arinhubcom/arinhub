@@ -26,6 +26,10 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 - Put a page that has its own files in a folder, as `index.md`, such as `skills/grill-me/index.md`.
 - Keep files that are not pages, such as video prompts, in a named folder under `videos/`, such as `videos/grill-me-antigravity/`; start each name with `_`.
 - Know that Starlight skips files whose names start with `_`, and Vale skips them in `videos/`; link between them with relative paths.
+- Write pages as `.md`, never `.mdx`; GitHub does not render MDX components.
+- Store a page's images in an `images/` folder beside the page.
+- Link each image with a relative path, such as `![A chart of rounds](images/rounds.png)`; GitHub and Starlight both resolve it.
+- Give every image alt text that says what the image shows, not "image" or the filename.
 
 ## Video descriptions
 
@@ -35,10 +39,6 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 - Set `draft: true`, so Starlight leaves the page out of production builds.
 - Give it `title`, `description`, `tags`, and `lastUpdated`; skip `sidebar`.
 - Skip the page structure, examples, and readability rules below for it; Vale skips these pages too.
-- Write pages as `.md`, never `.mdx`; GitHub does not render MDX components.
-- Store a page's images in an `images/` folder beside the page.
-- Link each image with a relative path, such as `![A chart of rounds](images/rounds.png)`; GitHub and Starlight both resolve it.
-- Give every image alt text that says what the image shows, not "image" or the filename.
 
 ## Front matter
 

@@ -83,7 +83,7 @@ video:
     - id: 3
       folder: Apartment_Renovation
       prompt: "/grill-me turn the Apartment_Renovation folder into a budget and schedule overview"
-      cards: 2
+      cards: 3
   workspace:
     - path: Receipts_2026/electricity_invoice.pdf
       lines: ["INVOICE 2026-0142", "Example Power Co.", "Electricity, January 2026", "Total due: USD 84.20", "Due date: 2026-02-15"]
@@ -131,7 +131,7 @@ video:
       lines: ["FLOORING CONTRACT", "Example Floors Ltd.", "Oak flooring, 46 m2, living room and hall", "Start date: 2026-05-04", "Fixed price: USD 3,980.00"]
 ---
 
-This page describes one YouTube Short in English. The `ahc-video-producer-skill` skill reads it and builds the whole video: it records three demos, writes the voice, and renders the file. The front matter holds every value a script needs; the body holds the facts, the six scenes, and the notes for the recording.
+This page describes one YouTube Short in English. The `ahc-video-producer-skill` skill reads it and builds the whole video: it records three demos, writes the voice, and renders the file. The front matter holds every value a script needs; the body holds the facts, the six scenes, and the notes for the recording. The Czech version of this video is described in `content/cs/skills/grill-me/videos/grill-me-antigravity/`.
 
 ## Facts
 
@@ -149,7 +149,9 @@ These facts were checked on 2026-11-29. Never let the video claim more than they
 
 ## Scenes
 
-Scene times come from a test run of these draft scripts with `edge-tts` 7.3.1, `en-US-AndrewNeural`, `+0%`: voiceover 84.0 s, plus 5 × 0.3 s pauses and the 2.5 s summary card, 88.0 s in all. Scenes 3 to 5 are drafts: rewrite them from the recorded clips before you generate the voice.
+The look is a sleek, approachable dark mode with a warm, subtle glow around `/grill-me`.
+
+Scene times come from a test run of these draft scripts with `edge-tts` 7.3.1, `en-US-AndrewNeural`, `+0%`: voiceover 84.0 s, plus 5 × 0.3 s pauses and the 2.5 s summary card, 88.0 s in all. At `+5%` the total drops below 85 s, so keep `+0%`. Scenes 3 to 5 are drafts: rewrite them from the recorded clips before you generate the voice.
 
 ### Scene 1: The hook
 
