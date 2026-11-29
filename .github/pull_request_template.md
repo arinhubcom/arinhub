@@ -1,7 +1,7 @@
 <!--
 Follow AGENTS.md for the title and the body.
-Never retell the diff line by line. Keep the body a one-pager; when a filled template is longer, split the pull request.
-Delete an optional section you leave empty.
+Never retell the diff line by line. Split the pull request when it holds more than one change.
+Delete an optional section you leave empty. Delete each HTML comment once you fill its section.
 -->
 
 ## Summary
@@ -11,7 +11,7 @@ Exactly four bullets, from the reader's view:
 - **Symptom:** what readers or contributors could not do, or what was wrong.
 - **Cause:** why, in plain words.
 - **Fix:** what the pages or rules now do.
-- **Also:** side changes a reviewer should know about.
+- **Also:** side changes a reviewer should know about, or `None`.
 No file paths here.
 -->
 
@@ -24,20 +24,20 @@ No file paths here.
 
 <!--
 One `- **Topic:** what now happens` bullet per topic, never per file.
-A change that does not serve the Summary belongs in another pull request.
+Move a change that does not serve the Summary to another pull request.
 -->
 
 ## Watch out
 
 <!--
-Pitfalls the diff does not show, one `- **<file or area>:** <pitfall>` bullet each.
+Pitfalls the diff does not show. Write one `- **<file or area>:** <pitfall>` bullet each.
 Write `- Nothing beyond the diff.` when there is none.
 -->
 
 ## Reviews
 
 <!--
-One bullet per review that AGENTS.md asks for, in its order: what it found and what you changed.
+One bullet per review that AGENTS.md asks for, in its order. Say what it found and what you changed.
 - **simplify:**
 - **Rules check:** the diff against AGENTS.md and content/AGENTS.md.
 - **code-review:**
@@ -55,7 +55,7 @@ advisor verdicts, declined findings, alternatives rejected.
 ## Tests
 
 <!--
-Use only these labels, in this order, and drop the empty ones:
+Use only these labels, in this order. Drop the empty ones:
 - **Vale:** the command and its result.
 - **Mermaid:** each changed diagram renders.
 - **Links:** each new or changed link resolves.
@@ -67,33 +67,22 @@ Use only these labels, in this order, and drop the empty ones:
 ## Checklist
 
 <!--
-Merge gates. Tick an item only with its evidence; tick a gate that does not apply as `not applicable: <reason>`.
-When all four are ticked and no `- [ ]` item is open, a person can merge.
+Merge gates. Tick an item only with its evidence. Tick a gate that does not apply as `not applicable: <reason>`.
+With no linked issue, gates 1 and 3 do not apply.
+When all four are ticked, the person who merges acts on each declined thread. Then they merge.
 -->
 
 - [ ] Issue checklist fully met
-  - Check: each linked issue's `## Checklist`; passes when every item is ticked, or moved to a linked issue
+  - Check: each linked issue's `## Checklist`. It passes when each item is ticked or moved to an issue.
 - [ ] Copilot review resolved
-  - Check: this pull request's Copilot threads; passes when each has a reply, fixed ones are resolved and declined ones answered
+  - Check: the Copilot threads. It passes when each has a reply and fixed ones are resolved. It does not apply when no review came.
 - [ ] Test scenario walked by local agent, all pass
-  - Check: each linked issue's Test scenario; not applicable when the issue has none
+  - Check: each linked issue's Test scenario. It does not apply when the issue has none.
 - [ ] Human review approved or not needed
-  - Check: this pull request's human reviews; passes when approved with each thread answered
-
-## TODO
-
-<!--
-Optional. Work left on this pull request, one `- [ ] <outcome>` per item.
--->
+  - Check: the human reviews. It passes when each thread has a reply, or nobody reviewed it.
 
 ## GH
 
 <!--
 One bullet per issue: `- Closes #N`, `- Part of #N`, or `- No linked issue`.
--->
-
-## Open questions
-
-<!--
-Optional; always the last section.
 -->

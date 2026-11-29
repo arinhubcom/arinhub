@@ -15,7 +15,7 @@ The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull 
 ## Before each commit and pull request
 
 - Follow [`content/AGENTS.md`](content/AGENTS.md) for every change under `content/`, including its checks before each commit.
-- Run Vale on changed root Markdown files too: `mise x vale@3.29.0 -- vale sync` once, then `mise x vale@3.29.0 -- vale *.md`.
+- Run Vale on changed root Markdown files too: `mise x vale@3.29.0 -- vale sync` once, then `mise x vale@3.29.0 -- vale *.md .github/*.md`.
 - Check each new fact in its official source, and link that source.
 - Read your whole diff (`git diff origin/main...HEAD`) and fix what you find.
 - Keep secrets, email addresses, and local paths out of every file and the pull request text.
@@ -40,7 +40,7 @@ The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull 
 - Put the open questions in your reply and stop if you have no question tool; never open the pull request.
 - Finish the change first, so few pushes come after that review.
 - Open the pull request as ready for review; the ruleset's automatic Copilot review skips drafts.
-- Fill in each section of the [pull request template](.github/pull_request_template.md), so it says what changed, why, and how you checked it; delete an optional section you leave empty.
+- Fill in each section of the [pull request template](.github/pull_request_template.md), so it says what changed, why, and how you checked it.
 - Update the pull request text after each later push, so it still matches the change.
 - Wait for the Copilot review the `main` ruleset asks for; do not request one yourself meanwhile.
 - Check for it with `gh pr view <number> --json reviews`; its login starts with `copilot-pull-request-reviewer`.

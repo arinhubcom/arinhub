@@ -81,7 +81,7 @@ Nejdřív prohledejte existující issues. U chybné nebo nejasné stránky uve�
 
 ## Pull requesty
 
-Každý pull request ať obsahuje jen jednu změnu. Uveďte, co se změnilo, proč a jak se to ověřilo. Všechny otevřené otázky vyřešte před otevřením pull requestu, protože automatické review od Copilota proběhne jen jednou.
+Každý pull request ať obsahuje jen jednu změnu. Vyplňte [šablonu pull requestu](.github/pull_request_template.md): co se změnilo, proč a jak se to ověřilo. Všechny otevřené otázky vyřešte před otevřením pull requestu, protože automatické review od Copilota proběhne jen jednou.
 
 ## Nejen kód
 
