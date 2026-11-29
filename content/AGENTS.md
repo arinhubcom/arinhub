@@ -14,6 +14,12 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 - Keep facts true: check each claim in its official source and link that source.
 - Leave out a claim you cannot check, or mark it as unverified.
 
+## Research
+
+- Fetch the latest version of each skill, tool, and doc a new guide covers; never write it from memory or an old copy.
+- Read each project's recent discussions, issues, and release notes for tips and known problems.
+- Link each tip you use in `## Sources`, like any other source.
+
 ## Markdown
 
 - Write Markdown that follows GitHub's [basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
