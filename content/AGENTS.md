@@ -16,9 +16,10 @@ These rules apply to every page under `content/`. The pages are Markdown for an 
 
 ## Research
 
-- Fetch the latest version of each skill, tool, and doc a new guide covers; never write it from memory or an old copy.
+- Fetch the latest version of each skill, tool, and doc a guide covers, for a new guide and for each update; never write from memory.
 - Read each project's recent discussions, issues, and release notes for tips and known problems.
-- Link each tip you use in `## Sources`, like any other source.
+- Mark each tip from a discussion or issue as a community tip; where it disagrees with the official docs, follow the docs.
+- Give each source in `## Sources` the version, tag, or commit you used, and the date you checked it.
 
 ## Markdown
 
@@ -65,7 +66,7 @@ sidebar:
 
 ## Page structure
 
-- Model each new guide on the [grill-me guide](en/skills/grill-me/index.md): follow its structure and depth, not its content.
+- Model each new guide's structure and depth on the [grill-me guide](en/skills/grill-me/index.md).
 - Start the body with a paragraph, never a `#` heading; Starlight already renders `title` as the top heading.
 - Use `##` and `###` headings only; Starlight's default table of contents lists those two levels.
 - Open with a perex: a short first paragraph that says what the page covers and why it matters; never label it.
