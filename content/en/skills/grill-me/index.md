@@ -304,6 +304,6 @@ In the app, choose an answer or write your own, then **Submit** or **Skip**. Clo
 
 - Google Antigravity documentation: [`/grill-me` command](https://antigravity.google/docs/commands/grill-me/), checked 2026-11-28
 - AI Hero: [`grill-me` skill](https://www.aihero.dev/skills-grill-me), checked 2026-11-28
-- Matt Pocock: [`mattpocock/skills` on GitHub](https://github.com/mattpocock/skills), including [`grill-me/SKILL.md`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md) at commit `fcf0071` and the [`grilling/SKILL.md`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md) at commit `7739eae`, which it hands the work to; checked 2026-11-28
+- Matt Pocock: [`mattpocock/skills` on GitHub](https://github.com/mattpocock/skills), including [`grill-me/SKILL.md`](https://github.com/mattpocock/skills/blob/fcf0071560d32913c9d4f820e0d7ca467c881619/skills/productivity/grill-me/SKILL.md) at commit `fcf0071` and the [`grilling/SKILL.md`](https://github.com/mattpocock/skills/blob/7739eaed7f8f3915437a8def198a6d0d7206dbc7/skills/productivity/grilling/SKILL.md) at commit `7739eae`, which it hands the work to; checked 2026-11-28
 - Claude Code docs: [overview](https://code.claude.com/docs/en/overview), [`CLAUDE.md` memory](https://code.claude.com/docs/en/memory), [skills](https://code.claude.com/docs/en/skills), and [plugins](https://code.claude.com/docs/en/plugins), checked 2026-11-28
 - npm docs: [`npx`](https://docs.npmjs.com/cli/commands/npx), checked 2026-11-28
