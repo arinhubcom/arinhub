@@ -38,6 +38,7 @@ The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull 
 - Finish the change first, so few pushes come after that review.
 - Open the pull request as ready for review; the ruleset's automatic Copilot review skips drafts.
 - Say in the pull request what changed, why, and how you checked it.
+- Fill in each section of the [pull request template](.github/pull_request_template.md); delete an optional section you leave empty.
 - Update the pull request text after each later push, so it still matches the change.
 - Wait for the Copilot review the `main` ruleset asks for; do not request one yourself meanwhile.
 - Check for it with `gh pr view <number> --json reviews`; its login starts with `copilot-pull-request-reviewer`.
@@ -54,6 +55,7 @@ The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull 
 
 ## Sources
 
+- [Creating a pull request template for your repository](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/creating-a-pull-request-template-for-your-repository)
 - [GitHub Copilot code review](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review)
 - [Using GitHub Copilot code review](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-code-review)
 - [Configuring code review by GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review)
