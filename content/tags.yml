@@ -1,0 +1,11 @@
+# Allowed tags for pages under content/.
+# slug: the value pages use in their `tags` front matter.
+# name: the label readers see.
+- slug: antigravity
+  name: Antigravity
+- slug: interview
+  name: Interview
+- slug: matt
+  name: Matt Pocock
+- slug: skills
+  name: Skills
