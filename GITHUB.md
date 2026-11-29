@@ -18,7 +18,7 @@ A repository ruleset named `main` (ID `28331950`) guards the default branch. It 
 | `review_on_push` | `false` | Copilot does not review later pushes on its own |
 | `review_draft_pull_requests` | `false` | The automatic review skips draft pull requests |
 
-GitHub also added `require_extra_approval_for_unattributed_changes: true` to the `pull_request` rule on its own. Its effect on this repository is not yet checked.
+GitHub also added `require_extra_approval_for_unattributed_changes: true` to the `pull_request` rule on its own. GitHub's docs don't describe it yet. Reports from other repositories say it asks for one more approval when a pull request holds a commit that GitHub can't link to a GitHub account. This repository has one maintainer and no bypass, so such a pull request couldn't merge. Every commit in pull requests #3 and #4 is linked to an account, and pull request #4 shows as ready to merge. `AGENTS.md` asks agents to commit under a linked identity.
 
 To see or change the ruleset:
 
@@ -47,7 +47,7 @@ What GitHub does not enforce:
 What we saw on pull requests #3 and #4:
 
 - The review came about 3 to 4 minutes after the pull request opened.
-- `gh pr view <number> --json reviewRequests` stayed empty both before and after the review came, so it does not show whether Copilot was asked.
+- `gh pr view <number> --json reviewRequests` was empty on pull request #4 one minute after it opened, and stayed empty after each request. It does not show whether Copilot was asked.
 
 ## Sources
 
@@ -55,3 +55,5 @@ What we saw on pull requests #3 and #4:
 - [GitHub Copilot code review](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review)
 - [Using GitHub Copilot code review](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-code-review)
 - [Configuring code review by GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review)
+- [Report: `require_extra_approval_for_unattributed_changes` isn't in the API description](https://github.com/alchemy-run/alchemy/issues/2395)
+- [Report: a single-maintainer repository turns off the extra approval](https://github.com/epicfail/dev-methodology/pull/3)

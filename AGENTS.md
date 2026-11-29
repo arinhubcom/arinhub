@@ -19,6 +19,7 @@ The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull 
 - Check each new fact in its official source, and link that source.
 - Read your whole diff (`git diff origin/main...HEAD`) and fix what you find.
 - Keep secrets, email addresses, and local paths out of every file and the pull request text.
+- Commit under a Git identity whose email is linked to a GitHub account, so the ruleset needs no extra approval.
 - Write each commit message and the pull request title as a [Conventional Commit](https://www.conventionalcommits.org/), such as `docs: add the grill-me guide`.
 
 ## Review before you open the pull request
@@ -38,6 +39,7 @@ The `main` ruleset enforces some of them. It blocks direct pushes, needs a pull 
 - Finish the change first, so few pushes come after that review.
 - Open the pull request as ready for review; the ruleset's Copilot review skips drafts.
 - Say in the pull request what changed, why, and how you checked it.
+- Update the pull request text after each later push, so it still matches the change.
 - Wait for the Copilot review the `main` ruleset asks for; do not request one yourself meanwhile.
 - Check for it with `gh pr view <number> --json reviews`; its login starts with `copilot-pull-request-reviewer`.
 - Request a Copilot review only if none comes within 10 minutes of the pull request going ready: `gh pr edit <number> --add-reviewer @copilot`.
