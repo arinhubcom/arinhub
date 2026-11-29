@@ -1,3 +1,16 @@
 # Vale packages downloaded by `vale sync`
 .vale/styles/*
 !.vale/styles/config/
+
+# Files the video production prompts (content/*/skills/*/videos/*/_prompt.md) generate; never commit them.
+/content/*/skills/*/videos/*/demo_workspace/
+/content/*/skills/*/videos/*/demos/
+/content/*/skills/*/videos/*/keyframes/
+/content/*/skills/*/videos/*/sfx/*
+!/content/*/skills/*/videos/*/sfx/LICENSES.md
+/content/*/skills/*/videos/*/*.mp3
+/content/*/skills/*/videos/*/*.wav
+/content/*/skills/*/videos/*/*.mp4
+/content/*/skills/*/videos/*/*.srt
+/content/*/skills/*/videos/*/*.vtt
+/content/*/skills/*/videos/*/*.png

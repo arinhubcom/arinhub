@@ -32,7 +32,7 @@ Scene times below come from a test run of these draft scripts with `edge-tts` 7.
 
 - Rewrite `Voiceover` and `Subtitles` of scenes 3–5 so each claim matches the clip and its `demos/demoN.notes.md`: what the agent found, what it asked, what it recommended, and what it created.
 - Never claim a question, recommendation, or result that no kept frame shows. When a draft claim is wrong (for example, the agent recommends deleting the installer), change the sentence, never the clip.
-- Keep each rewritten scene within about ±15 % of its draft's word count, so the total stays within 85–105 s.
+- Keep scenes 3–5 close to their draft length. After TTS, measure the total again; when it falls outside 85–105 s, rewrite scenes 3–5 longer or shorter, with facts from the clips only.
 - Keep the token map of section 3 as the only difference between `Voiceover` and `Subtitles`.
 - Update the typed prompt and the card examples in the scene's **Visuals** to what the clip shows.
 - Keep the draft scripts unchanged when the Fallback Rule applies.
