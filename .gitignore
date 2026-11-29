@@ -2,6 +2,3 @@
 .vale/styles/*
 !.vale/styles/config/
 .vale/styles/config/grammars/
-
-# Videos the ahc-video-producer-skill skill renders next to a description (videos/*.md); never commit them.
-/content/*/skills/*/videos/*.mp4
