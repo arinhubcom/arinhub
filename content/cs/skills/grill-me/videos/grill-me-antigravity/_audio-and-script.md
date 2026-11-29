@@ -28,12 +28,12 @@ Part of the production prompt in [_prompt.md](_prompt.md).
 
 Scene times below come from a test run of these draft scripts with `edge-tts` 7.3.1, `cs-CZ-AntoninNeural`, `+5%` (voiceover 90.0 s, plus 5 × 0.3 s pauses and the 2.5 s summary card = 94.0 s). Re-measure; never hard-code them.
 
-**Rewrite the demo scenes from the capture before TTS.** Scenes 3–5 are drafts: the real agent picks its own questions, wording, and recommendations. Before you generate any audio:
+**Rewrite the demo scenes from the capture before TTS.** Scenes 3–5 are drafts: the real agent picks its own questions, wording, and recommendations.
 
 - Rewrite `Voiceover` and `Subtitles` of scenes 3–5 so each claim matches the clip and its `demos/demoN.notes.md`: what the agent found, what it asked, what it recommended, and what it created.
 - Never claim a question, recommendation, or result that no kept frame shows. When a draft claim is wrong (for example, the agent recommends deleting the installer), change the sentence, never the clip.
 - Keep each rewritten scene within about ±15 % of its draft's word count, so the total stays within 85–105 s.
-- Keep the token map: `gril mí` and `skils tečka es há` in `Voiceover`, `/grill-me` and `skills.sh` in `Subtitles`, and no other difference between the two.
+- Keep the token map of section 3 as the only difference between `Voiceover` and `Subtitles`.
 - Write the rewritten Czech text with full diacritics, and keep the draft's voice: the narrator speaks in the first person and addresses the viewer informally (tykání).
 - Update the typed prompt and the card examples in the scene's **Visuals** to what the clip shows.
 - Keep the draft scripts unchanged when the Fallback Rule applies.

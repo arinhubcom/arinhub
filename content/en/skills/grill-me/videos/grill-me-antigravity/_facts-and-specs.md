@@ -11,7 +11,7 @@ Part of the production prompt in [_prompt.md](_prompt.md).
   - When no open question remains, the agent continues with the task using the answers.
 - For other AI tools, the same idea ships as the free (MIT) `grill-me` skill in [`mattpocock/skills`](https://github.com/mattpocock/skills), installed through `skills.sh`: `npx skills add mattpocock/skills --skill grill-me grilling` (its `grill-me` only calls `grilling`, and `--skill` takes a list of names, so this one command installs both). It behaves differently (a numbered round of questions, answered by typing), so never show it in the Antigravity demos.
 - Antigravity Remote Control: enable it in the desktop app (Settings > Application > Enable Remote Control) or run `agy --remote-control` in the workspace, then open `https://antigravity.google.com` signed in with the same Google Account ([docs](https://antigravity.google/docs/remote-control)).
-- Not verified: whether the Remote Control web app on a phone shows the `/grill-me` question card exactly as the desktop App does. Check it in the first capture, in the mobile view that `set device "iPhone 14"` gives ([_capture.md](_capture.md)); if it differs, show what the phone really shows. If it shows no card, or a tap cannot answer it, use the Fallback Rule.
+- Not verified: whether the Remote Control web app on a phone shows the `/grill-me` question card exactly as the desktop App does. Check it in the first capture, in the mobile view that `set device "iPhone 14"` gives ([_capture.md](_capture.md)); if it differs, show what the phone really shows. If it shows no card that a tap can answer, the Fallback Rule there applies.
 
 ---
 
