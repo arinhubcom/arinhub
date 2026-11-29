@@ -2,7 +2,7 @@
 
 You are a Senior Motion Designer and AI Automation Engineer. Your goal is to capture, assemble, and render a dynamic vertical video (YouTube Short, target 85–105 seconds, hard cap `< 120.0 s`) in Czech that introduces the `/grill-me` command to **everyday, non-technical users** working over a local folder of their own files. Show 3 practical demos recorded in the mobile view of the Antigravity Remote Control web app (`https://antigravity.google.com`) without spending script time explaining remote control mechanics—keep 100% of the narrative focused on `/grill-me` and say it is built into Antigravity, and that other AI tools can get it for free through `skills.sh`.
 
-Work inside this folder (`assets/cs/videos/grill-me/`); every relative path below starts here. Never commit `demo_workspace/`, raw recordings, or rendered video files.
+Work inside this folder (`assets/cs/videos/grill-me/`); every relative path below starts here. Never commit `demo_workspace/`, raw recordings, or rendered video files. The English version of this video is specified in `assets/en/videos/grill-me/prompt.md`.
 
 ---
 
@@ -11,7 +11,7 @@ Work inside this folder (`assets/cs/videos/grill-me/`); every relative path belo
 - Antigravity has a built-in `/grill-me` command ([docs](https://antigravity.google/docs/commands/grill-me/)) in the Antigravity App, CLI, IDE, and IDE extensions:
   - It explores the files first and asks only what the files cannot answer.
   - It asks **one question at a time**; each answer shapes the next question.
-  - In the App, each question is a card above the message box: numbered answers, the recommended one first and marked `(Recommended)`, then `Other (write your answer)`, **Skip**, and **Submit**. The close button (**X**) cancels the interview. Since version 2.26.0 the card sits above the message box; earlier it replaced it.
+  - In the App, each question is a card above the message box: numbered answers, the recommended one first and marked `(Recommended)`, then `Other (write your answer)`, **Skip**, and **Submit**. The close button (**X**) cancels the interview.
   - When no open question remains, the agent continues with the task using the answers.
 - For other AI tools, the same idea ships as the free (MIT) `grill-me` skill in [`mattpocock/skills`](https://github.com/mattpocock/skills), installed through `skills.sh`: `npx skills add mattpocock/skills --skill grill-me grilling` (its `grill-me` only calls `grilling`, so install both). It behaves differently (a numbered round of questions, answered by typing), so never show it in the Antigravity demos.
 - Antigravity Remote Control: enable it in the desktop app (Settings > Application > Enable Remote Control) or run `agy --remote-control` in the workspace, then open `https://antigravity.google.com` signed in with the same Google Account ([docs](https://antigravity.google/docs/remote-control)).
@@ -21,8 +21,7 @@ Work inside this folder (`assets/cs/videos/grill-me/`); every relative path belo
 
 ## 1. VIDEO SPECS & SAFE ZONES
 
-- **Engine:** `hyperframes` skill (HTML/CSS/GSAP rendered to MP4). Set `data-width="1080" data-height="1920" data-fps="60"` on the root composition; the default is 1920×1080 at 30 fps.
-- **Resolution & Frame Rate:** `1080x1920` (9:16 vertical), `60 fps`.
+- **Engine:** `hyperframes` skill (HTML/CSS/GSAP rendered to MP4). Set `data-width="1080" data-height="1920" data-fps="60"` (9:16 vertical) on the root composition; the default is 1920×1080 at 30 fps.
 - **Duration:** Target `85–105 s`, hard cap `< 120.0 s`.
 - **Target Audience:** Everyday computer users (freelancers, families, office workers) managing folders of documents, receipts, PDFs, and photos—zero developer jargon.
 - **Visual Style:** Sleek, approachable dark-mode aesthetic (`#090A0F` background with warm subtle glow, `#F97316` primary accent for `/grill-me`, `#38BDF8` secondary UI accent).
@@ -36,7 +35,7 @@ Work inside this folder (`assets/cs/videos/grill-me/`); every relative path belo
 
 ## 2. DUMMY WORKSPACE & MOBILE DEMO CAPTURE (`agent-browser`)
 
-Use `agent-browser` 0.45 or newer (`agent-browser --version`; 0.6 records WebM only and has no `--fps` or `--cursor`). Read `agent-browser skills get core` first. Record `60 fps` H.264 clips `demos/demo1.mp4`, `demos/demo2.mp4`, `demos/demo3.mp4` of the Antigravity Remote Control web app running `/grill-me` on the dummy workspace.
+Use `agent-browser` 0.45 or newer (`agent-browser --version`; 0.6 records WebM only and has no `--fps` or `--cursor`). Read `agent-browser skills get core` first. Record `60 fps` H.264 clips `demos/demo1.mp4`, `demos/demo2.mp4`, `demos/demo3.mp4` of the Antigravity Remote Control web app running `/grill-me` on the dummy workspace. Before building anything, check that a signed-in Remote Control session is reachable; if it is not, go straight to the Fallback Rule. Generate the voiceover (section 3) before trimming the clips, because each clip is fitted to its scene's measured length.
 
 ### Step-by-Step Capture Workflow:
 
@@ -153,9 +152,9 @@ Scene times below come from a test run with `edge-tts` 7.3.1, `cs-CZ-AntoninNeur
 ## 5. EXECUTION & QA CHECKLIST
 
 - Confirm `agent-browser --version` ≥ 0.45, Antigravity ≥ 2.26.0, `edge-tts` 7.x, and `ffmpeg` with `libx264`.
+- Generate `sceneX.mp3` + word-level `sceneX.srt` from `Voiceover` (`+5%`), measure durations with `ffprobe`, and compute scene frame ranges so the total lands between 85 s and 105 s (hard cap `< 120.0 s`).
 - Create `demo_workspace/` with files that hold the facts each demo shows; capture `demos/demo1.mp4`–`demo3.mp4` at viewport `390x844` with real device scale 3 (or use the HTML/CSS fallback).
 - Check in the first capture that the phone shows the `/grill-me` question card; if it differs from the desktop App card, match the visuals and the fallback to what the phone shows.
-- Generate `sceneX.mp3` + word-level `sceneX.srt` from `Voiceover` (`+5%`), measure durations with `ffprobe`, and compute scene frame ranges so the total lands between 85 s and 105 s (hard cap `< 120.0 s`).
 - Check that every `Subtitles` string equals its `Voiceover` after the token map; any other difference is a bug.
 - Check that no phonetic phrase (`gril mí`, `skils`, `tečka es há`, any letter case) appears in the rendered DOM; match whole phrases, because `/grill-me` and `vygrilovat` contain `gril`.
 - Mix voiceover at `-14 LUFS` with subtle UI sound effects (soft whooshes, gentle tap clicks) at `-28 LUFS`. Generate the effects with `ffmpeg` or use CC0 files, and list each source and license in `sfx/LICENSES.md`.
